@@ -1,29 +1,38 @@
-# NYC Collision Data Story
+# Crash Frequency and Injury Involvement in New York City, 2017–2025
 
-Crash Frequency and Injury Involvement in New York City, 2017–2025
+Brandon Imhof  
+CS7510: Communication and Presentation for Data Science  
+SUNY Old Westbury — Fall 2026
 
-Brandon Imhof · CS7510: Communication and Presentation for Data Science · SUNY Old Westbury
+## Research question
 
-An interactive data story about the difference between reported crash frequency and the proportion of crashes involving injuries. The application uses a saved NYPD collision snapshot: 2,307,963 source rows were read and 1,274,913 eligible records were retained. No row sampling was used.
+Do the years, boroughs, and times with the most reported motor vehicle collisions also have the highest percentage of collisions involving injuries?
 
-## Application
+This project examines 1,274,913 reported collisions from 2017 through 2025. The analysis compares collision frequency, injury involvement, recorded contributing factors, casualty outcomes, and geographic patterns. Logistic regression is used to examine characteristics associated with injury involvement.
 
-- **The Story:** guided narrative from annual trends through collision composition, boroughs, time of week, recorded factors, casualty outcomes, classification and geography.
-- **Explore It Yourself:** year and borough filters, comparison charts, factor ranking, paired geographic maps, downloadable summaries and full-study model evaluation.
-- **Data & Methods:** source, definitions, data quality, limitations and validation results.
+## Main findings
 
-The model evaluation is fixed to the original chronological training (2017–2023) and test (2024–2025) periods; filters do not retrain models. Recorded contributing factors and vehicle types describe reported crashes retrospectively. Neither the models nor the maps establish individual travel risk or causation.
+- Reported collisions decreased by 63% from 2017 to 2025, while the injury-involving share increased from 19.26% to 43.54%.
+- Collisions without recorded injuries accounted for approximately 95% of the net decline in reported collisions.
+- Friday from 4 to 5 p.m. had the highest average collision frequency; Tuesday from 9 to 10 p.m. had the highest injury-involving share among periods with sufficient records.
+- Including recorded contributing factors and vehicle types improved held-out classification ROC-AUC from 0.524 to 0.722.
 
-## Research output integrity
+## Interactive application
 
-The app reads the supplied research outputs without changing them. Downloaded filtered summaries are generated in memory. The 65 manifest-listed files are checked against their SHA-256 hashes on load. The original `RUN_COMPLETE.json` is also included. Git line-ending normalization is disabled for the research exports in `.gitattributes`.
+- **The Story:** a guided comparison of frequency, injury involvement, and collision characteristics.
+- **Explore It Yourself:** interactive charts and maps with year, borough, and measurement selections.
+- **Data & Methods:** dataset coverage, definitions, model evaluation methodology, and limitations.
 
-## Data and reproduction
+## Data and methods
 
-Source: [NYPD Motor Vehicle Collisions–Crashes, NYC Open Data](https://data.cityofnewyork.us/d/h9gi-nx95).
+Source: [NYPD Motor Vehicle Collisions–Crashes](https://data.cityofnewyork.us/d/h9gi-nx95), NYC Open Data.
 
-The original 571.7 MiB source CSV is not included. The original research exports in `outputs/tables`, `outputs/evidence`, and `outputs/figures` are included with the original completion manifest. The snapshot fingerprint, selected columns, date interval and research software versions are documented in the manifest. To reproduce the exact results, use the same source snapshot and the final research notebook; a newer download may yield different counts. The executed notebook is a separate submission artifact and can be added to `notebooks/` without affecting the app.
+The source snapshot contains 2,307,963 rows and 29 fields. All eligible records from the nine complete calendar years were retained after cleaning; no row sampling was performed. The application uses aggregated CSV tables. Model training uses 2017–2023 records, with evaluation on 2024–2025 records.
 
-## Deploy
+The injury-involving share is the number of crashes with at least one recorded injury divided by the number with a valid overall injury count. Missing borough labels are retained in citywide summaries. Maps exclude unusable coordinates and use approximate 0.01-degree cells.
 
-Upload the contents of the extracted package (including `.gitattributes` and `.streamlit/config.toml`) to the new repository `biophysds/nyc-collisions-final-data-story` on `main`. In Streamlit Community Cloud, create a new app with repository `biophysds/nyc-collisions-final-data-story`, branch `main`, and main file `app.py`. Do not change the earlier project deployment.
+Police-reported collision counts and injury percentages do not measure risk per trip or traveler. Recorded contributing factors and vehicle types are retrospective characteristics, not independently established causes or pre-crash predictors.
+
+## Repository
+
+`app.py` contains the Streamlit interface. `src/` contains the data and chart functions. `outputs/` contains the research tables, figures, and supporting results. `RUN_COMPLETE.json` documents the source snapshot and validation results. The full source CSV is available from NYC Open Data and is not included here; a newer snapshot may produce different totals.

@@ -1,0 +1,2 @@
+outputs/** -text
+RUN_COMPLETE.json -text

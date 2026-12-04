@@ -1,0 +1,3 @@
+borough_status,crashes,valid_injury,injury_crashes,no_injury_crashes,unknown_injury,people_injured,pedestrian_injury_crashes,cyclist_injury_crashes,both_road_user_crashes,road_user_crashes,unknown_road_user,valid_time,valid_coord,known_borough,large_injury_flag,subgroup_disagreement,injury_pct
+Known borough,853404,853394,241574,611820,10,315900.0,62216,33663,274,95605,0,853404,826621,853404,107,9278,28.307440642891795
+Unknown borough,421509,421502,122253,299249,7,174346.0,18200,10734,150,28784,0,421509,353681,0,65,2165,29.004132839227335

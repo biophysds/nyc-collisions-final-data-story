@@ -1,0 +1,19 @@
+quality_check,records,percent_of_retained
+Source rows read,2307963,
+Invalid or missing crash dates (source),0,
+Valid dates outside study period,1033050,
+Rows in study period before deduplication,1274913,
+Duplicate collision IDs removed,0,
+Conflicting duplicate IDs,0,
+Retained collisions,1274913,100.0
+Missing collision IDs retained,0,0.0
+Invalid or missing crash time,0,0.0
+Invalid or missing overall injury count,17,0.0013334243199339877
+Unknown or unrecognized borough,421509,33.06178539241501
+Missing or out-of-range coordinates,94611,7.420976960780854
+Invalid or missing pedestrian injury count,0,0.0
+Invalid or missing cyclist injury count,0,0.0
+Invalid or missing motorist injury count,0,0.0
+Indeterminate combined pedestrian/cyclist injury status,0,0.0
+Overall injury counts of 10 or more (flagged),172,0.013491116648743876
+Overall/subgroup injury disagreement (flagged),11443,0.8975514407649777

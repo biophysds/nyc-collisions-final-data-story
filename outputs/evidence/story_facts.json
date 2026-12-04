@@ -1,0 +1,78 @@
+{
+  "study_period": [
+    2017,
+    2025
+  ],
+  "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+  "source_rows": 2307963,
+  "retained_crashes": 1274913,
+  "valid_injury": 1274896,
+  "injury_crashes": 363827,
+  "injury_pct": 28.53777876783675,
+  "no_injury_crashes": 911069,
+  "people_injured": 490246,
+  "unknown_borough": 421509,
+  "unknown_borough_pct": 33.06178539241501,
+  "valid_coordinates": 1180302,
+  "coordinate_coverage_pct": 92.57902303921914,
+  "valid_times": 1274913,
+  "mapped_road_user_crashes": 118040,
+  "road_user_crashes": 124389,
+  "unknown_road_user_status": 0,
+  "peak_count_year": {
+    "year": 2018.0,
+    "crashes": 231564.0,
+    "injury_pct": 19.69260534032363
+  },
+  "peak_share_year": {
+    "year": 2024.0,
+    "crashes": 91317.0,
+    "valid_injury": 91317.0,
+    "injury_pct": 43.84725735624254
+  },
+  "peak_count_borough": {
+    "borough": "BROOKLYN",
+    "crashes": 283124,
+    "injury_pct": 30.08996153588042
+  },
+  "peak_share_borough": {
+    "borough": "BROOKLYN",
+    "crashes": 283124,
+    "valid_injury": 283121,
+    "injury_pct": 30.08996153588042
+  },
+  "peak_frequency_hour": {
+    "weekday": "Friday",
+    "hour": 16,
+    "crashes": 14224,
+    "average_crashes": 30.328358208955223,
+    "valid_injury": 14224,
+    "injury_pct": 27.51687289088864
+  },
+  "peak_share_hour": {
+    "weekday": "Tuesday",
+    "hour": 21,
+    "crashes": 6130,
+    "average_crashes": 13.042553191489361,
+    "valid_injury": 6130,
+    "injury_pct": 36.247960848287114
+  },
+  "min_supported_injury_denominator": 100,
+  "top_combined_map_cell": {
+    "lat_cell": 40.72,
+    "lon_cell": -73.99,
+    "crash_count": 1218.0
+  },
+  "validation_checks_passed": 45,
+  "conflicting_duplicate_ids": 0,
+  "fatal_crashes": 2265,
+  "valid_fatal": 1274883,
+  "severity_unknown": 36,
+  "identified_factor_crashes": 986700,
+  "model_train_rows": 1098019,
+  "model_test_rows": 176877,
+  "model_test_years": [
+    2024,
+    2025
+  ]
+}

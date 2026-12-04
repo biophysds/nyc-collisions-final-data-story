@@ -1,0 +1,382 @@
+{
+  "source_file": "Motor_Vehicle_Collisions_Crashes.csv",
+  "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+  "source_sha256": "054bbdb21d3bab61a06a43fa71d9d85215e4856f3879cb3349cc4737baeccaf3",
+  "source_size_bytes": 599431438,
+  "source_rows": 2307963,
+  "selected_columns": [
+    "collision_id",
+    "crash_date",
+    "crash_time",
+    "borough",
+    "latitude",
+    "longitude",
+    "people_injured",
+    "pedestrian_injured",
+    "cyclist_injured",
+    "motorist_injured",
+    "people_killed",
+    "factor_1",
+    "factor_2",
+    "factor_3",
+    "factor_4",
+    "factor_5",
+    "vehicle_1",
+    "vehicle_2"
+  ],
+  "source_column_count": 29,
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "scikit_learn": "1.9.1",
+  "sampling": "none",
+  "retained_rows": 1274913,
+  "bounds": {
+    "latitude_min": 40.49,
+    "latitude_max": 40.92,
+    "longitude_min": -74.27,
+    "longitude_max": -73.68
+  },
+  "grid_decimals": 2,
+  "min_supported_injury_denominator": 100,
+  "python": "3.14.6",
+  "pandas": "2.3.3",
+  "numpy": "2.4.6",
+  "validation_checks": 45,
+  "all_checks_passed": true,
+  "files": [
+    {
+      "path": "outputs/evidence/annual_period_changes.csv",
+      "bytes": 1201,
+      "sha256": "348753270ae5f1a45ea1b9a7f323a4aa028e48fe75016b9d1b7dc0d0cfc17eb0"
+    },
+    {
+      "path": "outputs/evidence/annual_summary.csv",
+      "bytes": 2396,
+      "sha256": "9d0bef0f7ca1b2d61fcd50b9cf853e7dc126a3a91a86939d615499709bad7991"
+    },
+    {
+      "path": "outputs/evidence/borough_rankings.csv",
+      "bytes": 913,
+      "sha256": "9ad51847ae70a667479c794f1affc02d8cdcf651af7ce1969a5a642587eeebee"
+    },
+    {
+      "path": "outputs/evidence/borough_sensitivity_by_year.csv",
+      "bytes": 1395,
+      "sha256": "02d58f0de8cbb96c7e8e75aee1d2ad755c07fbcdf045e29dd3a07af89b06e35c"
+    },
+    {
+      "path": "outputs/evidence/borough_status_by_year.csv",
+      "bytes": 2394,
+      "sha256": "8f28914bda81599ce0da7cc96b619ff7cb9711c28ef73325a4997cf75d0dd5b2"
+    },
+    {
+      "path": "outputs/evidence/borough_status_overall.csv",
+      "bytes": 547,
+      "sha256": "65cf633cf5dff92e920167ee3f748073c7986da4a6c019e30cbad88238502e52"
+    },
+    {
+      "path": "outputs/evidence/borough_summary_all.csv",
+      "bytes": 979,
+      "sha256": "1500a3f992e46b703d366901f7a3debbbf83d1318bc3110c2b1a4618df80b809"
+    },
+    {
+      "path": "outputs/evidence/borough_year_trends.csv",
+      "bytes": 5246,
+      "sha256": "18813f2b262a3ee13dfab10ec823c225361c6753e2e07c22a4ab646375324309"
+    },
+    {
+      "path": "outputs/evidence/data_quality.csv",
+      "bytes": 923,
+      "sha256": "b0b98545afa8c2b9f8bfc1a67fc9a54d2214beb78fc296fe48b616e842304f45"
+    },
+    {
+      "path": "outputs/evidence/factor_city_summary.csv",
+      "bytes": 6090,
+      "sha256": "81076968b8147ca99fc41f23026a86def560a13fd10408c0612d96f50a3d30a8"
+    },
+    {
+      "path": "outputs/evidence/factor_coverage.csv",
+      "bytes": 18972,
+      "sha256": "a7690784588d286c318fa0a2c48b0a173b8dd8d5781e41a4ee35a8a61e5a5306"
+    },
+    {
+      "path": "outputs/evidence/figure_index.csv",
+      "bytes": 1310,
+      "sha256": "a8e71b4278c2abcb83f3030c5b7e14efa2f59e8a0f092a31a0a672d8a9c1fb9b"
+    },
+    {
+      "path": "outputs/evidence/final_findings.md",
+      "bytes": 3736,
+      "sha256": "fb0c40159f7f378523881d2273c8aa429509c6f4dbd0231624c32493dfa27857"
+    },
+    {
+      "path": "outputs/evidence/intermediate_report_comparison.csv",
+      "bytes": 251,
+      "sha256": "24e62c983868b6f439d78d9d61fc894f2e7d0a8f6b0623507ba0cc682b90f4e8"
+    },
+    {
+      "path": "outputs/evidence/map_city_grid.csv",
+      "bytes": 21768,
+      "sha256": "7034db30dc29b9f824c36cebc916bbb60e5983ba7397d737c19e31c158ef9469"
+    },
+    {
+      "path": "outputs/evidence/map_comparison_city.csv",
+      "bytes": 69369,
+      "sha256": "7f1b6ea5835678ec3236cf098453d3823d22763045dd07996e437ee0b71d67d0"
+    },
+    {
+      "path": "outputs/evidence/map_coverage_by_borough.csv",
+      "bytes": 581,
+      "sha256": "ea48a2776cfe4dc5169474fd045b0f5fed40b5fcfcf7020b3424b2a3bbd5e7e2"
+    },
+    {
+      "path": "outputs/evidence/map_coverage_by_year.csv",
+      "bytes": 756,
+      "sha256": "80ab9117a526b4be30d91aad925a118c3174316caf57584d2d6b1837c9f986a6"
+    },
+    {
+      "path": "outputs/evidence/map_top_cells.csv",
+      "bytes": 1426,
+      "sha256": "973da75b6553e2e40f42538d3c4e067a429b310d4df4db38a5841e5c462bbd9f"
+    },
+    {
+      "path": "outputs/evidence/map_top_injury_share.csv",
+      "bytes": 2417,
+      "sha256": "95c35b9ec02948b676d76cc085db5f17f4a237aaf44a469900c107be5e93e62a"
+    },
+    {
+      "path": "outputs/evidence/map_top_road_user_share.csv",
+      "bytes": 2562,
+      "sha256": "ed8b848d371af92a5a20cc0c4bb612b84f7c0f69ed481ff1a6d04eb0f716bf68"
+    },
+    {
+      "path": "outputs/evidence/model_calibration.csv",
+      "bytes": 1049,
+      "sha256": "23621864e6564db310435ba0c596b1918300e1b4bc15b99a87527911918c6f6c"
+    },
+    {
+      "path": "outputs/evidence/model_coefficients.csv",
+      "bytes": 28423,
+      "sha256": "986460b3fa731fbec252b7f2998a82f37c892e91a34e250160ee7bdeb0a46fe6"
+    },
+    {
+      "path": "outputs/evidence/model_metrics.csv",
+      "bytes": 835,
+      "sha256": "e617eb4e4ab91feeb35e02b549e6d428e12a0b35a15d3384c94ef188f119932c"
+    },
+    {
+      "path": "outputs/evidence/severity_annual.csv",
+      "bytes": 824,
+      "sha256": "1acd1466f31e4c2351cdc5d21670d42a8c9e1bff42a385ef79f5aab0dc5ae38f"
+    },
+    {
+      "path": "outputs/evidence/severity_borough.csv",
+      "bytes": 886,
+      "sha256": "3cf0e92d3d5522f9a58962965a2cf5680a1f4209fbe275e0d7d245e4b6e6e6de"
+    },
+    {
+      "path": "outputs/evidence/story_facts.json",
+      "bytes": 2019,
+      "sha256": "84f3a4e19a7702b23fbf1963a5a52a1071feea9a36a7dcde8be159313a5faecd"
+    },
+    {
+      "path": "outputs/evidence/time_borough_missingness.csv",
+      "bytes": 7530,
+      "sha256": "d93b597742d1045c4ee918805cef84888a348384f6afc3bd5c5119ace7087fe7"
+    },
+    {
+      "path": "outputs/evidence/top_frequency_hours.csv",
+      "bytes": 1858,
+      "sha256": "75429e2d3d62b8faee98ca32f23415b56efed112fc177cf8a74ffb615757e0eb"
+    },
+    {
+      "path": "outputs/evidence/top_injury_share_hours.csv",
+      "bytes": 1787,
+      "sha256": "e5a4f1732767a8c6a7dd578cd5bda4c8dca0e386d7a456c2edd7ef905663e244"
+    },
+    {
+      "path": "outputs/evidence/validation_checks.csv",
+      "bytes": 1901,
+      "sha256": "199cd3728f113211c8784a014e05d751180281472349745f2c106e576e2f279a"
+    },
+    {
+      "path": "outputs/evidence/weekday_hour_summary.csv",
+      "bytes": 24215,
+      "sha256": "531d02a9452b241c1c082b8f7e6197d300bec064e26fa6d97913419681a9cdb2"
+    },
+    {
+      "path": "outputs/evidence/weekday_weekend_hourly.csv",
+      "bytes": 6371,
+      "sha256": "762721b6cd3a9cc878a7b3e367c62d7338debd24b5e0b1e6268b548bf9023067"
+    },
+    {
+      "path": "outputs/evidence/weekday_weekend_summary.csv",
+      "bytes": 606,
+      "sha256": "f273cbe94f76a2974e31a2db00f5e4360b54aa81d25ac9c956332bb695581bba"
+    },
+    {
+      "path": "outputs/figures/01_annual_comparison.png",
+      "bytes": 149272,
+      "sha256": "05a8471b9fdcc3f01b070015364f2b81e432ba357d23bc6dec1054bc6c6d88e9"
+    },
+    {
+      "path": "outputs/figures/01_annual_comparison.svg",
+      "bytes": 72992,
+      "sha256": "6324114fea87083c63c616e70972bb8f111a2678678307bdad2ed8aedff0f026"
+    },
+    {
+      "path": "outputs/figures/02_annual_composition.png",
+      "bytes": 87082,
+      "sha256": "bba964afa2bf317abc702e1a0ce65728acb95192380e9745a69e464a67e23429"
+    },
+    {
+      "path": "outputs/figures/02_annual_composition.svg",
+      "bytes": 63357,
+      "sha256": "e8d5dc2cb8923a8c1ce92355a571b55232873fa55682fa6292ee1881f797b7e4"
+    },
+    {
+      "path": "outputs/figures/03_borough_comparison.png",
+      "bytes": 129772,
+      "sha256": "49c65397fd78b751d35d5c32146a3383a3abe425554110a67a69dba9ba2aedeb"
+    },
+    {
+      "path": "outputs/figures/03_borough_comparison.svg",
+      "bytes": 76087,
+      "sha256": "c25ca3543ecf46ef1faf1113202f7b7125fb82d1c87df6d362da7fb2d7bdf8f3"
+    },
+    {
+      "path": "outputs/figures/04_time_comparison.png",
+      "bytes": 148182,
+      "sha256": "d0d0ba963778dfa97eb0aa66832e924e04e4e3fc64797d873febdcf6e89bbf14"
+    },
+    {
+      "path": "outputs/figures/04_time_comparison.svg",
+      "bytes": 90998,
+      "sha256": "6e91a29fdee5643047a6e12cde2c47e4954fd862bdf1abd3a7b301262a0d3ec2"
+    },
+    {
+      "path": "outputs/figures/05_borough_missingness.png",
+      "bytes": 207103,
+      "sha256": "9f5b258bb38cbf15c28aba257c043f0dc74220d0aac78cb547ade817a690d8b9"
+    },
+    {
+      "path": "outputs/figures/05_borough_missingness.svg",
+      "bytes": 88245,
+      "sha256": "e3e90440055b8a31a6498847dc05569fa76502c63fd8fc6fc3de866e443c6a4f"
+    },
+    {
+      "path": "outputs/figures/06_geographic_concentrations.png",
+      "bytes": 382821,
+      "sha256": "0c9dbe7d303f7c77d9494373ae14fba63e57c0f079cacc3c17e5c31c92805894"
+    },
+    {
+      "path": "outputs/figures/06_geographic_concentrations.svg",
+      "bytes": 652148,
+      "sha256": "f0c5d375cd8bd2772f2efda5b145e2dc804ab313004b1241bc59daefdb3216f1"
+    },
+    {
+      "path": "outputs/figures/07_borough_trends.png",
+      "bytes": 171664,
+      "sha256": "38689a645ba252f5961b72f9e844a6ae7207ad827984bfc718b5060c1d64d818"
+    },
+    {
+      "path": "outputs/figures/07_borough_trends.svg",
+      "bytes": 73588,
+      "sha256": "b89f071e0de190e188655afe97bcd35a8c7fb480c65691758502687d9bcdd902"
+    },
+    {
+      "path": "outputs/figures/08_contributing_factors.png",
+      "bytes": 254740,
+      "sha256": "c777639f91ce93b6252bf71e0f4261e41690d3dc27d7ad1f269a555f5edb6512"
+    },
+    {
+      "path": "outputs/figures/08_contributing_factors.svg",
+      "bytes": 118111,
+      "sha256": "3a9e29ae5c7cd19f840014faffdebfd665e4df9dabe793f79bc5f4d4cf51fe86"
+    },
+    {
+      "path": "outputs/figures/09_severity.png",
+      "bytes": 182631,
+      "sha256": "6e66b11bcdf8a6d3cf442eb4c03cd997d63d6d689dabef8b944c021c5f34f4fc"
+    },
+    {
+      "path": "outputs/figures/09_severity.svg",
+      "bytes": 74748,
+      "sha256": "9ea4fe26216fe8263ff6adc4cd847d374f542c261243546ad0abddb165b2d6c6"
+    },
+    {
+      "path": "outputs/figures/10_geographic_comparison.png",
+      "bytes": 262108,
+      "sha256": "a708d07c822164296e9221623c65040eaa6a37d0a724e6c59325c93cd733cf7f"
+    },
+    {
+      "path": "outputs/figures/10_geographic_comparison.svg",
+      "bytes": 367366,
+      "sha256": "b4c608d655b22cf7e1ce619c269b62c9a4d855954d04e1eacc8ac8c676e394d7"
+    },
+    {
+      "path": "outputs/figures/11_model_calibration.png",
+      "bytes": 136009,
+      "sha256": "0cb76425b7e0d84f0a9d35aeec0a9859e1d5e4a6bea4e06749081e4de1963331"
+    },
+    {
+      "path": "outputs/figures/11_model_calibration.svg",
+      "bytes": 61762,
+      "sha256": "4f57b730b35e51e858011e771dad653b4e9c26bf73db210e6121134d8f0b18e0"
+    },
+    {
+      "path": "outputs/tables/app_annual_borough.csv",
+      "bytes": 5978,
+      "sha256": "f0769d7b93045a2e4eee97c8b359fe9af068426a842a9827a61030f3636b7f23"
+    },
+    {
+      "path": "outputs/tables/app_calendar.csv",
+      "bytes": 1244,
+      "sha256": "da441ae8dbdbeee4aebf74afbcf61196ca6c81fb9f8052084e3a5d639ff7d377"
+    },
+    {
+      "path": "outputs/tables/app_coverage_by_year_borough.csv",
+      "bytes": 5718,
+      "sha256": "e8de69126c636d03c615a4cbc614797870356f5916c7e5183abd8ffe5d779570"
+    },
+    {
+      "path": "outputs/tables/app_factor_coverage.csv",
+      "bytes": 18972,
+      "sha256": "a7690784588d286c318fa0a2c48b0a173b8dd8d5781e41a4ee35a8a61e5a5306"
+    },
+    {
+      "path": "outputs/tables/app_factors_by_year_borough.csv",
+      "bytes": 254761,
+      "sha256": "ba160221b373e874b18bfffc047285682719914450125af8e5f9b84768a8dcc8"
+    },
+    {
+      "path": "outputs/tables/app_hourly_borough.csv",
+      "bytes": 739884,
+      "sha256": "9b89c7eea72bb47ab67da56082ab24fd0aaca38e3fdd0ea8b9940a4b228c54d6"
+    },
+    {
+      "path": "outputs/tables/app_map_by_year_borough.csv",
+      "bytes": 389324,
+      "sha256": "a698c12f508323580f2dd8d14a7b3deffd75b3d810568ececa3f39ad4f4082d9"
+    },
+    {
+      "path": "outputs/tables/app_map_comparison.csv",
+      "bytes": 1112481,
+      "sha256": "fd409ff08dc09c398ec832f766b8c02daaadeee7b883644899892a1e02d01eff"
+    },
+    {
+      "path": "outputs/tables/app_severity_by_year_borough.csv",
+      "bytes": 6189,
+      "sha256": "bdf378681242e960011481cde4db0aa1ab79034958e02ad014c5de6c0046276a"
+    }
+  ]
+}

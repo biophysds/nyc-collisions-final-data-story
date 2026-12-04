@@ -1,0 +1,12 @@
+figure,caption
+01_annual_comparison,Separate scales show different quantities; neither is exposure-adjusted risk.
+02_annual_composition,Injury share can rise when non-injury crashes decline faster than injury crashes.
+03_borough_comparison,Only recognized borough labels are included; both panels use the same borough order.
+04_time_comparison,Outlined cells mark peaks. Injury percentages with fewer than 100 valid records are left blank.
+05_borough_missingness,Known and unknown records may differ; missing labels cannot be assigned to boroughs from this comparison.
+06_geographic_concentrations,Approximate 0.01-degree cells; combined categories count each crash once. No traffic or pedestrian exposure denominator.
+07_borough_trends,Only recognized borough records; annual shares use their own valid injury denominators.
+08_contributing_factors,Top supported factors by frequency; categories overlap and associations do not establish causation.
+09_severity,Fatal and nonfatal injury crashes are mutually exclusive here; unknown severity is tracked separately.
+10_geographic_comparison,Share map excludes cells with fewer than 100 valid injury records. Neither map measures traveler risk.
+11_model_calibration,2024–2025 test records; probability of injury conditional on a reported collision.

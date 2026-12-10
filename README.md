@@ -1,6 +1,6 @@
 # Crash Frequency and Injury Involvement in New York City, 2017–2025
 
-Brandon Imhof · CS7510: Communication and Presentation for Data Science · SUNY Old Westbury
+Brandon Imhof · CS7510: Communication and Presentation · SUNY Old Westbury
 
 [Interactive data story](https://nyc-collisions-final-data-story-rifxc2w5zrsq3733dattkg.streamlit.app)
 
@@ -14,7 +14,7 @@ Reported collisions declined by approximately 63% between 2017 and 2025, while t
 
 ## Application
 
-Ten guided chapters introduce the data, explain the annual divergence, compare temporal and geographic patterns, and examine recorded characteristics and classification. Independent dashboards support exploration by year, borough, road-user outcome, spatial resolution and model evaluation. The application uses aggregate research tables and saved figures; no model training occurs during browsing.
+Ten guided chapters answer the five research questions, from annual trends and collision composition to road-user injuries, contributing factors and retrospective classification. Six exploration dashboards provide filters, geographic count and percentage maps, model comparisons, and downloadable evidence. The application generates interactive figures from aggregate research tables; original figures and detailed methodology are also available. No model training occurs during browsing.
 
 ## Data and limitations
 

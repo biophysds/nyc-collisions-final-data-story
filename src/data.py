@@ -46,5 +46,28 @@ def figure(name):
     st.image(str(OUT / 'figures' / (name + '.png')), use_container_width=True)
     st.caption(index.loc[name, 'caption'])
 
-def download(frame, name):
-    st.download_button('Download displayed table (CSV)', frame.to_csv(index=False).encode(), name + '.csv', 'text/csv', key='download_'+name)
+def download(frame, name, label='Download displayed table (CSV)'):
+    st.download_button(label, frame.to_csv(index=False).encode(), name + '.csv', 'text/csv', key='download_'+name)
+
+
+def outcome_label(kind):
+    return {'Overall':'any recorded injury','Pedestrian':'pedestrian injuries',
+            'Cyclist':'cyclist injuries','Motorist':'motorist injuries',
+            'Pedestrian or cyclist':'pedestrian or cyclist injuries'}[kind]
+
+
+def outcome_help(kind):
+    return ('The percentage uses all selected collision records with valid counts for '+
+            outcome_label(kind)+', not just collisions involving that road-user group. '
+            'It does not measure the likelihood of injury per trip.')
+
+
+def readable(frame):
+    labels = {'crashes':'Reported collisions','valid_injury':'Valid overall injury records',
+              'injury_crashes':'Collisions involving injury','injury_pct':'Injury share (%)',
+              'injury_share':'Injury share (%)','average_crashes':'Average collisions per weekday/hour',
+              'road_user_crashes':'Collisions involving pedestrian or cyclist injury',
+              'valid_road_user':'Valid combined injury records','borough':'Recorded borough',
+              'roc_auc':'ROC-AUC','f1':'F1-score','brier':'Brier score','train_n':'Training records',
+              'eval_n':'Evaluation records','test_n':'Evaluation records'}
+    return frame.rename(columns={c:labels.get(c,c.replace('_',' ').capitalize()) for c in frame.columns})

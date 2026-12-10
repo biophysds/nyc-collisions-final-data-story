@@ -1,0 +1,6462 @@
+year,label,slots,slot
+2017,1,1,vehicle_1
+2017,11-VA,1,vehicle_1
+2017,12 PA,1,vehicle_1
+2017,15 PA,1,vehicle_1
+2017,18 WH,1,vehicle_1
+2017,1S,1,vehicle_1
+2017,2 DR SEDAN,5,vehicle_1
+2017,3 DOO,1,vehicle_1
+2017,3-DOOR,43,vehicle_1
+2017,315 E,1,vehicle_1
+2017,3DOOR,1,vehicle_1
+2017,4 AXE,1,vehicle_1
+2017,4 DR SEDAN,44,vehicle_1
+2017,4 RUN,1,vehicle_1
+2017,4D,3,vehicle_1
+2017,4DR,1,vehicle_1
+2017,4DS,2,vehicle_1
+2017,5,1,vehicle_1
+2017,5X8 T,1,vehicle_1
+2017,?OMME,1,vehicle_1
+2017,ABULA,1,vehicle_1
+2017,ACCES,2,vehicle_1
+2017,AMB,12,vehicle_1
+2017,AMBU,18,vehicle_1
+2017,AMBUL,163,vehicle_1
+2017,AMBULANCE,514,vehicle_1
+2017,AMDU,1,vehicle_1
+2017,APP,1,vehicle_1
+2017,APPOR,1,vehicle_1
+2017,ARMOR,1,vehicle_1
+2017,ARMORED TRUCK,63,vehicle_1
+2017,ATV P,1,vehicle_1
+2017,BACK,1,vehicle_1
+2017,BACKH,6,vehicle_1
+2017,BEVERAGE TRUCK,51,vehicle_1
+2017,BIKE,2325,vehicle_1
+2017,BOBCA,2,vehicle_1
+2017,BOBCT,1,vehicle_1
+2017,BOOM,1,vehicle_1
+2017,BOX,1,vehicle_1
+2017,BOX T,25,vehicle_1
+2017,BOX TRUCK,4381,vehicle_1
+2017,BUCKE,1,vehicle_1
+2017,BUDGE,1,vehicle_1
+2017,BULK AGRICULTURE,15,vehicle_1
+2017,BULLD,1,vehicle_1
+2017,BUS,3849,vehicle_1
+2017,C3,1,vehicle_1
+2017,CABIN,1,vehicle_1
+2017,CAR C,1,vehicle_1
+2017,CARGO,4,vehicle_1
+2017,CARRI,1,vehicle_1
+2017,CARRY ALL,416,vehicle_1
+2017,CATER,1,vehicle_1
+2017,CATIP,1,vehicle_1
+2017,CEMEN,4,vehicle_1
+2017,CHASSIS CAB,131,vehicle_1
+2017,CITY,1,vehicle_1
+2017,CITY OWNED,1,vehicle_1
+2017,CO,2,vehicle_1
+2017,COM,16,vehicle_1
+2017,COM T,1,vehicle_1
+2017,COMM,3,vehicle_1
+2017,COMME,14,vehicle_1
+2017,CONCRETE MIXER,88,vehicle_1
+2017,CONST,6,vehicle_1
+2017,CONVE,1,vehicle_1
+2017,CONVERTIBLE,728,vehicle_1
+2017,CRANE,4,vehicle_1
+2017,DEL,1,vehicle_1
+2017,DELIE,1,vehicle_1
+2017,DELIV,20,vehicle_1
+2017,DELV,13,vehicle_1
+2017,DEPAR,1,vehicle_1
+2017,DIRT,1,vehicle_1
+2017,DIRTB,2,vehicle_1
+2017,DODGE,1,vehicle_1
+2017,DOLLY,1,vehicle_1
+2017,DP,1,vehicle_1
+2017,DUMP,694,vehicle_1
+2017,DUMPT,1,vehicle_1
+2017,E-BIK,2,vehicle_1
+2017,EAMB,1,vehicle_1
+2017,EAST,1,vehicle_1
+2017,EBIKE,1,vehicle_1
+2017,ELEC.,1,vehicle_1
+2017,ELECT,8,vehicle_1
+2017,EMS,1,vehicle_1
+2017,EMS T,1,vehicle_1
+2017,ESU T,2,vehicle_1
+2017,EXCAV,1,vehicle_1
+2017,F15,1,vehicle_1
+2017,FDNY,35,vehicle_1
+2017,FDNY FIRE,1,vehicle_1
+2017,FEDEX,1,vehicle_1
+2017,FEDX,1,vehicle_1
+2017,FEIG,1,vehicle_1
+2017,FIRE,62,vehicle_1
+2017,FIRE TRUCK,2,vehicle_1
+2017,FIRET,21,vehicle_1
+2017,FLAT,8,vehicle_1
+2017,FLAT BED,421,vehicle_1
+2017,FLAT RACK,63,vehicle_1
+2017,FLATB,4,vehicle_1
+2017,FLEET,1,vehicle_1
+2017,FOOD,5,vehicle_1
+2017,FORD,12,vehicle_1
+2017,FORK,6,vehicle_1
+2017,FORKL,13,vehicle_1
+2017,FREIG,5,vehicle_1
+2017,FRHT,1,vehicle_1
+2017,FRONT,1,vehicle_1
+2017,FUEL,1,vehicle_1
+2017,G COM,1,vehicle_1
+2017,G TOW,1,vehicle_1
+2017,G1,1,vehicle_1
+2017,G1`,1,vehicle_1
+2017,GARBA,14,vehicle_1
+2017,GARBAGE OR REFUSE,374,vehicle_1
+2017,GATOR,1,vehicle_1
+2017,GE/SC,1,vehicle_1
+2017,GEICO,1,vehicle_1
+2017,GLASS RACK,4,vehicle_1
+2017,GLBEN,1,vehicle_1
+2017,GOLF,5,vehicle_1
+2017,GOV V,1,vehicle_1
+2017,HEAVY,1,vehicle_1
+2017,HINO,2,vehicle_1
+2017,HOPPER,2,vehicle_1
+2017,ICE C,2,vehicle_1
+2017,INTER,1,vehicle_1
+2017,JEEP,1,vehicle_1
+2017,JOHN,1,vehicle_1
+2017,KENWO,1,vehicle_1
+2017,KME/F,1,vehicle_1
+2017,KP160,1,vehicle_1
+2017,LADDE,2,vehicle_1
+2017,LADDER 34,1,vehicle_1
+2017,LD,1,vehicle_1
+2017,LIFT BOOM,38,vehicle_1
+2017,LIGHT,2,vehicle_1
+2017,LIMOU,1,vehicle_1
+2017,LIVER,2,vehicle_1
+2017,LIVERY BUS,1,vehicle_1
+2017,LIVESTOCK RACK,3,vehicle_1
+2017,LOG,1,vehicle_1
+2017,LUNCH WAGON,5,vehicle_1
+2017,MACK,10,vehicle_1
+2017,MAIL,2,vehicle_1
+2017,MARKE,1,vehicle_1
+2017,MCY B,1,vehicle_1
+2017,MINI,1,vehicle_1
+2017,MINIBIKE,1,vehicle_1
+2017,MINICYCLE,4,vehicle_1
+2017,MINIV,2,vehicle_1
+2017,MISSING,1338,vehicle_1
+2017,MO PA,1,vehicle_1
+2017,MO PE,1,vehicle_1
+2017,MOPED,78,vehicle_1
+2017,MOTOR,8,vehicle_1
+2017,MOTOR HOME,1,vehicle_1
+2017,MOTORBIKE,63,vehicle_1
+2017,MOTORCYCLE,1185,vehicle_1
+2017,MOTORIZED HOME,8,vehicle_1
+2017,MOTORSCOOTER,84,vehicle_1
+2017,MOVIN,2,vehicle_1
+2017,MTA,1,vehicle_1
+2017,MTA B,4,vehicle_1
+2017,MTA C,1,vehicle_1
+2017,MTA U,1,vehicle_1
+2017,MTR S,1,vehicle_1
+2017,MULTI-WHEELED VEHICLE,7,vehicle_1
+2017,MVP,1,vehicle_1
+2017,NT TR,1,vehicle_1
+2017,NYC BUS,1,vehicle_1
+2017,NYC F,1,vehicle_1
+2017,NYCHA,1,vehicle_1
+2017,NYCTA,1,vehicle_1
+2017,NYPD,1,vehicle_1
+2017,OLC,1,vehicle_1
+2017,OML,6,vehicle_1
+2017,OMNI,1,vehicle_1
+2017,OMNIB,3,vehicle_1
+2017,OMR,3,vehicle_1
+2017,OMT,1,vehicle_1
+2017,OPEN BODY,5,vehicle_1
+2017,OTHER,6,vehicle_1
+2017,OZ MO,1,vehicle_1
+2017,P/SE,1,vehicle_1
+2017,P/SH,3,vehicle_1
+2017,PALLET,4,vehicle_1
+2017,PAS,13,vehicle_1
+2017,PASS,2,vehicle_1
+2017,PASSE,4,vehicle_1
+2017,PAVIN,1,vehicle_1
+2017,PAYLO,1,vehicle_1
+2017,PC,2,vehicle_1
+2017,PEDIC,2,vehicle_1
+2017,PEDICAB,9,vehicle_1
+2017,PET,1,vehicle_1
+2017,PICK,9,vehicle_1
+2017,PICK-,2,vehicle_1
+2017,PICK-UP TRUCK,6789,vehicle_1
+2017,PICKU,7,vehicle_1
+2017,PICKUP WITH MOUNTED CAMPER,13,vehicle_1
+2017,PK,427,vehicle_1
+2017,PLOW,2,vehicle_1
+2017,POIS,1,vehicle_1
+2017,POSTA,9,vehicle_1
+2017,POWER,8,vehicle_1
+2017,PRIVA,1,vehicle_1
+2017,PROGR,1,vehicle_1
+2017,PSD,1,vehicle_1
+2017,PSH,1,vehicle_1
+2017,PSR,1,vehicle_1
+2017,PUMPE,1,vehicle_1
+2017,RD/S,1,vehicle_1
+2017,REFG,6,vehicle_1
+2017,REFRI,2,vehicle_1
+2017,REFRIGERATED VAN,115,vehicle_1
+2017,RENTA,1,vehicle_1
+2017,REPAI,1,vehicle_1
+2017,RESCU,2,vehicle_1
+2017,RINGO,1,vehicle_1
+2017,RMB,1,vehicle_1
+2017,RMP,1,vehicle_1
+2017,ROAD,3,vehicle_1
+2017,ROOD,1,vehicle_1
+2017,RUBBE,1,vehicle_1
+2017,RV,6,vehicle_1
+2017,SANIT,6,vehicle_1
+2017,SCHOO,26,vehicle_1
+2017,SCHOOL BUS,45,vehicle_1
+2017,SCOO,1,vehicle_1
+2017,SCOOT,9,vehicle_1
+2017,SD,1,vehicle_1
+2017,SE,1,vehicle_1
+2017,SEDAN,113311,vehicle_1
+2017,SEGWA,1,vehicle_1
+2017,SELF,9,vehicle_1
+2017,SEMI,4,vehicle_1
+2017,SEMI-,2,vehicle_1
+2017,SEMI-TRAIL,1,vehicle_1
+2017,SFI,1,vehicle_1
+2017,SHOVE,1,vehicle_1
+2017,SMALL,1,vehicle_1
+2017,SNOW PLOW,27,vehicle_1
+2017,SNOWMOBILE,1,vehicle_1
+2017,SPC,3,vehicle_1
+2017,SPEC,1,vehicle_1
+2017,SPRIN,3,vehicle_1
+2017,SS,1,vehicle_1
+2017,ST150,1,vehicle_1
+2017,STACK,1,vehicle_1
+2017,STAKE,1,vehicle_1
+2017,STAKE OR RACK,24,vehicle_1
+2017,STATE,1,vehicle_1
+2017,STATION WAGON/SPORT UTILITY VEHICLE,77297,vehicle_1
+2017,STERL,1,vehicle_1
+2017,STREE,9,vehicle_1
+2017,SUB,1,vehicle_1
+2017,SUBN,6,vehicle_1
+2017,SUBUR,4,vehicle_1
+2017,SUDN,1,vehicle_1
+2017,SUV,4,vehicle_1
+2017,SW,2,vehicle_1
+2017,SYBN,1,vehicle_1
+2017,TAILG,1,vehicle_1
+2017,TAN P,1,vehicle_1
+2017,TANK,10,vehicle_1
+2017,TANKE,1,vehicle_1
+2017,TANKER,130,vehicle_1
+2017,TAXI,10305,vehicle_1
+2017,TCM,1,vehicle_1
+2017,TCN,1,vehicle_1
+2017,TF,1,vehicle_1
+2017,TK,3,vehicle_1
+2017,TL TR,1,vehicle_1
+2017,TLC,1,vehicle_1
+2017,TOKEN,1,vehicle_1
+2017,TOW,4,vehicle_1
+2017,TOW T,19,vehicle_1
+2017,TOW TRUCK,6,vehicle_1
+2017,TOW TRUCK / WRECKER,212,vehicle_1
+2017,TOWER,2,vehicle_1
+2017,TR,3,vehicle_1
+2017,TRAC,4,vehicle_1
+2017,TRAC.,1,vehicle_1
+2017,TRACT,35,vehicle_1
+2017,TRACTOR TRUCK DIESEL,1898,vehicle_1
+2017,TRACTOR TRUCK GASOLINE,317,vehicle_1
+2017,TRAIL,74,vehicle_1
+2017,TRAM,1,vehicle_1
+2017,TRANS,4,vehicle_1
+2017,TRC,1,vehicle_1
+2017,TRK,5,vehicle_1
+2017,TRL,2,vehicle_1
+2017,TRUCK,51,vehicle_1
+2017,U HAU,2,vehicle_1
+2017,U-HAU,3,vehicle_1
+2017,UHAUL,3,vehicle_1
+2017,UNK,10,vehicle_1
+2017,UNKNO,21,vehicle_1
+2017,UNKOW,1,vehicle_1
+2017,UNKOWN,1,vehicle_1
+2017,UPS T,1,vehicle_1
+2017,US,1,vehicle_1
+2017,US PO,5,vehicle_1
+2017,US POSTAL,1,vehicle_1
+2017,USPOS,1,vehicle_1
+2017,USPS,19,vehicle_1
+2017,USPS # 487,1,vehicle_1
+2017,UT,1,vehicle_1
+2017,UTIL,9,vehicle_1
+2017,UTILI,16,vehicle_1
+2017,UTILITY VE,1,vehicle_1
+2017,UTLIT,1,vehicle_1
+2017,VAB,1,vehicle_1
+2017,VAN,1794,vehicle_1
+2017,VAN CAMPER,4,vehicle_1
+2017,VAN T,3,vehicle_1
+2017,VAN/T,1,vehicle_1
+2017,VANETTE,6,vehicle_1
+2017,VANG,1,vehicle_1
+2017,VAV,1,vehicle_1
+2017,VERIZ,1,vehicle_1
+2017,VESPA,1,vehicle_1
+2017,VPG,2,vehicle_1
+2017,WAGON,3,vehicle_1
+2017,WELL DRILLER,1,vehicle_1
+2017,WHITE,3,vehicle_1
+2017,WINNE,2,vehicle_1
+2017,WORK,1,vehicle_1
+2017,WORKM,1,vehicle_1
+2017,YAMAH,1,vehicle_1
+2017,YELLO,2,vehicle_1
+2017,YW PO,1,vehicle_1
+2018,12 PA,1,vehicle_1
+2018,15 PA,1,vehicle_1
+2018,2 TON,1,vehicle_1
+2018,2- TO,1,vehicle_1
+2018,3 WHE,1,vehicle_1
+2018,3-DOOR,60,vehicle_1
+2018,3DC-,1,vehicle_1
+2018,4WHEE,1,vehicle_1
+2018,99999,1,vehicle_1
+2018,ACCES,1,vehicle_1
+2018,AMABU,1,vehicle_1
+2018,AMB,6,vehicle_1
+2018,AMBU,14,vehicle_1
+2018,AMBUL,143,vehicle_1
+2018,AMBULANCE,463,vehicle_1
+2018,APORT,1,vehicle_1
+2018,APPOR,1,vehicle_1
+2018,ARMORED TRUCK,79,vehicle_1
+2018,ARMY,1,vehicle_1
+2018,BACK,2,vehicle_1
+2018,BACKH,4,vehicle_1
+2018,BED T,1,vehicle_1
+2018,BEVERAGE TRUCK,72,vehicle_1
+2018,BICYC,2,vehicle_1
+2018,BIKE,2546,vehicle_1
+2018,BK,1,vehicle_1
+2018,BLOCK,1,vehicle_1
+2018,BOAT,1,vehicle_1
+2018,BOBCA,5,vehicle_1
+2018,BOX,1,vehicle_1
+2018,BOX T,15,vehicle_1
+2018,BOX TRUCK,4770,vehicle_1
+2018,BOXTR,1,vehicle_1
+2018,BROOM,1,vehicle_1
+2018,BS,1,vehicle_1
+2018,BSD,1,vehicle_1
+2018,BUCKETLOAD,1,vehicle_1
+2018,BUDGE,1,vehicle_1
+2018,BULK AGRICULTURE,9,vehicle_1
+2018,BULLD,3,vehicle_1
+2018,BUS,3690,vehicle_1
+2018,C0MME,1,vehicle_1
+2018,C1,2,vehicle_1
+2018,CAMP,1,vehicle_1
+2018,CARGO,2,vehicle_1
+2018,CARRY ALL,303,vehicle_1
+2018,CART,1,vehicle_1
+2018,CASE,1,vehicle_1
+2018,CAT 9,1,vehicle_1
+2018,CEMEN,1,vehicle_1
+2018,CHART,1,vehicle_1
+2018,CHASSIS CAB,151,vehicle_1
+2018,CHERR,1,vehicle_1
+2018,CHEVY,1,vehicle_1
+2018,CITY,2,vehicle_1
+2018,CMIX,1,vehicle_1
+2018,CMS-T,1,vehicle_1
+2018,CO,1,vehicle_1
+2018,COM,9,vehicle_1
+2018,COMB,1,vehicle_1
+2018,COMIX,1,vehicle_1
+2018,COMM,2,vehicle_1
+2018,COMME,16,vehicle_1
+2018,COMMM,1,vehicle_1
+2018,CONCR,1,vehicle_1
+2018,CONCRETE MIXER,112,vehicle_1
+2018,CONST,1,vehicle_1
+2018,CONVERTIBLE,731,vehicle_1
+2018,COUPE,1,vehicle_1
+2018,COURI,1,vehicle_1
+2018,CRANE,1,vehicle_1
+2018,CUSHM,1,vehicle_1
+2018,DELIV,11,vehicle_1
+2018,DELV,5,vehicle_1
+2018,DEMA-,1,vehicle_1
+2018,DIESE,1,vehicle_1
+2018,DOT R,1,vehicle_1
+2018,DUMP,690,vehicle_1
+2018,DUMPS,2,vehicle_1
+2018,DUMPT,1,vehicle_1
+2018,E AMB,1,vehicle_1
+2018,E BIK,2,vehicle_1
+2018,E COM,2,vehicle_1
+2018,E ONE,1,vehicle_1
+2018,E SCO,1,vehicle_1
+2018,E-350,1,vehicle_1
+2018,E-BIK,9,vehicle_1
+2018,E-MOT,1,vehicle_1
+2018,E3,1,vehicle_1
+2018,EBIKE,3,vehicle_1
+2018,ELECT,16,vehicle_1
+2018,ELECTRIC B,1,vehicle_1
+2018,EMRGN,1,vehicle_1
+2018,EMS A,2,vehicle_1
+2018,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,1,vehicle_1
+2018,ENCLOSED BODY - REMOVABLE ENCLOSURE,2,vehicle_1
+2018,EXCAV,1,vehicle_1
+2018,FARM VEHICLE,1,vehicle_1
+2018,FD FI,1,vehicle_1
+2018,FD TR,3,vehicle_1
+2018,FDNY,31,vehicle_1
+2018,FDNY TRUCK,2,vehicle_1
+2018,FED E,2,vehicle_1
+2018,FEDER,1,vehicle_1
+2018,FIRE,69,vehicle_1
+2018,FIRE TRUCK,2,vehicle_1
+2018,FIRET,14,vehicle_1
+2018,FLAT,6,vehicle_1
+2018,FLAT BED,455,vehicle_1
+2018,FLAT RACK,72,vehicle_1
+2018,FLATB,2,vehicle_1
+2018,FOOD,4,vehicle_1
+2018,FORD,1,vehicle_1
+2018,FORK,9,vehicle_1
+2018,FORK-,1,vehicle_1
+2018,FORKL,18,vehicle_1
+2018,FREE,1,vehicle_1
+2018,FREIG,5,vehicle_1
+2018,FRHT,2,vehicle_1
+2018,FRONT,1,vehicle_1
+2018,G SEM,1,vehicle_1
+2018,GARBA,9,vehicle_1
+2018,GARBAGE OR REFUSE,393,vehicle_1
+2018,GATOR,1,vehicle_1
+2018,GLASS RACK,4,vehicle_1
+2018,GOLF,2,vehicle_1
+2018,GOVER,1,vehicle_1
+2018,GRAIN,1,vehicle_1
+2018,GRAY,2,vehicle_1
+2018,HEAVY,1,vehicle_1
+2018,HIGHL,1,vehicle_1
+2018,HINO,1,vehicle_1
+2018,HOPPER,4,vehicle_1
+2018,HORSE,1,vehicle_1
+2018,HORSE CARR,1,vehicle_1
+2018,HOUSE,1,vehicle_1
+2018,ICE C,1,vehicle_1
+2018,ICECR,1,vehicle_1
+2018,INTER,1,vehicle_1
+2018,JEEP,1,vehicle_1
+2018,LIBER,1,vehicle_1
+2018,LIFT BOOM,32,vehicle_1
+2018,LIGHT,1,vehicle_1
+2018,LIMO,3,vehicle_1
+2018,LIMOU,1,vehicle_1
+2018,LIVESTOCK RACK,1,vehicle_1
+2018,LOADE,1,vehicle_1
+2018,LOG,3,vehicle_1
+2018,LUNCH WAGON,4,vehicle_1
+2018,MACK,3,vehicle_1
+2018,MACK TRUCK,1,vehicle_1
+2018,MAIL,7,vehicle_1
+2018,MARK,1,vehicle_1
+2018,MARKE,1,vehicle_1
+2018,MC,1,vehicle_1
+2018,MCY,1,vehicle_1
+2018,ME/BE,1,vehicle_1
+2018,MECHA,1,vehicle_1
+2018,MINI,4,vehicle_1
+2018,MINIBIKE,6,vehicle_1
+2018,MINICYCLE,4,vehicle_1
+2018,MISSING,1401,vehicle_1
+2018,MOPAD,2,vehicle_1
+2018,MOPED,105,vehicle_1
+2018,MOTOR,11,vehicle_1
+2018,MOTORBIKE,55,vehicle_1
+2018,MOTORCYCLE,1163,vehicle_1
+2018,MOTORIZED HOME,4,vehicle_1
+2018,MOTORSCOOTER,96,vehicle_1
+2018,MOVIN,1,vehicle_1
+2018,MTA B,5,vehicle_1
+2018,MULTI-WHEELED VEHICLE,14,vehicle_1
+2018,NEW Y,2,vehicle_1
+2018,NISSA,1,vehicle_1
+2018,NS AM,1,vehicle_1
+2018,NYC,1,vehicle_1
+2018,NYC A,1,vehicle_1
+2018,NYC D,2,vehicle_1
+2018,NYC M,1,vehicle_1
+2018,NYPD,2,vehicle_1
+2018,OIL T,1,vehicle_1
+2018,OMNIB,3,vehicle_1
+2018,OMR,5,vehicle_1
+2018,OMT,2,vehicle_1
+2018,OPEN BODY,8,vehicle_1
+2018,OTHER,2,vehicle_1
+2018,P/SH,1,vehicle_1
+2018,PALLET,7,vehicle_1
+2018,PAS,4,vehicle_1
+2018,PASSA,1,vehicle_1
+2018,PASSE,2,vehicle_1
+2018,PAYLO,1,vehicle_1
+2018,PC,1,vehicle_1
+2018,PEDICAB,11,vehicle_1
+2018,PICK,2,vehicle_1
+2018,PICK UP TR,1,vehicle_1
+2018,PICK-,2,vehicle_1
+2018,PICK-UP TRUCK,7094,vehicle_1
+2018,PICKU,5,vehicle_1
+2018,PICKUP WITH MOUNTED CAMPER,11,vehicle_1
+2018,PK,356,vehicle_1
+2018,POSTA,3,vehicle_1
+2018,POSTO,1,vehicle_1
+2018,POWER,5,vehicle_1
+2018,PSD,2,vehicle_1
+2018,PUMP,1,vehicle_1
+2018,PUSH,1,vehicle_1
+2018,R/V,1,vehicle_1
+2018,R/V C,1,vehicle_1
+2018,RD/S,2,vehicle_1
+2018,RED T,1,vehicle_1
+2018,REFRI,1,vehicle_1
+2018,REFRIGERATED VAN,94,vehicle_1
+2018,RESCU,1,vehicle_1
+2018,RGS,1,vehicle_1
+2018,RMP,1,vehicle_1
+2018,ROADS,1,vehicle_1
+2018,RV,8,vehicle_1
+2018,SANIT,8,vehicle_1
+2018,SCHOO,21,vehicle_1
+2018,SCHOOL BUS,20,vehicle_1
+2018,SCOOT,21,vehicle_1
+2018,SCOOTER,1,vehicle_1
+2018,SEAGR,1,vehicle_1
+2018,SEDAN,106600,vehicle_1
+2018,SELF,5,vehicle_1
+2018,SELF-,1,vehicle_1
+2018,SEMI,3,vehicle_1
+2018,SEMI-,1,vehicle_1
+2018,SGWS,1,vehicle_1
+2018,SMART,1,vehicle_1
+2018,SNOW PLOW,24,vehicle_1
+2018,SPC,3,vehicle_1
+2018,SPEC,1,vehicle_1
+2018,SPRIN,4,vehicle_1
+2018,SPRINTER,1,vehicle_1
+2018,STAK,5,vehicle_1
+2018,STAKE OR RACK,26,vehicle_1
+2018,STATION WAGON/SPORT UTILITY VEHICLE,82847,vehicle_1
+2018,STREE,7,vehicle_1
+2018,SUBN,2,vehicle_1
+2018,SUV,1,vehicle_1
+2018,SWEEP,3,vehicle_1
+2018,SWT,1,vehicle_1
+2018,TANK,2,vehicle_1
+2018,TANKER,168,vehicle_1
+2018,TAXI,11681,vehicle_1
+2018,TOW,3,vehicle_1
+2018,TOW T,25,vehicle_1
+2018,TOW TRUCK,7,vehicle_1
+2018,TOW TRUCK / WRECKER,213,vehicle_1
+2018,TOW-T,1,vehicle_1
+2018,TOWER,2,vehicle_1
+2018,TR/KI,1,vehicle_1
+2018,TRAC,3,vehicle_1
+2018,TRACK,2,vehicle_1
+2018,TRACT,19,vehicle_1
+2018,TRACTOR TRUCK DIESEL,1916,vehicle_1
+2018,TRACTOR TRUCK GASOLINE,293,vehicle_1
+2018,TRAIL,73,vehicle_1
+2018,TRAILER,5,vehicle_1
+2018,TRK,3,vehicle_1
+2018,TRL,6,vehicle_1
+2018,TRLR,2,vehicle_1
+2018,"TRLR PLT,",1,vehicle_1
+2018,TRT,1,vehicle_1
+2018,TRUCK,63,vehicle_1
+2018,U.S. POSTA,1,vehicle_1
+2018,UHAUL,5,vehicle_1
+2018,ULILI,1,vehicle_1
+2018,UNK,4,vehicle_1
+2018,UNKNO,5,vehicle_1
+2018,UNKNOWN,1,vehicle_1
+2018,UNKOW,1,vehicle_1
+2018,UPS T,2,vehicle_1
+2018,US PO,2,vehicle_1
+2018,US POSTAL,1,vehicle_1
+2018,USPOS,1,vehicle_1
+2018,USPS,16,vehicle_1
+2018,USPS MAIL,1,vehicle_1
+2018,USPS TRUCK,1,vehicle_1
+2018,USPS2,1,vehicle_1
+2018,UTIL,5,vehicle_1
+2018,UTILI,14,vehicle_1
+2018,UTV,1,vehicle_1
+2018,VAN,1629,vehicle_1
+2018,VAN A,1,vehicle_1
+2018,VAN C,1,vehicle_1
+2018,VAN CAMPER,7,vehicle_1
+2018,VAN T,2,vehicle_1
+2018,VAN W,1,vehicle_1
+2018,VAN/B,1,vehicle_1
+2018,VAN/T,1,vehicle_1
+2018,VANETTE,2,vehicle_1
+2018,VERIZ,1,vehicle_1
+2018,WAGON,2,vehicle_1
+2018,WELL DRILLER,3,vehicle_1
+2018,WHEEL,2,vehicle_1
+2018,WHITE,2,vehicle_1
+2018,WINNE,1,vehicle_1
+2018,WORK,4,vehicle_1
+2018,WORKH,1,vehicle_1
+2018,YELLO,3,vehicle_1
+2019,197209,1,vehicle_1
+2019,2 DR SEDAN,15,vehicle_1
+2019,2015,1,vehicle_1
+2019,3 WHE,1,vehicle_1
+2019,3-DOOR,39,vehicle_1
+2019,35 FT,1,vehicle_1
+2019,4 DR SEDAN,124,vehicle_1
+2019,A,1,vehicle_1
+2019,ACCES,3,vehicle_1
+2019,AMB,6,vehicle_1
+2019,AMBU,16,vehicle_1
+2019,AMBUL,106,vehicle_1
+2019,AMBULANCE,534,vehicle_1
+2019,AMBULETTE,1,vehicle_1
+2019,AMULANCE,1,vehicle_1
+2019,APPOR,1,vehicle_1
+2019,ARMORED TRUCK,57,vehicle_1
+2019,ATTAC,1,vehicle_1
+2019,BACK,1,vehicle_1
+2019,BACKH,5,vehicle_1
+2019,BARRI,1,vehicle_1
+2019,BEVERAGE TRUCK,51,vehicle_1
+2019,BIKE,1658,vehicle_1
+2019,BK,1,vehicle_1
+2019,BOOM,1,vehicle_1
+2019,BOX,1,vehicle_1
+2019,BOX T,15,vehicle_1
+2019,BOX TRUCK,4222,vehicle_1
+2019,BOXTR,1,vehicle_1
+2019,BS,1,vehicle_1
+2019,BTM,1,vehicle_1
+2019,BUCKE,1,vehicle_1
+2019,BULK AGRICULTURE,9,vehicle_1
+2019,BULLD,1,vehicle_1
+2019,BUS,3530,vehicle_1
+2019,C1,2,vehicle_1
+2019,C3,1,vehicle_1
+2019,CAB,1,vehicle_1
+2019,CARRY ALL,294,vehicle_1
+2019,CAT P,1,vehicle_1
+2019,CAT.,1,vehicle_1
+2019,CATER,1,vehicle_1
+2019,CHASSIS CAB,120,vehicle_1
+2019,CITY,2,vehicle_1
+2019,CO,1,vehicle_1
+2019,COM,10,vehicle_1
+2019,COMER,1,vehicle_1
+2019,COMM,2,vehicle_1
+2019,COMM.,1,vehicle_1
+2019,COMME,16,vehicle_1
+2019,COMMERCIAL,1,vehicle_1
+2019,COMMU,1,vehicle_1
+2019,CONCR,1,vehicle_1
+2019,CONCRETE MIXER,82,vehicle_1
+2019,CONST,4,vehicle_1
+2019,CONT,1,vehicle_1
+2019,CONVERTIBLE,650,vehicle_1
+2019,COURI,2,vehicle_1
+2019,CRANE,2,vehicle_1
+2019,DELIV,18,vehicle_1
+2019,DELV,15,vehicle_1
+2019,DELVI,1,vehicle_1
+2019,DEPT VAN #,1,vehicle_1
+2019,DIRT,2,vehicle_1
+2019,DOLLY,1,vehicle_1
+2019,DOT T,1,vehicle_1
+2019,DUMP,617,vehicle_1
+2019,DUMP TRUCK,2,vehicle_1
+2019,DUMPS,1,vehicle_1
+2019,E - B,1,vehicle_1
+2019,E AMB,1,vehicle_1
+2019,E BIK,3,vehicle_1
+2019,E SCO,1,vehicle_1
+2019,E-BIK,86,vehicle_1
+2019,E-BIKE,20,vehicle_1
+2019,E-SCO,111,vehicle_1
+2019,E-SCOOTER,15,vehicle_1
+2019,E450,1,vehicle_1
+2019,ECONO,1,vehicle_1
+2019,ELECT,16,vehicle_1
+2019,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,2,vehicle_1
+2019,EXCAV,2,vehicle_1
+2019,F650,1,vehicle_1
+2019,FDNY,28,vehicle_1
+2019,FDNY EMS V,1,vehicle_1
+2019,FDNY TRUCK,5,vehicle_1
+2019,FEDEX,3,vehicle_1
+2019,FIRE,46,vehicle_1
+2019,FIRE TRUCK,5,vehicle_1
+2019,FIRET,12,vehicle_1
+2019,FIRETRUCK,1,vehicle_1
+2019,FLAT,6,vehicle_1
+2019,FLAT BED,451,vehicle_1
+2019,FLAT RACK,60,vehicle_1
+2019,FLAT/,2,vehicle_1
+2019,FLATB,1,vehicle_1
+2019,FOOD,1,vehicle_1
+2019,FOOD TRUCK,1,vehicle_1
+2019,FORD,4,vehicle_1
+2019,FORK,2,vehicle_1
+2019,FORKL,10,vehicle_1
+2019,FORKLIFT,1,vehicle_1
+2019,FRIEG,1,vehicle_1
+2019,FUEL,1,vehicle_1
+2019,G COM,2,vehicle_1
+2019,G SPC,1,vehicle_1
+2019,GARBA,7,vehicle_1
+2019,GARBAGE OR REFUSE,363,vehicle_1
+2019,GATOR,1,vehicle_1
+2019,GLASS RACK,1,vehicle_1
+2019,GOLF,4,vehicle_1
+2019,GOLF CART,1,vehicle_1
+2019,GOVER,1,vehicle_1
+2019,GRAIN,1,vehicle_1
+2019,GRUMM,1,vehicle_1
+2019,HI TA,1,vehicle_1
+2019,HINO,1,vehicle_1
+2019,HOPPER,4,vehicle_1
+2019,HORSE,3,vehicle_1
+2019,HRSE,1,vehicle_1
+2019,I-HAUL,1,vehicle_1
+2019,ICE C,1,vehicle_1
+2019,KUBOT,1,vehicle_1
+2019,L1,1,vehicle_1
+2019,LADDER TRU,1,vehicle_1
+2019,LIEBH,1,vehicle_1
+2019,LIFT BOOM,42,vehicle_1
+2019,LIMO,69,vehicle_1
+2019,LIMOU,1,vehicle_1
+2019,LIVESTOCK RACK,2,vehicle_1
+2019,LMB,1,vehicle_1
+2019,LTR,1,vehicle_1
+2019,LTRL,1,vehicle_1
+2019,LUNCH WAGON,6,vehicle_1
+2019,MAC T,1,vehicle_1
+2019,MACK,3,vehicle_1
+2019,MAIL,5,vehicle_1
+2019,MAIL TRUCK,2,vehicle_1
+2019,MINI,2,vehicle_1
+2019,MINIBIKE,3,vehicle_1
+2019,MINICYCLE,3,vehicle_1
+2019,MISSING,1377,vehicle_1
+2019,MOBIL,1,vehicle_1
+2019,MOPD,2,vehicle_1
+2019,MOPED,124,vehicle_1
+2019,MOTER,1,vehicle_1
+2019,MOTOR,5,vehicle_1
+2019,MOTOR HOME,1,vehicle_1
+2019,MOTORBIKE,49,vehicle_1
+2019,MOTORCYCLE,1084,vehicle_1
+2019,MOTORIZED HOME,8,vehicle_1
+2019,MOTORSCOOTER,95,vehicle_1
+2019,MOVIN,1,vehicle_1
+2019,MTA,1,vehicle_1
+2019,MTA B,5,vehicle_1
+2019,MTA BUS,1,vehicle_1
+2019,MULTI-WHEELED VEHICLE,14,vehicle_1
+2019,NAVIG,1,vehicle_1
+2019,NONE,1,vehicle_1
+2019,NTTRL,1,vehicle_1
+2019,NYCHA,1,vehicle_1
+2019,NYPD,2,vehicle_1
+2019,NYS A,1,vehicle_1
+2019,OMR,1,vehicle_1
+2019,OPEN BODY,14,vehicle_1
+2019,OTHER,1,vehicle_1
+2019,P/SH,1,vehicle_1
+2019,PALLET,11,vehicle_1
+2019,PARCE,1,vehicle_1
+2019,PAS,1,vehicle_1
+2019,PASSE,1,vehicle_1
+2019,PAY LOADER,1,vehicle_1
+2019,PAYLO,1,vehicle_1
+2019,PEDICAB,7,vehicle_1
+2019,PICK,3,vehicle_1
+2019,PICK-,5,vehicle_1
+2019,PICK-UP TRUCK,6278,vehicle_1
+2019,PICKU,6,vehicle_1
+2019,PICKUP WITH MOUNTED CAMPER,7,vehicle_1
+2019,PK,273,vehicle_1
+2019,PKUP,1,vehicle_1
+2019,POLIC,1,vehicle_1
+2019,POSTA,6,vehicle_1
+2019,POWER,3,vehicle_1
+2019,PRKS,1,vehicle_1
+2019,PSD,1,vehicle_1
+2019,PSH,1,vehicle_1
+2019,PU,1,vehicle_1
+2019,RANGE,1,vehicle_1
+2019,REFG,3,vehicle_1
+2019,REFRIGERATED VAN,78,vehicle_1
+2019,REP,1,vehicle_1
+2019,RESCU,1,vehicle_1
+2019,RMP,1,vehicle_1
+2019,RMP V,1,vehicle_1
+2019,ROAD,5,vehicle_1
+2019,RV,3,vehicle_1
+2019,RV/VAN,1,vehicle_1
+2019,SANIT,6,vehicle_1
+2019,SANTA,1,vehicle_1
+2019,SANTI,1,vehicle_1
+2019,SC,1,vehicle_1
+2019,SCHOO,19,vehicle_1
+2019,SCHOOL BUS,40,vehicle_1
+2019,SCOOT,21,vehicle_1
+2019,SCOOTER,1,vehicle_1
+2019,SEA,1,vehicle_1
+2019,SEDAN,94668,vehicle_1
+2019,SEGWA,1,vehicle_1
+2019,SELF,4,vehicle_1
+2019,SEMI,3,vehicle_1
+2019,SKATE,3,vehicle_1
+2019,SKID-,1,vehicle_1
+2019,SNOW,1,vehicle_1
+2019,SNOW PLOW,8,vehicle_1
+2019,SPC,1,vehicle_1
+2019,SPRIN,2,vehicle_1
+2019,SPRINTER V,1,vehicle_1
+2019,ST,3,vehicle_1
+2019,STAKE OR RACK,29,vehicle_1
+2019,STATION WAGON/SPORT UTILITY VEHICLE,79847,vehicle_1
+2019,STREE,7,vehicle_1
+2019,SUBN,2,vehicle_1
+2019,SUBUR,1,vehicle_1
+2019,SUV,1,vehicle_1
+2019,T880,1,vehicle_1
+2019,TANK,3,vehicle_1
+2019,TANKE,3,vehicle_1
+2019,TANKER,143,vehicle_1
+2019,TAXI,9823,vehicle_1
+2019,TE,1,vehicle_1
+2019,TIR,1,vehicle_1
+2019,TK,1,vehicle_1
+2019,TKTR,1,vehicle_1
+2019,TOW,1,vehicle_1
+2019,TOW T,13,vehicle_1
+2019,TOW TRUCK,6,vehicle_1
+2019,TOW TRUCK / WRECKER,211,vehicle_1
+2019,TOWE TRUCK,1,vehicle_1
+2019,TOWTR,1,vehicle_1
+2019,TRAC,4,vehicle_1
+2019,TRACK,1,vehicle_1
+2019,TRACK EXCA,1,vehicle_1
+2019,TRACT,19,vehicle_1
+2019,TRACTOR TRUCK DIESEL,1617,vehicle_1
+2019,TRACTOR TRUCK GASOLINE,219,vehicle_1
+2019,TRAIL,52,vehicle_1
+2019,TRAILER,6,vehicle_1
+2019,TRANS,1,vehicle_1
+2019,TRC,1,vehicle_1
+2019,TRK,3,vehicle_1
+2019,TRL,5,vehicle_1
+2019,TRLR,2,vehicle_1
+2019,TRUCK,40,vehicle_1
+2019,TTRAILER,1,vehicle_1
+2019,U-HAU,1,vehicle_1
+2019,UHAUL,1,vehicle_1
+2019,UHUAL,1,vehicle_1
+2019,UNK,3,vehicle_1
+2019,UNKNO,6,vehicle_1
+2019,UNKOW,1,vehicle_1
+2019,US PO,4,vehicle_1
+2019,USP M,1,vehicle_1
+2019,USPS,15,vehicle_1
+2019,UT,1,vehicle_1
+2019,UTIL,3,vehicle_1
+2019,UTILI,12,vehicle_1
+2019,VAN,1340,vehicle_1
+2019,VAN (,1,vehicle_1
+2019,VAN CAMPER,4,vehicle_1
+2019,VAN T,7,vehicle_1
+2019,VAN/T,1,vehicle_1
+2019,VANETTE,3,vehicle_1
+2019,VAV,1,vehicle_1
+2019,VESPA,1,vehicle_1
+2019,WAGON,5,vehicle_1
+2019,WELL DRILLER,3,vehicle_1
+2019,WHITE,1,vehicle_1
+2019,WHITE VAN,1,vehicle_1
+2019,WINEB,1,vehicle_1
+2019,YELLO,2,vehicle_1
+2019,YELLOWPOWE,1,vehicle_1
+2019,OMM,1,vehicle_1
+2019,ÄMBU,1,vehicle_1
+2020,0,1,vehicle_1
+2020,18 WHEELER,1,vehicle_1
+2020,1C,1,vehicle_1
+2020,2 DR SEDAN,14,vehicle_1
+2020,3-DOOR,20,vehicle_1
+2020,4 DR SEDAN,185,vehicle_1
+2020,7532433,1,vehicle_1
+2020,ABULANCE,1,vehicle_1
+2020,ALMBULANCE,1,vehicle_1
+2020,AMB,6,vehicle_1
+2020,AMBU,15,vehicle_1
+2020,AMBULACE,1,vehicle_1
+2020,AMBULANCE,649,vehicle_1
+2020,AMBULENCE,1,vehicle_1
+2020,AMBULETTE,2,vehicle_1
+2020,ARMORED TRUCK,30,vehicle_1
+2020,BACK HOE,1,vehicle_1
+2020,BACKH,1,vehicle_1
+2020,BACKHOE,1,vehicle_1
+2020,BEVERAGE TRUCK,22,vehicle_1
+2020,BICYCLE,1,vehicle_1
+2020,BIKE,1467,vehicle_1
+2020,BOBCAT,1,vehicle_1
+2020,BOBCAT FOR,1,vehicle_1
+2020,BOX,1,vehicle_1
+2020,BOX TRUCK,2060,vehicle_1
+2020,BUCKET TRU,1,vehicle_1
+2020,BULK AGRICULTURE,8,vehicle_1
+2020,BUS,1453,vehicle_1
+2020,C1,1,vehicle_1
+2020,CAMPER TRA,1,vehicle_1
+2020,CAN,1,vehicle_1
+2020,CARGO VAN,3,vehicle_1
+2020,CARRY ALL,132,vehicle_1
+2020,CAT,1,vehicle_1
+2020,CATAPILLAR,1,vehicle_1
+2020,CEMENT TRU,2,vehicle_1
+2020,CHASSIS CAB,94,vehicle_1
+2020,CHEVROLET,1,vehicle_1
+2020,CHEVY EXPR,1,vehicle_1
+2020,CITY,1,vehicle_1
+2020,CMIX,1,vehicle_1
+2020,COM,4,vehicle_1
+2020,COM TRANS,1,vehicle_1
+2020,COMMERCIAL,8,vehicle_1
+2020,CONCRETE MIXER,36,vehicle_1
+2020,CONVERTIBLE,315,vehicle_1
+2020,COURIER,2,vehicle_1
+2020,CROSS,1,vehicle_1
+2020,D/V WB,1,vehicle_1
+2020,DARK COLOR,1,vehicle_1
+2020,DELIVERY,4,vehicle_1
+2020,DELIVERY T,2,vehicle_1
+2020,DELIVERY V,3,vehicle_1
+2020,DELV,8,vehicle_1
+2020,DELVIERY,1,vehicle_1
+2020,DILEVERY T,1,vehicle_1
+2020,DIRT BIKE,1,vehicle_1
+2020,DOT EQUIPM,1,vehicle_1
+2020,DRILL RIG,1,vehicle_1
+2020,DUMP,319,vehicle_1
+2020,DUMP TRUCK,5,vehicle_1
+2020,E BIKE,1,vehicle_1
+2020,E REVEL SC,1,vehicle_1
+2020,E SKATE BO,1,vehicle_1
+2020,E-BIK,1,vehicle_1
+2020,E-BIKE,299,vehicle_1
+2020,E-SCOOTER,418,vehicle_1
+2020,E-SKATEBOA,1,vehicle_1
+2020,E-UNICYCLE,1,vehicle_1
+2020,EBIKE,1,vehicle_1
+2020,ELEC. UNIC,1,vehicle_1
+2020,ELECTRIC S,1,vehicle_1
+2020,EMERGENCY,1,vehicle_1
+2020,EMS,1,vehicle_1
+2020,EMS AMBULA,1,vehicle_1
+2020,ENCLOSED BODY - REMOVABLE ENCLOSURE,3,vehicle_1
+2020,ESCAVATOR,1,vehicle_1
+2020,ESU RESCUE,1,vehicle_1
+2020,F-250,1,vehicle_1
+2020,F150XL PIC,1,vehicle_1
+2020,F550,1,vehicle_1
+2020,FD LADDER,1,vehicle_1
+2020,FDNY,5,vehicle_1
+2020,FDNY #226,1,vehicle_1
+2020,FDNY AMBUL,12,vehicle_1
+2020,FDNY EMS,2,vehicle_1
+2020,FDNY EMT,1,vehicle_1
+2020,FDNY ENGIN,3,vehicle_1
+2020,FDNY FIRE,5,vehicle_1
+2020,FDNY FIRET,2,vehicle_1
+2020,FDNY LADDE,2,vehicle_1
+2020,FDNY TRUCK,5,vehicle_1
+2020,FEDEX,1,vehicle_1
+2020,FIRE ENGIN,4,vehicle_1
+2020,FIRE TRUCK,42,vehicle_1
+2020,FIRET TRUC,1,vehicle_1
+2020,FIRETRUCK,10,vehicle_1
+2020,FIRTRUCK,1,vehicle_1
+2020,FLAT,2,vehicle_1
+2020,FLAT BED,200,vehicle_1
+2020,FLAT BED T,1,vehicle_1
+2020,FLAT BED TRUCK,2,vehicle_1
+2020,FLAT RACK,26,vehicle_1
+2020,FLATBED,3,vehicle_1
+2020,FLATBED FR,1,vehicle_1
+2020,FOOD TRUCK,1,vehicle_1
+2020,FORD ECONO,1,vehicle_1
+2020,FORD SPRIN,1,vehicle_1
+2020,FORD VAN,2,vehicle_1
+2020,FORK LIFT,6,vehicle_1
+2020,FORKLIFT,4,vehicle_1
+2020,FORLIFT,1,vehicle_1
+2020,FREIG,1,vehicle_1
+2020,FREIG DELV,1,vehicle_1
+2020,FREIGHT,1,vehicle_1
+2020,FREIGHT FL,1,vehicle_1
+2020,FREIGHT TR,1,vehicle_1
+2020,FREIGHTLIN,1,vehicle_1
+2020,FRHT TRAIL,1,vehicle_1
+2020,FRONT-LOAD,1,vehicle_1
+2020,FUSION,1,vehicle_1
+2020,G AMB,1,vehicle_1
+2020,G COM,2,vehicle_1
+2020,GARBAGE OR REFUSE,192,vehicle_1
+2020,GARBAGE TR,4,vehicle_1
+2020,GATOR,1,vehicle_1
+2020,GEN AMBUL,1,vehicle_1
+2020,GO KART,1,vehicle_1
+2020,GOLF CART,3,vehicle_1
+2020,GOVERNMENT,3,vehicle_1
+2020,H1,1,vehicle_1
+2020,HD,1,vehicle_1
+2020,HEARSE,1,vehicle_1
+2020,HOPPER,1,vehicle_1
+2020,HORSE,1,vehicle_1
+2020,HORSE TRAI,1,vehicle_1
+2020,HRSE,2,vehicle_1
+2020,J1,1,vehicle_1
+2020,JOHN DEERE,1,vehicle_1
+2020,LADDER TRU,1,vehicle_1
+2020,LAWNMOWER,1,vehicle_1
+2020,LCOMM,1,vehicle_1
+2020,LEASED AMB,1,vehicle_1
+2020,LIFT BOOM,20,vehicle_1
+2020,LIGHT TRAI,2,vehicle_1
+2020,LIMO,56,vehicle_1
+2020,LIT DIRECT,1,vehicle_1
+2020,LIVESTOCK RACK,1,vehicle_1
+2020,LUNCH WAGON,2,vehicle_1
+2020,MAIL TRUCK,2,vehicle_1
+2020,MARKED VAN,1,vehicle_1
+2020,MECHANICAL,1,vehicle_1
+2020,MESSAGE SI,1,vehicle_1
+2020,MINIBIKE,7,vehicle_1
+2020,MINICYCLE,3,vehicle_1
+2020,MISSING,1074,vehicle_1
+2020,MOPED,169,vehicle_1
+2020,MOTOR SCOO,1,vehicle_1
+2020,MOTOR SKAT,1,vehicle_1
+2020,MOTORBIKE,68,vehicle_1
+2020,MOTORCYCLE,797,vehicle_1
+2020,MOTORIZED HOME,2,vehicle_1
+2020,MOTORSCOOT,1,vehicle_1
+2020,MOTORSCOOTER,63,vehicle_1
+2020,MOVING VAN,1,vehicle_1
+2020,MTA,2,vehicle_1
+2020,MTA BUS,1,vehicle_1
+2020,MTA TRUCK,1,vehicle_1
+2020,MULTI-WHEELED VEHICLE,14,vehicle_1
+2020,NA,1,vehicle_1
+2020,NAT GRID T,1,vehicle_1
+2020,NIU,1,vehicle_1
+2020,NYC AMBULA,1,vehicle_1
+2020,NYC EMS,1,vehicle_1
+2020,NYC FD,1,vehicle_1
+2020,NYNJ RAIL,1,vehicle_1
+2020,NYS AMBULA,1,vehicle_1
+2020,OMR,1,vehicle_1
+2020,OMS,1,vehicle_1
+2020,OPEN BODY,5,vehicle_1
+2020,ORION,1,vehicle_1
+2020,OTH,1,vehicle_1
+2020,P/SH,1,vehicle_1
+2020,PALLET,2,vehicle_1
+2020,PC,2,vehicle_1
+2020,PEDICAB,2,vehicle_1
+2020,PERM,1,vehicle_1
+2020,PICK,1,vehicle_1
+2020,PICK UP,7,vehicle_1
+2020,PICK UP TR,6,vehicle_1
+2020,PICK-UP TR,1,vehicle_1
+2020,PICK-UP TRUCK,2680,vehicle_1
+2020,PICKUP,2,vehicle_1
+2020,PICKUP TRU,1,vehicle_1
+2020,PICKUP WITH MOUNTED CAMPER,6,vehicle_1
+2020,PIGGY BACK,1,vehicle_1
+2020,PK,244,vehicle_1
+2020,POSTAL BUS,1,vehicle_1
+2020,POSTAL SER,1,vehicle_1
+2020,POSTAL TRU,5,vehicle_1
+2020,POSTAL VAN,1,vehicle_1
+2020,POWER SHOV,3,vehicle_1
+2020,PSD,1,vehicle_1
+2020,PUMPER,1,vehicle_1
+2020,PUSH SCOOT,1,vehicle_1
+2020,RAM PROMAS,1,vehicle_1
+2020,REFG,3,vehicle_1
+2020,REFRIGERATED VAN,14,vehicle_1
+2020,REFUSE TRU,1,vehicle_1
+2020,REP,1,vehicle_1
+2020,ROAD SWEEP,2,vehicle_1
+2020,SANITATION,1,vehicle_1
+2020,SANITATON,1,vehicle_1
+2020,SCHOOL BUS,30,vehicle_1
+2020,SCOOTER,7,vehicle_1
+2020,SE,1,vehicle_1
+2020,SEDAN,52787,vehicle_1
+2020,SELF INSUR,1,vehicle_1
+2020,SEMI TRAIL,1,vehicle_1
+2020,SKATEBOARD,2,vehicle_1
+2020,SKID LOADE,1,vehicle_1
+2020,SKYWATCH,1,vehicle_1
+2020,SLINGSHOT,1,vehicle_1
+2020,SMART CAR,1,vehicle_1
+2020,SNOW PLOW,8,vehicle_1
+2020,SPRINTER V,1,vehicle_1
+2020,STAK,2,vehicle_1
+2020,STAKE OR RACK,15,vehicle_1
+2020,STATION WAGON/SPORT UTILITY VEHICLE,40730,vehicle_1
+2020,STREET CLE,1,vehicle_1
+2020,STREET SWE,1,vehicle_1
+2020,SUBN WHI,1,vehicle_1
+2020,SUBR,1,vehicle_1
+2020,SUBURBAN,3,vehicle_1
+2020,SUV,1,vehicle_1
+2020,SWT,1,vehicle_1
+2020,TANK,1,vehicle_1
+2020,TANKER,73,vehicle_1
+2020,TAXI,3771,vehicle_1
+2020,TK,2,vehicle_1
+2020,TOW,2,vehicle_1
+2020,TOW TRUCK,11,vehicle_1
+2020,TOW TRUCK / WRECKER,111,vehicle_1
+2020,TR,1,vehicle_1
+2020,TR-TRAILER,1,vehicle_1
+2020,TRAC,4,vehicle_1
+2020,TRACTOR,4,vehicle_1
+2020,TRACTOR TR,4,vehicle_1
+2020,TRACTOR TRUCK DIESEL,890,vehicle_1
+2020,TRACTOR TRUCK GASOLINE,116,vehicle_1
+2020,TRAIL,1,vehicle_1
+2020,TRAILER,24,vehicle_1
+2020,TRAILOR,1,vehicle_1
+2020,TRC,1,vehicle_1
+2020,TRK,4,vehicle_1
+2020,TRL,1,vehicle_1
+2020,TRUCK,18,vehicle_1
+2020,TRUCK FLAT,1,vehicle_1
+2020,TRUCK TRAI,1,vehicle_1
+2020,TRUCK VAN,1,vehicle_1
+2020,TTAILER,1,vehicle_1
+2020,U HAUL TRU,1,vehicle_1
+2020,UNK,7,vehicle_1
+2020,UNK BOX TR,1,vehicle_1
+2020,UNKN,1,vehicle_1
+2020,UNKNOWN,13,vehicle_1
+2020,UPS TRUCK,1,vehicle_1
+2020,US POSTAL,1,vehicle_1
+2020,USPS,8,vehicle_1
+2020,USPS #7530,1,vehicle_1
+2020,USPS 88716,1,vehicle_1
+2020,USPS POSTA,1,vehicle_1
+2020,"USPS TRUC,",1,vehicle_1
+2020,USPS TRUCK,5,vehicle_1
+2020,USPS VAN,1,vehicle_1
+2020,USPS/GOVT,1,vehicle_1
+2020,UT,1,vehicle_1
+2020,UTIL,7,vehicle_1
+2020,UTILITY,6,vehicle_1
+2020,UTILITY TR,2,vehicle_1
+2020,UTILITY VE,1,vehicle_1
+2020,UTILITY WH,1,vehicle_1
+2020,UTILITY.,1,vehicle_1
+2020,VAN,680,vehicle_1
+2020,VAN CAMPER,3,vehicle_1
+2020,VAN TRUCK,3,vehicle_1
+2020,VAN/TRUCK,1,vehicle_1
+2020,VANETTE,1,vehicle_1
+2020,VMS,1,vehicle_1
+2020,WH FORD CO,1,vehicle_1
+2020,WHITE AMBU,1,vehicle_1
+2020,WORK VAN,3,vehicle_1
+2020,YELLOW CAB,1,vehicle_1
+2021,"""LIME MOPE",1,vehicle_1
+2021,12 PASSAGE,1,vehicle_1
+2021,12 PASSENG,1,vehicle_1
+2021,2 DR SEDAN,8,vehicle_1
+2021,3-DOOR,37,vehicle_1
+2021,4 DR SEDAN,81,vehicle_1
+2021,4DS,1,vehicle_1
+2021,50CC SCOOT,1,vehicle_1
+2021,994,1,vehicle_1
+2021,AMB,5,vehicle_1
+2021,AMBU,13,vehicle_1
+2021,AMBUKANCE,1,vehicle_1
+2021,AMBULACE,1,vehicle_1
+2021,AMBULANCE,816,vehicle_1
+2021,AMBULANE,2,vehicle_1
+2021,AMBULENCE,2,vehicle_1
+2021,AMBULETTE,1,vehicle_1
+2021,AMUBULANCE,1,vehicle_1
+2021,ARMORED TRUCK,25,vehicle_1
+2021,BACKHOE LO,1,vehicle_1
+2021,BEVERAGE TRUCK,22,vehicle_1
+2021,BIKE,1478,vehicle_1
+2021,BOBCAT,1,vehicle_1
+2021,BOOM LIFT,1,vehicle_1
+2021,BOX,2,vehicle_1
+2021,BOX TRUCK,1915,vehicle_1
+2021,BULK AGRICULTURE,5,vehicle_1
+2021,BULLDOZER,1,vehicle_1
+2021,BUS,1770,vehicle_1
+2021,C1,1,vehicle_1
+2021,CAMPER VAN,1,vehicle_1
+2021,CARGO VAN,1,vehicle_1
+2021,CARRIER,1,vehicle_1
+2021,CARRY ALL,145,vehicle_1
+2021,CATER,1,vehicle_1
+2021,CEMENT TRU,2,vehicle_1
+2021,CHASSIS CAB,88,vehicle_1
+2021,CHERV,1,vehicle_1
+2021,CITY,1,vehicle_1
+2021,CMIX,1,vehicle_1
+2021,CMIXER,1,vehicle_1
+2021,CO,1,vehicle_1
+2021,COM,7,vehicle_1
+2021,COMMERCIAL,8,vehicle_1
+2021,COMMERICAL,1,vehicle_1
+2021,CON ED TRU,1,vehicle_1
+2021,CONCRETE MIXER,25,vehicle_1
+2021,CONSTRUCTI,1,vehicle_1
+2021,CONVERTIBLE,245,vehicle_1
+2021,CRANE,1,vehicle_1
+2021,CRANE BOOM,1,vehicle_1
+2021,DELIVERY,2,vehicle_1
+2021,DELIVERY T,1,vehicle_1
+2021,DELV,1,vehicle_1
+2021,DELV BR,1,vehicle_1
+2021,DENT AND S,1,vehicle_1
+2021,DEPARTMENT,1,vehicle_1
+2021,DIRT BIKE,4,vehicle_1
+2021,DODGE,1,vehicle_1
+2021,DODGE RAM,1,vehicle_1
+2021,DUMP,332,vehicle_1
+2021,DUMP TRUCK,8,vehicle_1
+2021,DUMPSTER T,1,vehicle_1
+2021,E SCOOTER,1,vehicle_1
+2021,E-BIKE,944,vehicle_1
+2021,E-SCOOTER,489,vehicle_1
+2021,EC3,1,vehicle_1
+2021,ECONOLINE,1,vehicle_1
+2021,ELECTRIC S,4,vehicle_1
+2021,EMS,2,vehicle_1
+2021,EMS AMBULA,1,vehicle_1
+2021,EMS BUS,1,vehicle_1
+2021,EMS/VAN,1,vehicle_1
+2021,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,2,vehicle_1
+2021,ENCLOSED BODY - REMOVABLE ENCLOSURE,1,vehicle_1
+2021,ENGINE SP0,1,vehicle_1
+2021,ESCOOTER S,1,vehicle_1
+2021,ESU REP,1,vehicle_1
+2021,EXCAVATOR,3,vehicle_1
+2021,F550,1,vehicle_1
+2021,FDNY,5,vehicle_1
+2021,FDNY AMBUL,11,vehicle_1
+2021,FDNY CHIEF,1,vehicle_1
+2021,FDNY ENGIN,2,vehicle_1
+2021,FDNY FIRE,8,vehicle_1
+2021,FDNY FIRET,1,vehicle_1
+2021,FDNY LADDE,2,vehicle_1
+2021,FDNY TRUCK,7,vehicle_1
+2021,FIRE,3,vehicle_1
+2021,FIRE APPAR,1,vehicle_1
+2021,FIRE ENGIN,5,vehicle_1
+2021,FIRE TRUCK,46,vehicle_1
+2021,FIRETRUCK,13,vehicle_1
+2021,FLAT,1,vehicle_1
+2021,FLAT BED,200,vehicle_1
+2021,FLAT RACK,26,vehicle_1
+2021,FLATBED,1,vehicle_1
+2021,FLATBED PI,1,vehicle_1
+2021,FORD,3,vehicle_1
+2021,FORD SPRIN,1,vehicle_1
+2021,FORD VAN,4,vehicle_1
+2021,FORK LIFT,3,vehicle_1
+2021,FORKLIFT,6,vehicle_1
+2021,FREIG,1,vehicle_1
+2021,FREIGHT,1,vehicle_1
+2021,FRT,1,vehicle_1
+2021,G COM,1,vehicle_1
+2021,G PSD,2,vehicle_1
+2021,GARBAGE OR REFUSE,204,vehicle_1
+2021,GARBAGE TR,4,vehicle_1
+2021,GAS MO PED,1,vehicle_1
+2021,GAS POWERE,1,vehicle_1
+2021,GAS SCOOTE,3,vehicle_1
+2021,GLASS RACK,2,vehicle_1
+2021,GOLF CAR,1,vehicle_1
+2021,GOLF CART,3,vehicle_1
+2021,GRUMMAN LL,1,vehicle_1
+2021,HERTZ RAM,1,vehicle_1
+2021,HOPPER,4,vehicle_1
+2021,HORSE CARR,1,vehicle_1
+2021,HORSE TRAI,1,vehicle_1
+2021,HWH,1,vehicle_1
+2021,JEEP,1,vehicle_1
+2021,KICK SCOOT,1,vehicle_1
+2021,LADDER CO,1,vehicle_1
+2021,LIFT BOOM,26,vehicle_1
+2021,LIMO,45,vehicle_1
+2021,LIVESTOCK RACK,1,vehicle_1
+2021,LOCOMOTIVE,1,vehicle_1
+2021,LUNCH WAGON,6,vehicle_1
+2021,MACK,2,vehicle_1
+2021,MACK TRUCK,2,vehicle_1
+2021,MAIL TRUCK,1,vehicle_1
+2021,MAILTRUCK,2,vehicle_1
+2021,MERCEDES,1,vehicle_1
+2021,MINI BUS,1,vehicle_1
+2021,MINI SCHOO,1,vehicle_1
+2021,MINI VAN,2,vehicle_1
+2021,MINIBIKE,7,vehicle_1
+2021,MINICYCLE,6,vehicle_1
+2021,MISSING,1269,vehicle_1
+2021,MOPD,1,vehicle_1
+2021,MOPED,282,vehicle_1
+2021,MOTOR HOME,1,vehicle_1
+2021,MOTOR SCOO,4,vehicle_1
+2021,MOTORBIKE,82,vehicle_1
+2021,MOTORCYCLE,887,vehicle_1
+2021,MOTORIZED HOME,1,vehicle_1
+2021,MOTORSCOOT,2,vehicle_1
+2021,MOTORSCOOTER,93,vehicle_1
+2021,MOVING TRU,1,vehicle_1
+2021,MTA,1,vehicle_1
+2021,MTA BUS,6,vehicle_1
+2021,MTR H,1,vehicle_1
+2021,MULTI-WHEELED VEHICLE,16,vehicle_1
+2021,NONMOTORDS,1,vehicle_1
+2021,NYC AMBULA,1,vehicle_1
+2021,NYC FIRE T,1,vehicle_1
+2021,NYC SANITA,1,vehicle_1
+2021,NYPD TOW T,1,vehicle_1
+2021,NYPD VAN,1,vehicle_1
+2021,NYS AMBULA,4,vehicle_1
+2021,OML/OMNIBU,1,vehicle_1
+2021,OPEN BODY,10,vehicle_1
+2021,OTHER,1,vehicle_1
+2021,PALLET,3,vehicle_1
+2021,PAS,4,vehicle_1
+2021,PASS,1,vehicle_1
+2021,PASSENGER,5,vehicle_1
+2021,PC,3,vehicle_1
+2021,PEDICAB,3,vehicle_1
+2021,PICK UP,12,vehicle_1
+2021,PICK UP TR,2,vehicle_1
+2021,PICK WH,1,vehicle_1
+2021,PICK-UP,1,vehicle_1
+2021,PICK-UP TRUCK,2266,vehicle_1
+2021,PICKUP,6,vehicle_1
+2021,PICKUP TRU,3,vehicle_1
+2021,PICKUP WITH MOUNTED CAMPER,3,vehicle_1
+2021,PK,245,vehicle_1
+2021,PKUP,1,vehicle_1
+2021,POLICE REP,1,vehicle_1
+2021,POST OFFIC,2,vehicle_1
+2021,POSTAL TRU,1,vehicle_1
+2021,POSTAL VEH,1,vehicle_1
+2021,POWER LADD,1,vehicle_1
+2021,POWER SHOV,1,vehicle_1
+2021,PRO MASTER,1,vehicle_1
+2021,PSD,2,vehicle_1
+2021,PUMP,1,vehicle_1
+2021,PUMPER,1,vehicle_1
+2021,QUALITY TR,1,vehicle_1
+2021,RAM,1,vehicle_1
+2021,REFG,2,vehicle_1
+2021,REFRIGERATED VAN,30,vehicle_1
+2021,REVEL SCOO,1,vehicle_1
+2021,RGR,1,vehicle_1
+2021,ROAD SWEEP,1,vehicle_1
+2021,RV,2,vehicle_1
+2021,SANITAION,1,vehicle_1
+2021,SANITATION,3,vehicle_1
+2021,SANMEN COU,1,vehicle_1
+2021,SCHOOL BU,1,vehicle_1
+2021,SCHOOL BUS,25,vehicle_1
+2021,SCOOTER,23,vehicle_1
+2021,SCOOTER GA,1,vehicle_1
+2021,SEDAN,52443,vehicle_1
+2021,SEDONA,1,vehicle_1
+2021,SELF,2,vehicle_1
+2021,SELF INSUR,4,vehicle_1
+2021,SEMI,1,vehicle_1
+2021,SEMI TRAIL,1,vehicle_1
+2021,SHUTTLE BU,1,vehicle_1
+2021,SKATEBOARD,1,vehicle_1
+2021,SKYWATCH,1,vehicle_1
+2021,SMYELLSCHO,1,vehicle_1
+2021,SNOW PLOW,12,vehicle_1
+2021,SPARK150 S,1,vehicle_1
+2021,SPECIAL CO,1,vehicle_1
+2021,SPRINTER V,2,vehicle_1
+2021,STAKE OR RACK,18,vehicle_1
+2021,STATION WAGON/SPORT UTILITY VEHICLE,38752,vehicle_1
+2021,STREET CLE,1,vehicle_1
+2021,STREET SWE,1,vehicle_1
+2021,SUBN,1,vehicle_1
+2021,SUBN - AMB,1,vehicle_1
+2021,SUBURBAN,2,vehicle_1
+2021,SW/VAN,1,vehicle_1
+2021,TANK,2,vehicle_1
+2021,TANKER,68,vehicle_1
+2021,TAXI,2749,vehicle_1
+2021,TF,1,vehicle_1
+2021,TK,1,vehicle_1
+2021,TL,1,vehicle_1
+2021,TLC,1,vehicle_1
+2021,TLR,1,vehicle_1
+2021,TOW TRUCK,18,vehicle_1
+2021,TOW TRUCK / WRECKER,115,vehicle_1
+2021,TOYOTA,1,vehicle_1
+2021,TR,1,vehicle_1
+2021,TRAC,2,vehicle_1
+2021,TRACTOR TR,1,vehicle_1
+2021,TRACTOR TRUCK DIESEL,845,vehicle_1
+2021,TRACTOR TRUCK GASOLINE,98,vehicle_1
+2021,TRAILEE,1,vehicle_1
+2021,TRAILER,27,vehicle_1
+2021,TRAILER/FL,1,vehicle_1
+2021,TRUCK,19,vehicle_1
+2021,TRUCK COMM,1,vehicle_1
+2021,TRUCK TRAI,1,vehicle_1
+2021,U-HAUL MIN,1,vehicle_1
+2021,UHAL,1,vehicle_1
+2021,UNK,1,vehicle_1
+2021,UNKNOWN,9,vehicle_1
+2021,UNMARKED V,1,vehicle_1
+2021,UPS,1,vehicle_1
+2021,UPS TRUCK,1,vehicle_1
+2021,US MAIL TR,1,vehicle_1
+2021,US POSTAL,2,vehicle_1
+2021,USPS,3,vehicle_1
+2021,USPS MAIL,2,vehicle_1
+2021,USPS POSTA,1,vehicle_1
+2021,USPS TRUCK,4,vehicle_1
+2021,USPS VEHIC,1,vehicle_1
+2021,UTIL,5,vehicle_1
+2021,UTILITY,2,vehicle_1
+2021,UTILITY TR,2,vehicle_1
+2021,UTILITY VA,1,vehicle_1
+2021,UTILITY VE,4,vehicle_1
+2021,VAN,729,vehicle_1
+2021,VAN CAMPER,4,vehicle_1
+2021,VAN TRUCK,1,vehicle_1
+2021,VAN WH,1,vehicle_1
+2021,VAN/TRUCK,1,vehicle_1
+2021,VANETTE,2,vehicle_1
+2021,VMS,2,vehicle_1
+2021,WELL DRILLER,1,vehicle_1
+2021,WHITE VAN,1,vehicle_1
+2021,WORK TRUCK,1,vehicle_1
+2021,WORK VAN,2,vehicle_1
+2021,YAMAHA,1,vehicle_1
+2022,.,1,vehicle_1
+2022,100TH TRUC,1,vehicle_1
+2022,2 DR SEDAN,1,vehicle_1
+2022,2 WHEEL SC,1,vehicle_1
+2022,3-DOOR,39,vehicle_1
+2022,4 DR SEDAN,48,vehicle_1
+2022,50CC MINI,1,vehicle_1
+2022,50CC SCOOT,1,vehicle_1
+2022,7,1,vehicle_1
+2022,997,1,vehicle_1
+2022,999,1,vehicle_1
+2022,"A,N",1,vehicle_1
+2022,ABULANCE,1,vehicle_1
+2022,AMB,7,vehicle_1
+2022,AMBU,6,vehicle_1
+2022,AMBULACE,1,vehicle_1
+2022,AMBULANCE,712,vehicle_1
+2022,AMBULETTE,2,vehicle_1
+2022,APP,1,vehicle_1
+2022,ARMORED TRUCK,23,vehicle_1
+2022,ASPHALT RO,1,vehicle_1
+2022,BACKHOE,1,vehicle_1
+2022,BACKHOE RE,1,vehicle_1
+2022,BEVERAGE TRUCK,12,vehicle_1
+2022,BIKE,1686,vehicle_1
+2022,BOBCAT,1,vehicle_1
+2022,BOX TRUCK,1758,vehicle_1
+2022,BUCKET TRU,1,vehicle_1
+2022,BULK AGRICULTURE,5,vehicle_1
+2022,BUS,1881,vehicle_1
+2022,CARRIAGE,1,vehicle_1
+2022,CARRY ALL,115,vehicle_1
+2022,CAT FORKLI,1,vehicle_1
+2022,CHASSIS &,1,vehicle_1
+2022,CHASSIS CAB,83,vehicle_1
+2022,CITY OF NE,1,vehicle_1
+2022,CITY OWNED,1,vehicle_1
+2022,CITY VEHIC,1,vehicle_1
+2022,CITYWIDE,1,vehicle_1
+2022,COM,6,vehicle_1
+2022,COM DELIVE,1,vehicle_1
+2022,COMBINATIO,1,vehicle_1
+2022,COMMER VEH,1,vehicle_1
+2022,COMMERCIAL,15,vehicle_1
+2022,COMMERICAL,1,vehicle_1
+2022,CON ED TRU,2,vehicle_1
+2022,CONCRETE MIXER,35,vehicle_1
+2022,CONVERTIBLE,207,vehicle_1
+2022,CRF CARRIA,1,vehicle_1
+2022,D2,1,vehicle_1
+2022,DELIVERY,2,vehicle_1
+2022,DELIVERY T,3,vehicle_1
+2022,DELIVERY V,2,vehicle_1
+2022,DELV,3,vehicle_1
+2022,DIRT BIKE,2,vehicle_1
+2022,DUMP,324,vehicle_1
+2022,DUMP TRUCK,3,vehicle_1
+2022,DUMPTRUCK,1,vehicle_1
+2022,E BIKE,1,vehicle_1
+2022,E BIKE UNI,1,vehicle_1
+2022,E BIKE W P,1,vehicle_1
+2022,E SCOOTER,1,vehicle_1
+2022,E-BIKE,892,vehicle_1
+2022,E-SCOOTER,568,vehicle_1
+2022,ELE MOTORC,1,vehicle_1
+2022,ELECTRIC S,3,vehicle_1
+2022,ELECTRONIC,1,vehicle_1
+2022,EMS,1,vehicle_1
+2022,EMS BUS,1,vehicle_1
+2022,EMS FDNY B,1,vehicle_1
+2022,EMS TRUCK,1,vehicle_1
+2022,EMT AMBULA,1,vehicle_1
+2022,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,1,vehicle_1
+2022,EXCAVATOR,2,vehicle_1
+2022,F550,4,vehicle_1
+2022,F550 ESU R,1,vehicle_1
+2022,FD TRUCK,1,vehicle_1
+2022,FDNY,4,vehicle_1
+2022,FDNY AMBUL,9,vehicle_1
+2022,FDNY EMS,2,vehicle_1
+2022,FDNY ENGIN,1,vehicle_1
+2022,FDNY FIRE,7,vehicle_1
+2022,FDNY LADDE,1,vehicle_1
+2022,FDNY LADER,1,vehicle_1
+2022,FDNY TRUCK,5,vehicle_1
+2022,FED EX TRU,2,vehicle_1
+2022,FEDEX BOX,1,vehicle_1
+2022,FEDEX TRUC,1,vehicle_1
+2022,FIRE,1,vehicle_1
+2022,FIRE APPAR,1,vehicle_1
+2022,FIRE ENGIN,1,vehicle_1
+2022,FIRE TRUCK,35,vehicle_1
+2022,FIRE TRUVK,1,vehicle_1
+2022,FIRETRUCK,20,vehicle_1
+2022,FLAT BED,171,vehicle_1
+2022,FLAT RACK,40,vehicle_1
+2022,FLATBED TO,1,vehicle_1
+2022,FOOD CART,1,vehicle_1
+2022,FORD,4,vehicle_1
+2022,FORD PICKU,1,vehicle_1
+2022,FORK LIFT,4,vehicle_1
+2022,FORKLIFT,6,vehicle_1
+2022,FREIGHT,1,vehicle_1
+2022,FREIGHT TR,1,vehicle_1
+2022,FREIGHTLIN,2,vehicle_1
+2022,FRIEG,1,vehicle_1
+2022,GARBAGE,1,vehicle_1
+2022,GARBAGE OR REFUSE,216,vehicle_1
+2022,GARBAGE TR,7,vehicle_1
+2022,GAS MOPED,1,vehicle_1
+2022,GAS SCOOTE,2,vehicle_1
+2022,GATOR 4X4,1,vehicle_1
+2022,GMC ECOM,1,vehicle_1
+2022,GOLF CART,3,vehicle_1
+2022,GOVERNMENT,4,vehicle_1
+2022,GOVT,1,vehicle_1
+2022,HOPPER,5,vehicle_1
+2022,HOUSE ON W,2,vehicle_1
+2022,ICE CREAM,1,vehicle_1
+2022,IN LINE SK,1,vehicle_1
+2022,JETSKI,1,vehicle_1
+2022,LIFT,1,vehicle_1
+2022,LIFT BOOM,19,vehicle_1
+2022,LIMO,40,vehicle_1
+2022,LIMOUSINE,1,vehicle_1
+2022,LIVESTOCK RACK,2,vehicle_1
+2022,LOG,1,vehicle_1
+2022,LUNCH WAGON,6,vehicle_1
+2022,M2,1,vehicle_1
+2022,MAC,1,vehicle_1
+2022,MACK,1,vehicle_1
+2022,MAIL,1,vehicle_1
+2022,MAIL CARRI,1,vehicle_1
+2022,MAIL TRUCK,4,vehicle_1
+2022,MINI VAN,1,vehicle_1
+2022,MINIBIKE,3,vehicle_1
+2022,MINICYCLE,2,vehicle_1
+2022,MINIVAN,1,vehicle_1
+2022,MISSING,1461,vehicle_1
+2022,MOPAD,1,vehicle_1
+2022,MOPD,1,vehicle_1
+2022,MOPED,325,vehicle_1
+2022,MOPED 150C,1,vehicle_1
+2022,MOPPED,1,vehicle_1
+2022,MOTOR SCOO,3,vehicle_1
+2022,MOTORBIKE,62,vehicle_1
+2022,MOTORCYCLE,837,vehicle_1
+2022,MOTORIZED,2,vehicle_1
+2022,MOTORIZED HOME,2,vehicle_1
+2022,MOTORSCOOT,1,vehicle_1
+2022,MOTORSCOOTER,89,vehicle_1
+2022,MTA,1,vehicle_1
+2022,MTA BUS,5,vehicle_1
+2022,MTA VAN,1,vehicle_1
+2022,MULTI-WHEELED VEHICLE,14,vehicle_1
+2022,NJ TRANSIT,1,vehicle_1
+2022,NY CITY MT,1,vehicle_1
+2022,NYC PARKS,1,vehicle_1
+2022,NYC SANITA,1,vehicle_1
+2022,NYC TRANSI,1,vehicle_1
+2022,NYCHA VAN,1,vehicle_1
+2022,NYPD,1,vehicle_1
+2022,NYPD TOW T,1,vehicle_1
+2022,NYS AMBULA,1,vehicle_1
+2022,OPEN BODY,13,vehicle_1
+2022,OTHER,1,vehicle_1
+2022,P PSD,1,vehicle_1
+2022,PALLET,2,vehicle_1
+2022,PAS,1,vehicle_1
+2022,PAS (4DR S,1,vehicle_1
+2022,PASS,2,vehicle_1
+2022,PASSENGER,4,vehicle_1
+2022,PEDICAB,9,vehicle_1
+2022,PENSKE BOX,1,vehicle_1
+2022,PEPSI DELI,1,vehicle_1
+2022,PETIT CAB,1,vehicle_1
+2022,PICK UP,8,vehicle_1
+2022,PICK UP TR,4,vehicle_1
+2022,PICK-UP,1,vehicle_1
+2022,PICK-UP TR,3,vehicle_1
+2022,PICK-UP TRUCK,2196,vehicle_1
+2022,PICKUP,4,vehicle_1
+2022,PICKUP TRU,2,vehicle_1
+2022,PICKUP WITH MOUNTED CAMPER,2,vehicle_1
+2022,PK,244,vehicle_1
+2022,POLICE VEH,1,vehicle_1
+2022,POSTAL SER,1,vehicle_1
+2022,POSTAL TRU,2,vehicle_1
+2022,POWER SHOV,5,vehicle_1
+2022,PRINCIPLE,1,vehicle_1
+2022,PROMASTER,1,vehicle_1
+2022,PSD,2,vehicle_1
+2022,RAZOR150 M,1,vehicle_1
+2022,REFRIGERATED VAN,22,vehicle_1
+2022,REVEL,1,vehicle_1
+2022,RMP,1,vehicle_1
+2022,ROAD SWEEP,4,vehicle_1
+2022,RV,1,vehicle_1
+2022,RZ,1,vehicle_1
+2022,SANITATION,5,vehicle_1
+2022,SCHOOL BUS,21,vehicle_1
+2022,SCHOOLBUS,1,vehicle_1
+2022,SCOOTER,16,vehicle_1
+2022,SEDAN,48699,vehicle_1
+2022,SELF,2,vehicle_1
+2022,SELF INSUR,4,vehicle_1
+2022,SKATEBOARD,2,vehicle_1
+2022,SMART,1,vehicle_1
+2022,SNOW PLOW,19,vehicle_1
+2022,SONATA,1,vehicle_1
+2022,SP PURPOSE,2,vehicle_1
+2022,SPR,1,vehicle_1
+2022,SPRINTER V,5,vehicle_1
+2022,SPRINTER W,1,vehicle_1
+2022,SS,1,vehicle_1
+2022,STAK,1,vehicle_1
+2022,STAKE OR RACK,17,vehicle_1
+2022,STATION WAGON/SPORT UTILITY VEHICLE,36107,vehicle_1
+2022,STREET,1,vehicle_1
+2022,STREET SWE,2,vehicle_1
+2022,SUBURBAN,1,vehicle_1
+2022,SUV,5,vehicle_1
+2022,SWEEPER,1,vehicle_1
+2022,TANK,1,vehicle_1
+2022,TANKER,67,vehicle_1
+2022,TAXI,2657,vehicle_1
+2022,TCN,1,vehicle_1
+2022,TL,1,vehicle_1
+2022,TLC,1,vehicle_1
+2022,TOW,2,vehicle_1
+2022,TOW TRUCK,13,vehicle_1
+2022,TOW TRUCK / WRECKER,105,vehicle_1
+2022,TR,1,vehicle_1
+2022,TRACTOR,3,vehicle_1
+2022,TRACTOR TR,3,vehicle_1
+2022,TRACTOR TRUCK DIESEL,771,vehicle_1
+2022,TRACTOR TRUCK GASOLINE,128,vehicle_1
+2022,TRAILER,22,vehicle_1
+2022,TRANSIT,1,vehicle_1
+2022,TROLLEY RI,1,vehicle_1
+2022,TRUCK,16,vehicle_1
+2022,TRUCK W/TR,1,vehicle_1
+2022,U-HAUL,1,vehicle_1
+2022,UNK,7,vehicle_1
+2022,UNKNOWN,6,vehicle_1
+2022,UPS TRUCK,1,vehicle_1
+2022,US POSTAL,1,vehicle_1
+2022,USPCS,1,vehicle_1
+2022,USPS,4,vehicle_1
+2022,USPS MAIL,1,vehicle_1
+2022,USPS POSTA,1,vehicle_1
+2022,USPS SMALL,1,vehicle_1
+2022,USPS TRUCK,7,vehicle_1
+2022,USPS VAN,2,vehicle_1
+2022,UTIL,2,vehicle_1
+2022,UTILITY,9,vehicle_1
+2022,UTILITY TR,1,vehicle_1
+2022,UTILITY VE,1,vehicle_1
+2022,UTV,2,vehicle_1
+2022,VAN,605,vehicle_1
+2022,VAN CAMPER,1,vehicle_1
+2022,VAN TRUCK,2,vehicle_1
+2022,VERZION VA,1,vehicle_1
+2022,WELL DRILLER,1,vehicle_1
+2022,WORK TRUCK,1,vehicle_1
+2022,YELLOW TAX,1,vehicle_1
+2022,YW SCHOOL,1,vehicle_1
+2023,13,1,vehicle_1
+2023,18 WHEELER,1,vehicle_1
+2023,2 DR SEDAN,2,vehicle_1
+2023,3-DOOR,20,vehicle_1
+2023,4 DR SEDAN,30,vehicle_1
+2023,A,1,vehicle_1
+2023,ACCESS-A-R,1,vehicle_1
+2023,AMAZON TRU,1,vehicle_1
+2023,AMBALANCE,1,vehicle_1
+2023,AMBU,11,vehicle_1
+2023,AMBULANCE,724,vehicle_1
+2023,AMBULANVE,1,vehicle_1
+2023,AMBULENCE,3,vehicle_1
+2023,AMULANCE,1,vehicle_1
+2023,ARMORED TRUCK,21,vehicle_1
+2023,BACKHOE,1,vehicle_1
+2023,BEVERAGE TRUCK,17,vehicle_1
+2023,BIKE,1735,vehicle_1
+2023,BOOM LIFT,2,vehicle_1
+2023,BOOM MOPED,1,vehicle_1
+2023,BOX CAR,1,vehicle_1
+2023,BOX TRUCK,1540,vehicle_1
+2023,BOX VAN,1,vehicle_1
+2023,BOXTRUCK,1,vehicle_1
+2023,BREAD TRUC,1,vehicle_1
+2023,BULK AGRICULTURE,7,vehicle_1
+2023,BUS,1794,vehicle_1
+2023,BUS (OMNIB,1,vehicle_1
+2023,C1,4,vehicle_1
+2023,C2,1,vehicle_1
+2023,C3,1,vehicle_1
+2023,CAN,1,vehicle_1
+2023,CAR/SUV,1,vehicle_1
+2023,CARRY ALL,103,vehicle_1
+2023,CART,1,vehicle_1
+2023,CHASSIS CAB,82,vehicle_1
+2023,CHEV,1,vehicle_1
+2023,CHEVY,2,vehicle_1
+2023,COM,5,vehicle_1
+2023,COMMERCIAL,15,vehicle_1
+2023,COMMERIAL,1,vehicle_1
+2023,COMMERICAL,1,vehicle_1
+2023,COMMERICIA,1,vehicle_1
+2023,CONCRETE MIXER,33,vehicle_1
+2023,CONVERTIBLE,218,vehicle_1
+2023,COURIER,1,vehicle_1
+2023,CRANE,2,vehicle_1
+2023,D3,2,vehicle_1
+2023,DEL TRUCK,1,vehicle_1
+2023,DELIVERY,1,vehicle_1
+2023,DELIVERY T,5,vehicle_1
+2023,DELV,2,vehicle_1
+2023,DELV WH,1,vehicle_1
+2023,DODGE RAM,1,vehicle_1
+2023,DOT,1,vehicle_1
+2023,DOT TRUCK,1,vehicle_1
+2023,DOT VEHICL,1,vehicle_1
+2023,DUMP,273,vehicle_1
+2023,DUMP TRUCK,3,vehicle_1
+2023,E MOTORCYC,1,vehicle_1
+2023,E SCOOTER,2,vehicle_1
+2023,E-BIKE,891,vehicle_1
+2023,E-SCOOTER,560,vehicle_1
+2023,ELE. UNICY,1,vehicle_1
+2023,ELECTRIC C,1,vehicle_1
+2023,ELECTRIC M,2,vehicle_1
+2023,ELECTRIC S,4,vehicle_1
+2023,EMI- TRAIL,1,vehicle_1
+2023,EMS,2,vehicle_1
+2023,EMS BUS,1,vehicle_1
+2023,EMS TRUCK,1,vehicle_1
+2023,EMT AMBULA,1,vehicle_1
+2023,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,1,vehicle_1
+2023,F550,1,vehicle_1
+2023,FD AMBULAN,1,vehicle_1
+2023,FDNY,3,vehicle_1
+2023,FDNY AMBUL,14,vehicle_1
+2023,FDNY FIRE,6,vehicle_1
+2023,FDNY FIRET,3,vehicle_1
+2023,FDNY MECHA,1,vehicle_1
+2023,FDNY TRUCK,7,vehicle_1
+2023,FDNY UTILI,1,vehicle_1
+2023,FDNY VEHIC,1,vehicle_1
+2023,FDNY- FIRE,1,vehicle_1
+2023,FIRE ENGIN,4,vehicle_1
+2023,FIRE TRUCK,33,vehicle_1
+2023,FIRETRUCK,20,vehicle_1
+2023,FLAT BED,170,vehicle_1
+2023,FLAT RACK,46,vehicle_1
+2023,FLYWING MO,1,vehicle_1
+2023,FOOD CART,1,vehicle_1
+2023,FORD,1,vehicle_1
+2023,FORD AMBUL,1,vehicle_1
+2023,FORD COURI,1,vehicle_1
+2023,FORD F-150,1,vehicle_1
+2023,FORD F150,1,vehicle_1
+2023,FORD FF,1,vehicle_1
+2023,FORD TRANS,1,vehicle_1
+2023,FORK LIFT,3,vehicle_1
+2023,FORKLIFT,5,vehicle_1
+2023,FREIGHT VA,1,vehicle_1
+2023,FREIGHTLIN,1,vehicle_1
+2023,GARBAGE OR REFUSE,197,vehicle_1
+2023,GARBAGE TR,11,vehicle_1
+2023,GAS MOPED,4,vehicle_1
+2023,GAS SCOOTE,3,vehicle_1
+2023,GEICO,1,vehicle_1
+2023,GOLF CART,3,vehicle_1
+2023,GOLFCART,1,vehicle_1
+2023,GOVENMENT,1,vehicle_1
+2023,GOVERNMENT,1,vehicle_1
+2023,GOVT P/U T,1,vehicle_1
+2023,GRUMMAN LL,1,vehicle_1
+2023,HEAVY TRUC,1,vehicle_1
+2023,HORSE DRAW,1,vehicle_1
+2023,HORSE TRAI,1,vehicle_1
+2023,L1,2,vehicle_1
+2023,LADDER,1,vehicle_1
+2023,LADDER TRU,2,vehicle_1
+2023,LIABITIY,1,vehicle_1
+2023,LIFT BOOM,8,vehicle_1
+2023,LIM,1,vehicle_1
+2023,LIMO,51,vehicle_1
+2023,LOG,2,vehicle_1
+2023,LSV,1,vehicle_1
+2023,LUNCH WAGON,3,vehicle_1
+2023,MACK TRUCK,2,vehicle_1
+2023,MANPOWER S,1,vehicle_1
+2023,MANUAL SCO,1,vehicle_1
+2023,MARKED RMP,1,vehicle_1
+2023,MC,3,vehicle_1
+2023,MCY,3,vehicle_1
+2023,METRO TRAN,1,vehicle_1
+2023,MILITARY,1,vehicle_1
+2023,MILITARY V,1,vehicle_1
+2023,MINI BUS,1,vehicle_1
+2023,MINI VAHN,1,vehicle_1
+2023,MINIBIKE,5,vehicle_1
+2023,MINICYCLE,5,vehicle_1
+2023,MISSING,1555,vehicle_1
+2023,MOOPER,1,vehicle_1
+2023,MOPD,1,vehicle_1
+2023,MOPED,646,vehicle_1
+2023,MOPPED,1,vehicle_1
+2023,MOTOR SCOO,4,vehicle_1
+2023,MOTORBIKE,65,vehicle_1
+2023,MOTORCYCLE,964,vehicle_1
+2023,MOTORHOME,1,vehicle_1
+2023,MOTORIZED,1,vehicle_1
+2023,MOTORIZED HOME,2,vehicle_1
+2023,MOTORIZEDS,1,vehicle_1
+2023,MOTORSCOOTER,121,vehicle_1
+2023,MTA,1,vehicle_1
+2023,MTA BUS,8,vehicle_1
+2023,MTA TRANSI,2,vehicle_1
+2023,MULTI-WHEELED VEHICLE,8,vehicle_1
+2023,NISSA,1,vehicle_1
+2023,NYC FDNY #,1,vehicle_1
+2023,NYC FIRE T,1,vehicle_1
+2023,NYC SANITA,1,vehicle_1
+2023,NYS AMBULA,2,vehicle_1
+2023,OMNIBUS,2,vehicle_1
+2023,OMR,2,vehicle_1
+2023,OMS,1,vehicle_1
+2023,OMT,2,vehicle_1
+2023,OPEN BODY,8,vehicle_1
+2023,OTHER,1,vehicle_1
+2023,PALLET,4,vehicle_1
+2023,PAS,7,vehicle_1
+2023,PASS VAN,1,vehicle_1
+2023,PASSANGER,2,vehicle_1
+2023,PASSENGER,3,vehicle_1
+2023,PEDAL BIKE,1,vehicle_1
+2023,PEDICAB,13,vehicle_1
+2023,PICK,5,vehicle_1
+2023,PICK UP,6,vehicle_1
+2023,PICK UP TR,6,vehicle_1
+2023,PICK-UP,2,vehicle_1
+2023,PICK-UP TRUCK,2148,vehicle_1
+2023,PICKUP,7,vehicle_1
+2023,PICKUP TOW,1,vehicle_1
+2023,PICKUP TRU,4,vehicle_1
+2023,PICKUP WITH MOUNTED CAMPER,5,vehicle_1
+2023,PK,231,vehicle_1
+2023,POWER SHOV,1,vehicle_1
+2023,PROGRESSIV,1,vehicle_1
+2023,PSD,2,vehicle_1
+2023,RAZOR SCOO,1,vehicle_1
+2023,RED MOPED,1,vehicle_1
+2023,REF BOX TR,1,vehicle_1
+2023,REFG,2,vehicle_1
+2023,REFRIGERATED VAN,13,vehicle_1
+2023,REG,1,vehicle_1
+2023,REVEL MOPE,1,vehicle_1
+2023,RGS,1,vehicle_1
+2023,RMP,1,vehicle_1
+2023,ROAD SWEEP,6,vehicle_1
+2023,RV,2,vehicle_1
+2023,SANITATION,9,vehicle_1
+2023,SCHOOL BUS,20,vehicle_1
+2023,SCHOOLBUS,1,vehicle_1
+2023,SCOOTER,13,vehicle_1
+2023,SCOOTER GA,1,vehicle_1
+2023,SEDAN,44146,vehicle_1
+2023,SELF INSUR,1,vehicle_1
+2023,SKATEBOARD,1,vehicle_1
+2023,SMALL BUS,1,vehicle_1
+2023,SNOW PLOW,2,vehicle_1
+2023,SPC,2,vehicle_1
+2023,SPRINTER V,5,vehicle_1
+2023,STAK,2,vehicle_1
+2023,STAKE OR RACK,12,vehicle_1
+2023,STANDING S,1,vehicle_1
+2023,STATION WAGON/SPORT UTILITY VEHICLE,33413,vehicle_1
+2023,STREET SWE,7,vehicle_1
+2023,SUBAR,1,vehicle_1
+2023,SUBN,58,vehicle_1
+2023,SUV,1,vehicle_1
+2023,TANK,1,vehicle_1
+2023,TANKER,56,vehicle_1
+2023,TAXI,2566,vehicle_1
+2023,TK,1,vehicle_1
+2023,TL,1,vehicle_1
+2023,TOW,2,vehicle_1
+2023,TOW TRUCK,13,vehicle_1
+2023,TOW TRUCK / WRECKER,136,vehicle_1
+2023,TOW-TRUCK,1,vehicle_1
+2023,TOYOT,1,vehicle_1
+2023,TR,1,vehicle_1
+2023,TRACTOR,4,vehicle_1
+2023,TRACTOR TR,3,vehicle_1
+2023,TRACTOR TRUCK DIESEL,649,vehicle_1
+2023,TRACTOR TRUCK GASOLINE,85,vehicle_1
+2023,TRAFFIC TO,1,vehicle_1
+2023,TRAILER,25,vehicle_1
+2023,TRANSPORT,1,vehicle_1
+2023,TRUCK,19,vehicle_1
+2023,UHAUL,1,vehicle_1
+2023,UNK,4,vehicle_1
+2023,UNKNOWN,4,vehicle_1
+2023,UNKWOWN,1,vehicle_1
+2023,UPS TRUCK,1,vehicle_1
+2023,USPS,3,vehicle_1
+2023,USPS #6530,1,vehicle_1
+2023,USPS TRUCK,1,vehicle_1
+2023,USPS VEHIC,1,vehicle_1
+2023,UTIL,2,vehicle_1
+2023,UTILITY,3,vehicle_1
+2023,UTILITY TR,4,vehicle_1
+2023,UTILITY VE,4,vehicle_1
+2023,UTV BOBCAT,1,vehicle_1
+2023,VA,1,vehicle_1
+2023,VAN,596,vehicle_1
+2023,VAN (TRANS,2,vehicle_1
+2023,VAN CAMPER,2,vehicle_1
+2023,VAN TRUCK,6,vehicle_1
+2023,VANETTE,1,vehicle_1
+2023,WAG,1,vehicle_1
+2023,WAGON,4,vehicle_1
+2023,WASTE TRUC,1,vehicle_1
+2023,WELL DRILLER,1,vehicle_1
+2023,X AMB,1,vehicle_1
+2023,YALE FORK,1,vehicle_1
+2023,YELLOW BUS,1,vehicle_1
+2024,0000,1,vehicle_1
+2024,10 PAASENG,1,vehicle_1
+2024,3-DOOR,32,vehicle_1
+2024,4,1,vehicle_1
+2024,4 DR SEDAN,13,vehicle_1
+2024,4DOOR,1,vehicle_1
+2024,4DSD,2,vehicle_1
+2024,5,1,vehicle_1
+2024,A,2,vehicle_1
+2024,ACCESS A R,2,vehicle_1
+2024,ACCESS-A-R,1,vehicle_1
+2024,ALL TERRAI,1,vehicle_1
+2024,AMAZON TRU,1,vehicle_1
+2024,AMB,4,vehicle_1
+2024,AMBU,4,vehicle_1
+2024,AMBULANCE,548,vehicle_1
+2024,AMBULANCES,1,vehicle_1
+2024,AMBULANE,1,vehicle_1
+2024,AMBULETTE,2,vehicle_1
+2024,ARMORED TRUCK,17,vehicle_1
+2024,ASPHALT PA,1,vehicle_1
+2024,ATTECHMENT,1,vehicle_1
+2024,BEARCAT,1,vehicle_1
+2024,BEVERAGE TRUCK,8,vehicle_1
+2024,BICYCLE,1,vehicle_1
+2024,BIKE,1819,vehicle_1
+2024,BOBCAT,1,vehicle_1
+2024,BOX TRUCK,1418,vehicle_1
+2024,BULK AGRICULTURE,2,vehicle_1
+2024,BULLDOZER,1,vehicle_1
+2024,BUS,1764,vehicle_1
+2024,C1,6,vehicle_1
+2024,C3,1,vehicle_1
+2024,CAR CARRIE,1,vehicle_1
+2024,CARGO VAN,3,vehicle_1
+2024,CARRY ALL,113,vehicle_1
+2024,CEMENT TRU,2,vehicle_1
+2024,CHARTER BU,1,vehicle_1
+2024,CHASSIS CAB,78,vehicle_1
+2024,CITY BUS,1,vehicle_1
+2024,CITY OF NE,1,vehicle_1
+2024,CMIX,1,vehicle_1
+2024,COLLECTION,1,vehicle_1
+2024,COM,2,vehicle_1
+2024,COMM,1,vehicle_1
+2024,COMM TRAIL,1,vehicle_1
+2024,COMMERCIAL,11,vehicle_1
+2024,COMMERICAL,1,vehicle_1
+2024,CONCRETE MIXER,23,vehicle_1
+2024,CONSTRUCTI,1,vehicle_1
+2024,CONVERTIBLE,256,vehicle_1
+2024,COT,1,vehicle_1
+2024,COURIER,3,vehicle_1
+2024,CP,1,vehicle_1
+2024,D,1,vehicle_1
+2024,D1,3,vehicle_1
+2024,DELIVERY,3,vehicle_1
+2024,DELIVERY T,5,vehicle_1
+2024,DELIVERY V,1,vehicle_1
+2024,DELIVRY TR,1,vehicle_1
+2024,DEPT TOW T,1,vehicle_1
+2024,DETACHED T,2,vehicle_1
+2024,DIRT BIKE,1,vehicle_1
+2024,DOT,1,vehicle_1
+2024,DUMB TRUCK,1,vehicle_1
+2024,DUMP,324,vehicle_1
+2024,DUMP TRUCK,4,vehicle_1
+2024,E SCOOTER,1,vehicle_1
+2024,E-BIKE,660,vehicle_1
+2024,E-SCOOTER,524,vehicle_1
+2024,E1,2,vehicle_1
+2024,EBIKE,1,vehicle_1
+2024,ECONOLINE,2,vehicle_1
+2024,ELECTRIC M,3,vehicle_1
+2024,EMS,1,vehicle_1
+2024,EMS -BUS,1,vehicle_1
+2024,EMS BUS,3,vehicle_1
+2024,EMS TRUCK,2,vehicle_1
+2024,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,3,vehicle_1
+2024,EXCAVATOR,1,vehicle_1
+2024,F1,1,vehicle_1
+2024,F550,4,vehicle_1
+2024,FD AMBULAN,1,vehicle_1
+2024,FDNY,6,vehicle_1
+2024,FDNY 245 E,1,vehicle_1
+2024,FDNY AMBUL,9,vehicle_1
+2024,FDNY EMS,4,vehicle_1
+2024,FDNY EMS T,1,vehicle_1
+2024,FDNY EMS V,2,vehicle_1
+2024,FDNY EMS#1,1,vehicle_1
+2024,FDNY FIRE,9,vehicle_1
+2024,FDNY FIRET,1,vehicle_1
+2024,FDNY INSUR,1,vehicle_1
+2024,FDNY LADDE,1,vehicle_1
+2024,FDNY TRUCK,9,vehicle_1
+2024,FDNY VEHIC,1,vehicle_1
+2024,FIRE,1,vehicle_1
+2024,FIRE APPAR,1,vehicle_1
+2024,FIRE ENGIN,1,vehicle_1
+2024,FIRE TRUCK,27,vehicle_1
+2024,FIRETRUCK,7,vehicle_1
+2024,FLAT BED,162,vehicle_1
+2024,FLAT RACK,50,vehicle_1
+2024,FLATBED,3,vehicle_1
+2024,FLATBED TO,1,vehicle_1
+2024,FLEET,1,vehicle_1
+2024,FOOD TRAIL,1,vehicle_1
+2024,FOOD TRUCK,1,vehicle_1
+2024,FORD,3,vehicle_1
+2024,FORD EC2,1,vehicle_1
+2024,FORD TRANS,3,vehicle_1
+2024,FORK LIFT,4,vehicle_1
+2024,FORKLIFT,5,vehicle_1
+2024,FREIGHT,1,vehicle_1
+2024,FREIGHT TR,1,vehicle_1
+2024,FREIGHTLIN,1,vehicle_1
+2024,FREIGT VAN,1,vehicle_1
+2024,FRONT LOAD,1,vehicle_1
+2024,FUSO,1,vehicle_1
+2024,G,1,vehicle_1
+2024,G COM,1,vehicle_1
+2024,GARBAGE OR REFUSE,206,vehicle_1
+2024,GARBAGE ST,1,vehicle_1
+2024,GARBAGE TR,6,vehicle_1
+2024,GAS DIRT B,1,vehicle_1
+2024,GAS MOPED,2,vehicle_1
+2024,GAS SCOOTE,1,vehicle_1
+2024,GEICO,1,vehicle_1
+2024,GLBEN,1,vehicle_1
+2024,GOLF CART,8,vehicle_1
+2024,GOVERMENT,1,vehicle_1
+2024,GOVERNMENT,1,vehicle_1
+2024,GRAIN,1,vehicle_1
+2024,HONDA HRV,1,vehicle_1
+2024,HOPPER,2,vehicle_1
+2024,HORSE TRAI,1,vehicle_1
+2024,HOUSE ON W,1,vehicle_1
+2024,HUMVEE,1,vehicle_1
+2024,I1,1,vehicle_1
+2024,ICE CREAM,1,vehicle_1
+2024,KUBOTA BAC,1,vehicle_1
+2024,KW,1,vehicle_1
+2024,LADDER,1,vehicle_1
+2024,LANDSCAPIN,1,vehicle_1
+2024,LAWN MOWER,1,vehicle_1
+2024,LEU,1,vehicle_1
+2024,LIFT BOOM,19,vehicle_1
+2024,LIME SCOOT,1,vehicle_1
+2024,LIMO,54,vehicle_1
+2024,LIVESTOCK RACK,1,vehicle_1
+2024,LOG,1,vehicle_1
+2024,LUNCH WAGON,3,vehicle_1
+2024,MACK TRUCK,1,vehicle_1
+2024,MAIL TRUCK,1,vehicle_1
+2024,MC,1,vehicle_1
+2024,MCY,1,vehicle_1
+2024,MDX,1,vehicle_1
+2024,MERCEDES,1,vehicle_1
+2024,MINI VAN,2,vehicle_1
+2024,MINIBIKE,3,vehicle_1
+2024,MISSING,1574,vehicle_1
+2024,MIXER,1,vehicle_1
+2024,MO-PED,1,vehicle_1
+2024,MOBILITY S,1,vehicle_1
+2024,MOPED,858,vehicle_1
+2024,MOPED SCOO,1,vehicle_1
+2024,MOT,3,vehicle_1
+2024,MOTOR HOME,1,vehicle_1
+2024,MOTOR SCOO,2,vehicle_1
+2024,MOTORBIKE,71,vehicle_1
+2024,MOTORCYCLE,950,vehicle_1
+2024,MOTORIZED HOME,4,vehicle_1
+2024,MOTORIZEDS,1,vehicle_1
+2024,MOTORSCOOT,1,vehicle_1
+2024,MOTORSCOOTER,108,vehicle_1
+2024,MOVING TRU,1,vehicle_1
+2024,MTA,1,vehicle_1
+2024,MTA BUS,6,vehicle_1
+2024,MULTI-WHEELED VEHICLE,19,vehicle_1
+2024,NISSAN,1,vehicle_1
+2024,NOVA,1,vehicle_1
+2024,NYC,1,vehicle_1
+2024,NYC MTA BU,1,vehicle_1
+2024,NYC TRANSI,1,vehicle_1
+2024,NYFD AMBUL,1,vehicle_1
+2024,NYPD TRAFF,1,vehicle_1
+2024,OLD REPUBLIC,1,vehicle_1
+2024,ONE WHEEL,2,vehicle_1
+2024,OPEN BODY,7,vehicle_1
+2024,P/SH,1,vehicle_1
+2024,PALLET,7,vehicle_1
+2024,PAS,4,vehicle_1
+2024,PASS,1,vehicle_1
+2024,PASSANGER,1,vehicle_1
+2024,PASSENGER,5,vehicle_1
+2024,PEDICAB,15,vehicle_1
+2024,PICK,4,vehicle_1
+2024,PICK UP,6,vehicle_1
+2024,PICK UP TR,6,vehicle_1
+2024,PICK-UP,1,vehicle_1
+2024,PICK-UP TR,2,vehicle_1
+2024,PICK-UP TRUCK,2221,vehicle_1
+2024,PICKUP,2,vehicle_1
+2024,PICKUP TRU,3,vehicle_1
+2024,PICKUP WITH MOUNTED CAMPER,4,vehicle_1
+2024,PIGGY BACK,1,vehicle_1
+2024,PK,240,vehicle_1
+2024,PKUP,1,vehicle_1
+2024,POSTAL BOX,1,vehicle_1
+2024,POSTOFFICE,1,vehicle_1
+2024,PV HOLDING,1,vehicle_1
+2024,PVT AMBULA,1,vehicle_1
+2024,R.M.P.,1,vehicle_1
+2024,R/V,1,vehicle_1
+2024,RAZOR SCOO,1,vehicle_1
+2024,RD/S,1,vehicle_1
+2024,REFRIGERATED VAN,8,vehicle_1
+2024,REN,1,vehicle_1
+2024,REP,1,vehicle_1
+2024,RESCUE TRU,1,vehicle_1
+2024,RIV 2022,1,vehicle_1
+2024,RMP,2,vehicle_1
+2024,ROAD SWEEP,5,vehicle_1
+2024,RV,4,vehicle_1
+2024,SANITATION,2,vehicle_1
+2024,SAVANA,1,vehicle_1
+2024,SCHOOL BUS,34,vehicle_1
+2024,SCHOOL VAN,1,vehicle_1
+2024,SCOOTER,11,vehicle_1
+2024,SEDAN,41027,vehicle_1
+2024,SELF INSUR,3,vehicle_1
+2024,SELF-INSUR,1,vehicle_1
+2024,SEMI TRUCK,1,vehicle_1
+2024,SKATEBOARD,1,vehicle_1
+2024,SKID STEER,2,vehicle_1
+2024,SNOW PLOW,9,vehicle_1
+2024,SPC,1,vehicle_1
+2024,SPRINTER,1,vehicle_1
+2024,SPRINTER V,5,vehicle_1
+2024,SS,1,vehicle_1
+2024,STAKE OR RACK,17,vehicle_1
+2024,STAND UP S,2,vehicle_1
+2024,STANDING S,2,vehicle_1
+2024,STATION WA,1,vehicle_1
+2024,STATION WAGON/SPORT UTILITY VEHICLE,31393,vehicle_1
+2024,STREET SWE,2,vehicle_1
+2024,SUBN,91,vehicle_1
+2024,SUBN/VAN,1,vehicle_1
+2024,SUBURBAN,3,vehicle_1
+2024,SUV,3,vehicle_1
+2024,SW/SUV,1,vehicle_1
+2024,SWEEPER TR,1,vehicle_1
+2024,TANK,1,vehicle_1
+2024,TANKER,54,vehicle_1
+2024,TAXI,2637,vehicle_1
+2024,THOMAS,1,vehicle_1
+2024,TK,2,vehicle_1
+2024,TLC,1,vehicle_1
+2024,TOW,3,vehicle_1
+2024,TOW TRUCK,19,vehicle_1
+2024,TOW TRUCK / WRECKER,101,vehicle_1
+2024,TOYOT,1,vehicle_1
+2024,TRAC,1,vehicle_1
+2024,TRACK TRAI,1,vehicle_1
+2024,TRACTOR,1,vehicle_1
+2024,TRACTOR CR,1,vehicle_1
+2024,TRACTOR TR,3,vehicle_1
+2024,TRACTOR TRUCK DIESEL,600,vehicle_1
+2024,TRACTOR TRUCK GASOLINE,89,vehicle_1
+2024,TRAILER,23,vehicle_1
+2024,TRAILER CA,1,vehicle_1
+2024,TRALIER,1,vehicle_1
+2024,TRANSIT VA,1,vehicle_1
+2024,TRANSPORT,1,vehicle_1
+2024,TRANSPORTE,1,vehicle_1
+2024,TRK,1,vehicle_1
+2024,TRLR,1,vehicle_1
+2024,TRUCK,16,vehicle_1
+2024,TRUCK CRAN,1,vehicle_1
+2024,TRUCK/BUS,1,vehicle_1
+2024,TRUCK/VAN,1,vehicle_1
+2024,U-HAUL,2,vehicle_1
+2024,U-HAUL TRU,1,vehicle_1
+2024,UHAUL,1,vehicle_1
+2024,UNICYCLE,1,vehicle_1
+2024,UNK,3,vehicle_1
+2024,UNKNOWN,3,vehicle_1
+2024,UNKNOWN VE,1,vehicle_1
+2024,US MAIL #1,1,vehicle_1
+2024,US POSTAL,2,vehicle_1
+2024,USAA,1,vehicle_1
+2024,USPS,1,vehicle_1
+2024,USPS MAIL,1,vehicle_1
+2024,USPS TRUCK,3,vehicle_1
+2024,USPS VAN,1,vehicle_1
+2024,UTIL,1,vehicle_1
+2024,UTILITY,1,vehicle_1
+2024,UTILITY TR,1,vehicle_1
+2024,VAGON,1,vehicle_1
+2024,VAN,531,vehicle_1
+2024,VAN BUS,1,vehicle_1
+2024,VAN CAMPER,2,vehicle_1
+2024,VAN TRUCK,5,vehicle_1
+2024,VANETTE,1,vehicle_1
+2024,VOLVO,1,vehicle_1
+2024,WAGON,1,vehicle_1
+2024,WELL DRILLER,2,vehicle_1
+2024,WORK VAN,1,vehicle_1
+2024,X AMB,1,vehicle_1
+2024,X TRL,1,vehicle_1
+2024,YELLOW CAB,1,vehicle_1
+2024,YELLOW SCH,1,vehicle_1
+2024,Ð¥Ð 06,1,vehicle_1
+2025,18 WHEELER,1,vehicle_1
+2025,2 DR SEDAN,1,vehicle_1
+2025,3-DOOR,25,vehicle_1
+2025,4 DR SEDAN,15,vehicle_1
+2025,4DSD,1,vehicle_1
+2025,A,2,vehicle_1
+2025,ACCESS A RIDE,1,vehicle_1
+2025,ACCESS RIDE VAN,1,vehicle_1
+2025,ACCESS-ARIDE BUS,1,vehicle_1
+2025,AMAZON DEL,1,vehicle_1
+2025,AMAZON VAN,1,vehicle_1
+2025,AMB,6,vehicle_1
+2025,AMBU,9,vehicle_1
+2025,AMBULANCE,495,vehicle_1
+2025,AMBULANCE`,1,vehicle_1
+2025,AMBULENCE,3,vehicle_1
+2025,AMBULETTE,2,vehicle_1
+2025,ARMORED TRUCK,14,vehicle_1
+2025,BEVERAGE TRUCK,12,vehicle_1
+2025,BICYCLIST,1,vehicle_1
+2025,BIKE,1815,vehicle_1
+2025,BLACK SCOOTER,1,vehicle_1
+2025,BOBCAT,2,vehicle_1
+2025,BOX TRUCK,1321,vehicle_1
+2025,BOX TRUCKING,1,vehicle_1
+2025,BULK AGRICULTURE,4,vehicle_1
+2025,BUS,1671,vehicle_1
+2025,C1,2,vehicle_1
+2025,CADIL,1,vehicle_1
+2025,CARRY ALL,113,vehicle_1
+2025,CEMENT TRUCK,1,vehicle_1
+2025,CHASSIS CAB,68,vehicle_1
+2025,CITI BIKE,1,vehicle_1
+2025,CITY TRUCK,1,vehicle_1
+2025,COLUMBIA UNI,1,vehicle_1
+2025,COM,5,vehicle_1
+2025,COMERCIAL,1,vehicle_1
+2025,COMMERCIAL,18,vehicle_1
+2025,COMMERCIAL TRUCK,1,vehicle_1
+2025,COMMERCIAL TYPE,1,vehicle_1
+2025,COMMERCIAL VAN,3,vehicle_1
+2025,COMMMERICAL,1,vehicle_1
+2025,COMPACT SUV,1,vehicle_1
+2025,CONCRETE MIXER,23,vehicle_1
+2025,CONSTRUCTION,1,vehicle_1
+2025,CONVERTIBLE,262,vehicle_1
+2025,COURIER,2,vehicle_1
+2025,COURIER VAN,1,vehicle_1
+2025,D1,1,vehicle_1
+2025,DELIVERY TRUCK,3,vehicle_1
+2025,DELIVERY VAN,1,vehicle_1
+2025,DELV,1,vehicle_1
+2025,DIRT BIKE,10,vehicle_1
+2025,DOLLAR VAN,1,vehicle_1
+2025,DOS TRUCK,1,vehicle_1
+2025,DOT TRUCK,1,vehicle_1
+2025,DSNY,1,vehicle_1
+2025,DSNY SWEEPER,1,vehicle_1
+2025,DUMP,268,vehicle_1
+2025,DUMP TRUCK,10,vehicle_1
+2025,DUMP TRUCKS,1,vehicle_1
+2025,DUMP TRUK,1,vehicle_1
+2025,E BIKE,1,vehicle_1
+2025,E SCOOTER,3,vehicle_1
+2025,E-BIKE,548,vehicle_1
+2025,E-SCOOTER,177,vehicle_1
+2025,EBIKE,1,vehicle_1
+2025,ELECTRIC BIKE,1,vehicle_1
+2025,ELECTRIC M,2,vehicle_1
+2025,ELECTRIC SCOOTER,6,vehicle_1
+2025,EMS,5,vehicle_1
+2025,EMS AMBULANCE,1,vehicle_1
+2025,EMS AMBULENCE,1,vehicle_1
+2025,EMS BUS,1,vehicle_1
+2025,EMS FDNY,1,vehicle_1
+2025,EMS TRUCK,1,vehicle_1
+2025,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,1,vehicle_1
+2025,ENGINE 26,1,vehicle_1
+2025,ESCOOTER,1,vehicle_1
+2025,F550,1,vehicle_1
+2025,FARM VEHICLE,1,vehicle_1
+2025,FDNY,1,vehicle_1
+2025,FDNY AMBUL,3,vehicle_1
+2025,FDNY AMBULANCE,10,vehicle_1
+2025,FDNY ENG. 73,1,vehicle_1
+2025,FDNY ENGIN,1,vehicle_1
+2025,FDNY ENGINE 168,1,vehicle_1
+2025,FDNY FERRARA,1,vehicle_1
+2025,FDNY FIRE,1,vehicle_1
+2025,FDNY FIRE TRUCK,5,vehicle_1
+2025,FDNY FIRET,3,vehicle_1
+2025,FDNY FIRETRUCK,1,vehicle_1
+2025,FDNY LADDER,1,vehicle_1
+2025,FDNY LADDER 103,1,vehicle_1
+2025,FDNY LADDER 117,1,vehicle_1
+2025,FDNY TRUCK,3,vehicle_1
+2025,FDNY TRUCK 154,1,vehicle_1
+2025,FDNY VEHICLE,1,vehicle_1
+2025,FDNYTRUCKF,1,vehicle_1
+2025,FIRE APPAR,1,vehicle_1
+2025,FIRE APPARATUS,1,vehicle_1
+2025,FIRE DEPT TRUCK,1,vehicle_1
+2025,FIRE ENGIN,1,vehicle_1
+2025,FIRE ENGINE,2,vehicle_1
+2025,FIRE LADDER,1,vehicle_1
+2025,FIRE TRUCK,23,vehicle_1
+2025,FIRETRUCK,9,vehicle_1
+2025,FLAT BED,137,vehicle_1
+2025,FLAT RACK,38,vehicle_1
+2025,FLATBED TRUCK,1,vehicle_1
+2025,FOOD TRUCK,2,vehicle_1
+2025,FOR,1,vehicle_1
+2025,FORD,1,vehicle_1
+2025,FORD BLACK VAN,1,vehicle_1
+2025,FORD PICK GY,1,vehicle_1
+2025,FORD TRANSIT,1,vehicle_1
+2025,FORK LIFT,1,vehicle_1
+2025,FORKLIFT,13,vehicle_1
+2025,FORKLIFT VEHICLE,1,vehicle_1
+2025,FUSO TRUCK,1,vehicle_1
+2025,G AMB,1,vehicle_1
+2025,G PSD,1,vehicle_1
+2025,G2,1,vehicle_1
+2025,GARBAGE OR REFUSE,222,vehicle_1
+2025,GARBAGE TR,4,vehicle_1
+2025,GARBAGE TRUCK,4,vehicle_1
+2025,GATOR,2,vehicle_1
+2025,GLBEN,2,vehicle_1
+2025,GMC PICK UP,1,vehicle_1
+2025,GOLF CART,5,vehicle_1
+2025,GOVERNMENT,1,vehicle_1
+2025,H CARRIAGE,1,vehicle_1
+2025,H1,1,vehicle_1
+2025,HOSRE DRAWN CAB,1,vehicle_1
+2025,HOVERBOARD,1,vehicle_1
+2025,ICE CREAM TRUCK,3,vehicle_1
+2025,JOHN DEERE,1,vehicle_1
+2025,LADDER 169,1,vehicle_1
+2025,LIFT BOOM,10,vehicle_1
+2025,LIMO,53,vehicle_1
+2025,LIMOUSINE,1,vehicle_1
+2025,LIVESTOCK RACK,1,vehicle_1
+2025,LOG,1,vehicle_1
+2025,LUNCH WAGON,1,vehicle_1
+2025,MACK TRUCK,2,vehicle_1
+2025,MACKTRUCK,1,vehicle_1
+2025,MARKED VAN,1,vehicle_1
+2025,MEDALLION TAXI,1,vehicle_1
+2025,MERCEDES,1,vehicle_1
+2025,MINI VAN,1,vehicle_1
+2025,MINIBIKE,2,vehicle_1
+2025,MINICYCLE,1,vehicle_1
+2025,MISSING,1494,vehicle_1
+2025,MODEL CMS T4260,1,vehicle_1
+2025,MOPED,802,vehicle_1
+2025,MOPPED,1,vehicle_1
+2025,MOTOR SCOO,1,vehicle_1
+2025,MOTOR UNICYCLE,1,vehicle_1
+2025,MOTORBIKE,21,vehicle_1
+2025,MOTORCYCLE,977,vehicle_1
+2025,MOTORIZED HOME,1,vehicle_1
+2025,MOTORSCOOTER,31,vehicle_1
+2025,MTA,1,vehicle_1
+2025,MTA BUS,1,vehicle_1
+2025,MTA BUS COMPANY,1,vehicle_1
+2025,MULTI-WHEELED VEHICLE,4,vehicle_1
+2025,NINEBOT,1,vehicle_1
+2025,NYC FIRE T,1,vehicle_1
+2025,NYC SCHOOL BUS,1,vehicle_1
+2025,NYPD TOW TRUCK,1,vehicle_1
+2025,NYPD TOWTRUCK,1,vehicle_1
+2025,NYS AMBULANCE,3,vehicle_1
+2025,NYS INSURANCE,1,vehicle_1
+2025,OML,1,vehicle_1
+2025,OPEN BODY,5,vehicle_1
+2025,PALLET,7,vehicle_1
+2025,PANEL VAN,1,vehicle_1
+2025,PAS,8,vehicle_1
+2025,PASSENGER,3,vehicle_1
+2025,PEDICAB,11,vehicle_1
+2025,PICK UP,6,vehicle_1
+2025,PICK UP TR,1,vehicle_1
+2025,PICK UP TRUCK,6,vehicle_1
+2025,PICK-UP,1,vehicle_1
+2025,PICK-UP F-150,1,vehicle_1
+2025,PICK-UP TR,1,vehicle_1
+2025,PICK-UP TRUCK,2141,vehicle_1
+2025,PICKUP,3,vehicle_1
+2025,PICKUP TRU,1,vehicle_1
+2025,PICKUP TRUCK,3,vehicle_1
+2025,PICKUP WITH MOUNTED CAMPER,5,vehicle_1
+2025,PK,222,vehicle_1
+2025,PKUP,1,vehicle_1
+2025,PLOW,1,vehicle_1
+2025,POSTAL TRU,1,vehicle_1
+2025,POSTAL TRUCK,1,vehicle_1
+2025,POWER SHOV,3,vehicle_1
+2025,PROGRESSIV,1,vehicle_1
+2025,PSVAN,1,vehicle_1
+2025,QUADRICYCLE,1,vehicle_1
+2025,RAM,2,vehicle_1
+2025,RD/S,1,vehicle_1
+2025,REC VEHICLE,1,vehicle_1
+2025,REFRIGERATED VAN,12,vehicle_1
+2025,ROAD SWEEP,1,vehicle_1
+2025,ROAD SWEEPER,1,vehicle_1
+2025,RV,2,vehicle_1
+2025,SANITATION,4,vehicle_1
+2025,SANITATION TRUCK,5,vehicle_1
+2025,SCHOO LBUS,1,vehicle_1
+2025,SCHOOL BUS,27,vehicle_1
+2025,SCHOOL VAN,1,vehicle_1
+2025,SCOOTER,4,vehicle_1
+2025,SCOOTOR,1,vehicle_1
+2025,SEATED SCOOTER,1,vehicle_1
+2025,SEDAN,38785,vehicle_1
+2025,SELF INSURED,1,vehicle_1
+2025,SENIORCARE,1,vehicle_1
+2025,SKATEBOARD,2,vehicle_1
+2025,SKID STEER,1,vehicle_1
+2025,SMALL SCHOOLBUS,1,vehicle_1
+2025,SNOW PLOW,17,vehicle_1
+2025,SPRINTER,1,vehicle_1
+2025,SPRINTER 2500,1,vehicle_1
+2025,SPRINTER V,1,vehicle_1
+2025,SPRINTER VAN,3,vehicle_1
+2025,ST CLEAN TRUCK,1,vehicle_1
+2025,STAKE OR RACK,16,vehicle_1
+2025,STANDING SCOOTER,365,vehicle_1
+2025,STATE FARM,1,vehicle_1
+2025,STATION WAGON/SPORT UTILITY VEHICLE,28814,vehicle_1
+2025,STREET SWEEPER,1,vehicle_1
+2025,SUBN,16,vehicle_1
+2025,SURBURBAN,1,vehicle_1
+2025,SUV,1,vehicle_1
+2025,SW/SUV,1,vehicle_1
+2025,SWEEPER,2,vehicle_1
+2025,TANK TRUCK,1,vehicle_1
+2025,TANKER,59,vehicle_1
+2025,TAXI,2609,vehicle_1
+2025,TOOLCAT,1,vehicle_1
+2025,TOUR,1,vehicle_1
+2025,TOW TRUCK,20,vehicle_1
+2025,TOW TRUCK / WRECKER,100,vehicle_1
+2025,TOW-TRUCK,1,vehicle_1
+2025,TOWING TRUCK,1,vehicle_1
+2025,TOY MINI VAN,1,vehicle_1
+2025,TRAC,2,vehicle_1
+2025,TRACTOR,5,vehicle_1
+2025,TRACTOR TR,2,vehicle_1
+2025,TRACTOR TRAILER,1,vehicle_1
+2025,TRACTOR TRUCK DIESEL,568,vehicle_1
+2025,TRACTOR TRUCK GASOLINE,78,vehicle_1
+2025,TRAILER,20,vehicle_1
+2025,TRANSPORT VAN,2,vehicle_1
+2025,TRK-M1,1,vehicle_1
+2025,TRL,1,vehicle_1
+2025,TROLLEY,1,vehicle_1
+2025,TRUCK,14,vehicle_1
+2025,TWO WHEEL,1,vehicle_1
+2025,UNK,8,vehicle_1
+2025,UNKNOWN,8,vehicle_1
+2025,UNKNOWN TRUCK,1,vehicle_1
+2025,UNKOWN,1,vehicle_1
+2025,UPS TRUCK,2,vehicle_1
+2025,US POSTAL,1,vehicle_1
+2025,USPS,2,vehicle_1
+2025,USPS DELIV,1,vehicle_1
+2025,USPS TRUCK,3,vehicle_1
+2025,USPS VAN,1,vehicle_1
+2025,UTIL,2,vehicle_1
+2025,UTILITY,8,vehicle_1
+2025,UTILITY TRUCK,1,vehicle_1
+2025,VAN,558,vehicle_1
+2025,VAN CAMPER,3,vehicle_1
+2025,VAN TRUCK,4,vehicle_1
+2025,VERIZON TRUCK,1,vehicle_1
+2025,VOLKS,1,vehicle_1
+2025,WHITE SUBURBAN,1,vehicle_1
+2025,WINNIEBAGO J 32,1,vehicle_1
+2025,WORK TRUCK,1,vehicle_1
+2025,X COM,1,vehicle_1
+2025,YELLOW BUS,2,vehicle_1
+2025,YELLOWBUS,1,vehicle_1
+2025,YELLOWSCHO,1,vehicle_1
+2017,.,1,vehicle_2
+2017,0,1,vehicle_2
+2017,000,1,vehicle_2
+2017,12 FE,1,vehicle_2
+2017,18 WH,1,vehicle_2
+2017,2 DR SEDAN,2,vehicle_2
+2017,3 WHE,1,vehicle_2
+2017,3-DOOR,44,vehicle_2
+2017,3-WHE,1,vehicle_2
+2017,4 DR SEDAN,33,vehicle_2
+2017,4DR,1,vehicle_2
+2017,4DS,1,vehicle_2
+2017,600AJ,1,vehicle_2
+2017,ACCEE,1,vehicle_2
+2017,ACCES,3,vehicle_2
+2017,ALL-TERRAIN VEHICLE,1,vehicle_2
+2017,AMB,4,vehicle_2
+2017,AMBU,15,vehicle_2
+2017,AMBUL,107,vehicle_2
+2017,AMBULANCE,290,vehicle_2
+2017,AP,1,vehicle_2
+2017,APP C,1,vehicle_2
+2017,APPOR,1,vehicle_2
+2017,ARIEL,1,vehicle_2
+2017,ARMOR,1,vehicle_2
+2017,ARMORED TRUCK,64,vehicle_2
+2017,BACK,3,vehicle_2
+2017,BACKH,8,vehicle_2
+2017,BEVERAGE TRUCK,55,vehicle_2
+2017,BIG R,1,vehicle_2
+2017,BIKE,4092,vehicle_2
+2017,BLUE,1,vehicle_2
+2017,BOAT,1,vehicle_2
+2017,BOBCA,7,vehicle_2
+2017,BOOM,1,vehicle_2
+2017,BOX,1,vehicle_2
+2017,BOX T,28,vehicle_2
+2017,BOX TRUCK,4839,vehicle_2
+2017,BROOM,1,vehicle_2
+2017,BULK AGRICULTURE,19,vehicle_2
+2017,BULLD,3,vehicle_2
+2017,BUS,3477,vehicle_2
+2017,BUS M,1,vehicle_2
+2017,BUS Y,1,vehicle_2
+2017,BUSS,1,vehicle_2
+2017,C-1,1,vehicle_2
+2017,CAB,1,vehicle_2
+2017,CAMP,1,vehicle_2
+2017,CAMPE,1,vehicle_2
+2017,CAR C,1,vehicle_2
+2017,CARGO,3,vehicle_2
+2017,CARRI,1,vehicle_2
+2017,CARRY ALL,488,vehicle_2
+2017,CAT,1,vehicle_2
+2017,CAT 4,1,vehicle_2
+2017,CATER,4,vehicle_2
+2017,CEMEN,4,vehicle_2
+2017,CHASSIS CAB,120,vehicle_2
+2017,CLEAN,2,vehicle_2
+2017,CMIX,2,vehicle_2
+2017,CO,1,vehicle_2
+2017,COM,12,vehicle_2
+2017,COM T,2,vehicle_2
+2017,COM/A,1,vehicle_2
+2017,COMM,2,vehicle_2
+2017,COMM TRK,1,vehicle_2
+2017,COMME,18,vehicle_2
+2017,CONCRETE MIXER,95,vehicle_2
+2017,CONST,5,vehicle_2
+2017,CONVERTIBLE,521,vehicle_2
+2017,COURI,1,vehicle_2
+2017,CRANE,3,vehicle_2
+2017,CT,1,vehicle_2
+2017,DEL T,1,vehicle_2
+2017,DELIV,27,vehicle_2
+2017,DELIVERY T,1,vehicle_2
+2017,DELV,7,vehicle_2
+2017,DELV.,1,vehicle_2
+2017,DELVR,1,vehicle_2
+2017,DEP V,1,vehicle_2
+2017,DETAC,1,vehicle_2
+2017,DIRT,1,vehicle_2
+2017,DLEV,1,vehicle_2
+2017,DLVR,1,vehicle_2
+2017,DOT #,1,vehicle_2
+2017,DOT T,1,vehicle_2
+2017,DOT V,1,vehicle_2
+2017,DRONE,1,vehicle_2
+2017,DSNY,1,vehicle_2
+2017,DUMP,718,vehicle_2
+2017,DUMPS,1,vehicle_2
+2017,DUMPSTER,1,vehicle_2
+2017,DUMPT,1,vehicle_2
+2017,E BIK,4,vehicle_2
+2017,E COM,2,vehicle_2
+2017,E-BIK,4,vehicle_2
+2017,E250,1,vehicle_2
+2017,E450,1,vehicle_2
+2017,EBIKE,4,vehicle_2
+2017,ECONO,1,vehicle_2
+2017,ELEC,1,vehicle_2
+2017,ELECT,20,vehicle_2
+2017,ELECTRIC S,1,vehicle_2
+2017,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,2,vehicle_2
+2017,ENCLOSED BODY - REMOVABLE ENCLOSURE,1,vehicle_2
+2017,ENGI,1,vehicle_2
+2017,ES,1,vehicle_2
+2017,EXCAV,4,vehicle_2
+2017,EXPRE,1,vehicle_2
+2017,F350,2,vehicle_2
+2017,FDNY,36,vehicle_2
+2017,FIRE,78,vehicle_2
+2017,FIRET,19,vehicle_2
+2017,FLAT,9,vehicle_2
+2017,FLAT BED,437,vehicle_2
+2017,FLAT RACK,51,vehicle_2
+2017,FLATB,6,vehicle_2
+2017,FLEET,1,vehicle_2
+2017,FLLET,1,vehicle_2
+2017,FOOD,3,vehicle_2
+2017,FOOR,1,vehicle_2
+2017,FOOT,1,vehicle_2
+2017,FORD,2,vehicle_2
+2017,FORK,11,vehicle_2
+2017,FORKL,32,vehicle_2
+2017,FORKLIFT,1,vehicle_2
+2017,FORTL,1,vehicle_2
+2017,FRE,1,vehicle_2
+2017,FREIG,7,vehicle_2
+2017,FRONT,3,vehicle_2
+2017,G OMR,1,vehicle_2
+2017,G PAS,1,vehicle_2
+2017,GARBA,11,vehicle_2
+2017,GARBAGE OR REFUSE,362,vehicle_2
+2017,GARBAGE TR,1,vehicle_2
+2017,GATOR,2,vehicle_2
+2017,GENIE,1,vehicle_2
+2017,GLASS RACK,6,vehicle_2
+2017,GLBEN,1,vehicle_2
+2017,GOLF,2,vehicle_2
+2017,GOVER,2,vehicle_2
+2017,HEIL,1,vehicle_2
+2017,HINO,1,vehicle_2
+2017,HOPPER,1,vehicle_2
+2017,HORSE,5,vehicle_2
+2017,HOUSE,1,vehicle_2
+2017,HUMME,1,vehicle_2
+2017,IMPAL,1,vehicle_2
+2017,INTER,1,vehicle_2
+2017,INTL,1,vehicle_2
+2017,IP,1,vehicle_2
+2017,JEEP,1,vehicle_2
+2017,JOHN,1,vehicle_2
+2017,JUNST,1,vehicle_2
+2017,LADD,1,vehicle_2
+2017,LEFT,1,vehicle_2
+2017,LIFT,1,vehicle_2
+2017,LIFT BOOM,24,vehicle_2
+2017,LIGHT,2,vehicle_2
+2017,LIGHT TOWE,1,vehicle_2
+2017,LIMO,4,vehicle_2
+2017,LIMOU,1,vehicle_2
+2017,LIVER,3,vehicle_2
+2017,LIVESTOCK RACK,5,vehicle_2
+2017,LLV,1,vehicle_2
+2017,LOADE,1,vehicle_2
+2017,LOG,4,vehicle_2
+2017,LUNCH WAGON,6,vehicle_2
+2017,M/A,1,vehicle_2
+2017,MAC 1,1,vehicle_2
+2017,MACK,6,vehicle_2
+2017,MAIL,2,vehicle_2
+2017,METAL,1,vehicle_2
+2017,MINI,6,vehicle_2
+2017,MINIBIKE,4,vehicle_2
+2017,MINICYCLE,1,vehicle_2
+2017,MINIV,1,vehicle_2
+2017,MISSING,46247,vehicle_2
+2017,MOPED,92,vehicle_2
+2017,MOPED/SCOO,1,vehicle_2
+2017,MOTOR,10,vehicle_2
+2017,MOTORBIKE,49,vehicle_2
+2017,MOTORCYCLE,867,vehicle_2
+2017,MOTORIZED HOME,5,vehicle_2
+2017,MOTORSCOOTER,79,vehicle_2
+2017,MOVIE,1,vehicle_2
+2017,MP,1,vehicle_2
+2017,MTA,2,vehicle_2
+2017,MTA B,6,vehicle_2
+2017,MTA T,1,vehicle_2
+2017,MULTI-WHEELED VEHICLE,7,vehicle_2
+2017,NAA,1,vehicle_2
+2017,NAVIG,1,vehicle_2
+2017,NISSA,1,vehicle_2
+2017,NOT I,1,vehicle_2
+2017,NYC F,1,vehicle_2
+2017,NYC M,1,vehicle_2
+2017,NYC S,2,vehicle_2
+2017,NYPD,1,vehicle_2
+2017,NYPD SIGNA,1,vehicle_2
+2017,OFF R,1,vehicle_2
+2017,OML,2,vehicle_2
+2017,OMT,1,vehicle_2
+2017,OPEN BODY,6,vehicle_2
+2017,OTHER,4,vehicle_2
+2017,P/SH,5,vehicle_2
+2017,PALLET,11,vehicle_2
+2017,PAS,10,vehicle_2
+2017,PAS V,1,vehicle_2
+2017,PASSE,1,vehicle_2
+2017,PC,5,vehicle_2
+2017,PEDIC,1,vehicle_2
+2017,PEDICAB,9,vehicle_2
+2017,PETER,1,vehicle_2
+2017,PICK,14,vehicle_2
+2017,PICK-,1,vehicle_2
+2017,PICK-UP TRUCK,6370,vehicle_2
+2017,PICKU,9,vehicle_2
+2017,PICKUP WITH MOUNTED CAMPER,4,vehicle_2
+2017,PISH,1,vehicle_2
+2017,PK,387,vehicle_2
+2017,PLOW,1,vehicle_2
+2017,POLIC,2,vehicle_2
+2017,POST,1,vehicle_2
+2017,POSTA,12,vehicle_2
+2017,POWER,2,vehicle_2
+2017,PSD,2,vehicle_2
+2017,PUSH,1,vehicle_2
+2017,PZ,2,vehicle_2
+2017,RAM,1,vehicle_2
+2017,RD/S,3,vehicle_2
+2017,"RED,",1,vehicle_2
+2017,REFG,4,vehicle_2
+2017,REFRIGERATED VAN,117,vehicle_2
+2017,REP,2,vehicle_2
+2017,RMP,1,vehicle_2
+2017,RMP V,1,vehicle_2
+2017,ROAD,6,vehicle_2
+2017,ROLLE,1,vehicle_2
+2017,RV,6,vehicle_2
+2017,SANAT,1,vehicle_2
+2017,SANIT,14,vehicle_2
+2017,SBN,2,vehicle_2
+2017,SCAFF,1,vehicle_2
+2017,SCHOO,21,vehicle_2
+2017,SCHOOL BUS,39,vehicle_2
+2017,SCISS,2,vehicle_2
+2017,SCL,1,vehicle_2
+2017,SCOO,1,vehicle_2
+2017,SCOOT,22,vehicle_2
+2017,SEDAN,85693,vehicle_2
+2017,SELF,9,vehicle_2
+2017,SEMI,5,vehicle_2
+2017,SEMI-,2,vehicle_2
+2017,SEN,1,vehicle_2
+2017,SKATE,1,vehicle_2
+2017,SMALL TRAC,1,vehicle_2
+2017,SMART,1,vehicle_2
+2017,SNOW,1,vehicle_2
+2017,SNOW PLOW,19,vehicle_2
+2017,SNOWMOBILE,2,vehicle_2
+2017,SPEAC,1,vehicle_2
+2017,SPRIN,1,vehicle_2
+2017,STAK,3,vehicle_2
+2017,STAKE OR RACK,25,vehicle_2
+2017,STATION WAGON/SPORT UTILITY VEHICLE,61055,vehicle_2
+2017,STERL,1,vehicle_2
+2017,STREE,8,vehicle_2
+2017,SUBN,11,vehicle_2
+2017,SUBN-,1,vehicle_2
+2017,SUBUR,5,vehicle_2
+2017,SUV,3,vehicle_2
+2017,SWEEP,1,vehicle_2
+2017,TANDU,1,vehicle_2
+2017,TANK,4,vehicle_2
+2017,TANKE,2,vehicle_2
+2017,TANKER,136,vehicle_2
+2017,TAXI,8517,vehicle_2
+2017,TLR,1,vehicle_2
+2017,TOW,3,vehicle_2
+2017,TOW R,1,vehicle_2
+2017,TOW T,13,vehicle_2
+2017,TOW TRUCK,8,vehicle_2
+2017,TOW TRUCK / WRECKER,214,vehicle_2
+2017,TOWER,1,vehicle_2
+2017,TR/C,1,vehicle_2
+2017,TRAC,3,vehicle_2
+2017,TRACK,2,vehicle_2
+2017,TRACT,24,vehicle_2
+2017,TRACTOR TRUCK DIESEL,1801,vehicle_2
+2017,TRACTOR TRUCK GASOLINE,339,vehicle_2
+2017,TRAI,1,vehicle_2
+2017,TRAIL,91,vehicle_2
+2017,TRAILER,2,vehicle_2
+2017,TRC,1,vehicle_2
+2017,TRK,6,vehicle_2
+2017,TRL,7,vehicle_2
+2017,TRLPM,1,vehicle_2
+2017,TRLR,2,vehicle_2
+2017,TRUCK,69,vehicle_2
+2017,TT,1,vehicle_2
+2017,TUCK,1,vehicle_2
+2017,U-HAU,2,vehicle_2
+2017,U.S P,1,vehicle_2
+2017,U.S.P,1,vehicle_2
+2017,UD,1,vehicle_2
+2017,UHAUL,5,vehicle_2
+2017,UK,1,vehicle_2
+2017,ULITI,1,vehicle_2
+2017,UNK,35,vehicle_2
+2017,UNK T,1,vehicle_2
+2017,UNKNO,76,vehicle_2
+2017,UNKNOWN,2,vehicle_2
+2017,UNKOW,1,vehicle_2
+2017,UNKWN,1,vehicle_2
+2017,US PO,1,vehicle_2
+2017,USPS,29,vehicle_2
+2017,UT,2,vehicle_2
+2017,UTIL,11,vehicle_2
+2017,UTILI,15,vehicle_2
+2017,UTILT,1,vehicle_2
+2017,UTLIT,1,vehicle_2
+2017,VAN,1773,vehicle_2
+2017,VAN CAMPER,6,vehicle_2
+2017,VAN H,1,vehicle_2
+2017,VAN T,3,vehicle_2
+2017,VANETTE,4,vehicle_2
+2017,VAV,1,vehicle_2
+2017,VMS SIGN,1,vehicle_2
+2017,WAGON,2,vehicle_2
+2017,WANC,1,vehicle_2
+2017,WASTE,1,vehicle_2
+2017,WELL DRILLER,4,vehicle_2
+2017,WESCO,2,vehicle_2
+2017,WHITE,1,vehicle_2
+2017,YELLO,4,vehicle_2
+2017,YLL P,1,vehicle_2
+2018,(CEME,1,vehicle_2
+2018,00,1,vehicle_2
+2018,013,1,vehicle_2
+2018,1,1,vehicle_2
+2018,18 WH,2,vehicle_2
+2018,2 DOO,1,vehicle_2
+2018,2TON,1,vehicle_2
+2018,3-DOOR,44,vehicle_2
+2018,994,1,vehicle_2
+2018,ACCES,2,vehicle_2
+2018,AMB,8,vehicle_2
+2018,AMBU,10,vehicle_2
+2018,AMBUL,85,vehicle_2
+2018,AMBULANCE,315,vehicle_2
+2018,AMBULETTE,1,vehicle_2
+2018,AMULA,1,vehicle_2
+2018,ANBUL,1,vehicle_2
+2018,ARMOR,1,vehicle_2
+2018,ARMORED TRUCK,57,vehicle_2
+2018,AXO,1,vehicle_2
+2018,B5-44,1,vehicle_2
+2018,BACK,2,vehicle_2
+2018,BACKH,3,vehicle_2
+2018,BEVERAGE TRUCK,59,vehicle_2
+2018,BIKE,3638,vehicle_2
+2018,BK,2,vehicle_2
+2018,BOAT,1,vehicle_2
+2018,BOB C,1,vehicle_2
+2018,BOBBY,1,vehicle_2
+2018,BOBCA,2,vehicle_2
+2018,BOOM,2,vehicle_2
+2018,BOOML,1,vehicle_2
+2018,BOX,4,vehicle_2
+2018,BOX T,15,vehicle_2
+2018,BOX TRUCK,5112,vehicle_2
+2018,BOXTR,1,vehicle_2
+2018,BS,1,vehicle_2
+2018,BULK AGRICULTURE,8,vehicle_2
+2018,BULLD,2,vehicle_2
+2018,BUS,3406,vehicle_2
+2018,CAMPE,1,vehicle_2
+2018,CARGO,4,vehicle_2
+2018,CARRI,1,vehicle_2
+2018,CARRY ALL,265,vehicle_2
+2018,CAT,3,vehicle_2
+2018,CAT 3,1,vehicle_2
+2018,CATE,1,vehicle_2
+2018,CATER,2,vehicle_2
+2018,CB534,1,vehicle_2
+2018,CEMEN,1,vehicle_2
+2018,CHASSIS CAB,157,vehicle_2
+2018,CHEVR,1,vehicle_2
+2018,CMIX,2,vehicle_2
+2018,CO,1,vehicle_2
+2018,COM,10,vehicle_2
+2018,COM T,1,vehicle_2
+2018,COM.,1,vehicle_2
+2018,COMER,1,vehicle_2
+2018,COMME,12,vehicle_2
+2018,COMPA,1,vehicle_2
+2018,CONCRETE MIXER,97,vehicle_2
+2018,CONST,7,vehicle_2
+2018,CONVERTIBLE,507,vehicle_2
+2018,CRANE,4,vehicle_2
+2018,DELIV,16,vehicle_2
+2018,DELIVERY,1,vehicle_2
+2018,DELIVERY T,2,vehicle_2
+2018,DELV,9,vehicle_2
+2018,DEPT,1,vehicle_2
+2018,DIESE,1,vehicle_2
+2018,DIG-I,1,vehicle_2
+2018,DIRT,2,vehicle_2
+2018,DP,1,vehicle_2
+2018,DSNY,2,vehicle_2
+2018,DUMP,720,vehicle_2
+2018,DUMPS,1,vehicle_2
+2018,DUNBA,1,vehicle_2
+2018,E BIK,2,vehicle_2
+2018,E PAS,1,vehicle_2
+2018,E SCO,1,vehicle_2
+2018,E-BIK,7,vehicle_2
+2018,E/BIK,1,vehicle_2
+2018,EC2,1,vehicle_2
+2018,ELECT,23,vehicle_2
+2018,ELECTRONIC,1,vehicle_2
+2018,EMS H,1,vehicle_2
+2018,ENGIN,1,vehicle_2
+2018,EPO,1,vehicle_2
+2018,F550,1,vehicle_2
+2018,FD LA,1,vehicle_2
+2018,FD NY,1,vehicle_2
+2018,FDNY,43,vehicle_2
+2018,FED E,1,vehicle_2
+2018,FEDEX,1,vehicle_2
+2018,FIRE,67,vehicle_2
+2018,FIRE TRUCK,1,vehicle_2
+2018,FIRET,12,vehicle_2
+2018,FIRETRUCK,1,vehicle_2
+2018,FLAT,10,vehicle_2
+2018,FLAT BED,436,vehicle_2
+2018,FLAT RACK,57,vehicle_2
+2018,FLATB,2,vehicle_2
+2018,FLEET,1,vehicle_2
+2018,FOOD,2,vehicle_2
+2018,FORD,6,vehicle_2
+2018,FORK,10,vehicle_2
+2018,FORKL,23,vehicle_2
+2018,FORKLIFT,1,vehicle_2
+2018,FRE T,1,vehicle_2
+2018,FREIG,8,vehicle_2
+2018,FRIEG,3,vehicle_2
+2018,FRONT,1,vehicle_2
+2018,G TOW,1,vehicle_2
+2018,GARBA,10,vehicle_2
+2018,GARBAGE OR REFUSE,379,vehicle_2
+2018,GAS S,1,vehicle_2
+2018,GAS T,1,vehicle_2
+2018,GLASS RACK,3,vehicle_2
+2018,GMC V,1,vehicle_2
+2018,GOLF,2,vehicle_2
+2018,GOLF CART,1,vehicle_2
+2018,GOV'T,1,vehicle_2
+2018,GOVER,1,vehicle_2
+2018,GRAIN,1,vehicle_2
+2018,GRAY,1,vehicle_2
+2018,HAND,2,vehicle_2
+2018,HI-LO,1,vehicle_2
+2018,HINO,4,vehicle_2
+2018,HOOK,1,vehicle_2
+2018,HOPPER,4,vehicle_2
+2018,HOTDO,1,vehicle_2
+2018,HWY C,1,vehicle_2
+2018,ICE C,1,vehicle_2
+2018,JCB40,1,vehicle_2
+2018,JLG B,1,vehicle_2
+2018,JOHN DEERE,1,vehicle_2
+2018,JOHND,1,vehicle_2
+2018,KEN,1,vehicle_2
+2018,KENWO,1,vehicle_2
+2018,LIFT,1,vehicle_2
+2018,LIFT BOOM,39,vehicle_2
+2018,LIGHT,2,vehicle_2
+2018,LIMO/,1,vehicle_2
+2018,LIMOU,3,vehicle_2
+2018,LIVER,1,vehicle_2
+2018,LIVESTOCK RACK,2,vehicle_2
+2018,LP,1,vehicle_2
+2018,LUNCH WAGON,8,vehicle_2
+2018,MACK,3,vehicle_2
+2018,MAIL,4,vehicle_2
+2018,MAN L,1,vehicle_2
+2018,MECHA,1,vehicle_2
+2018,MILLI,1,vehicle_2
+2018,MINIBIKE,9,vehicle_2
+2018,MINICYCLE,4,vehicle_2
+2018,MINIVAN,1,vehicle_2
+2018,MISSING,47194,vehicle_2
+2018,MOPD,1,vehicle_2
+2018,MOPED,81,vehicle_2
+2018,MOPET,2,vehicle_2
+2018,MOT S,1,vehicle_2
+2018,MOTOR,15,vehicle_2
+2018,MOTOR HOME,1,vehicle_2
+2018,MOTORBIKE,56,vehicle_2
+2018,MOTORCYCLE,838,vehicle_2
+2018,MOTORIZED HOME,6,vehicle_2
+2018,MOTORSCOOTER,91,vehicle_2
+2018,MTA,1,vehicle_2
+2018,MTA B,4,vehicle_2
+2018,MTA BUS,1,vehicle_2
+2018,MULTI-WHEELED VEHICLE,9,vehicle_2
+2018,ND,1,vehicle_2
+2018,NEW Y,2,vehicle_2
+2018,NYC A,1,vehicle_2
+2018,NYC F,2,vehicle_2
+2018,NYPD,1,vehicle_2
+2018,OBJEC,1,vehicle_2
+2018,OIL T,2,vehicle_2
+2018,OMR,1,vehicle_2
+2018,OPEN BODY,6,vehicle_2
+2018,P/SH,7,vehicle_2
+2018,PALLET,12,vehicle_2
+2018,PASSE,1,vehicle_2
+2018,PEDIC,2,vehicle_2
+2018,PEDICAB,24,vehicle_2
+2018,PICK,2,vehicle_2
+2018,PICK-,2,vehicle_2
+2018,PICK-UP TRUCK,6712,vehicle_2
+2018,PICKU,4,vehicle_2
+2018,PICKUP TRU,1,vehicle_2
+2018,PICKUP WITH MOUNTED CAMPER,9,vehicle_2
+2018,PK,322,vehicle_2
+2018,PLOW,2,vehicle_2
+2018,PORTA,1,vehicle_2
+2018,POST,1,vehicle_2
+2018,POSTA,5,vehicle_2
+2018,POWER,14,vehicle_2
+2018,PSD,1,vehicle_2
+2018,PU,1,vehicle_2
+2018,R/V,1,vehicle_2
+2018,RD/S,1,vehicle_2
+2018,RED T,1,vehicle_2
+2018,REFG,1,vehicle_2
+2018,REFRI,1,vehicle_2
+2018,REFRIGERATED VAN,92,vehicle_2
+2018,RESCU,1,vehicle_2
+2018,RMP V,1,vehicle_2
+2018,RV,4,vehicle_2
+2018,RYDER,1,vehicle_2
+2018,SANIT,14,vehicle_2
+2018,SC,1,vehicle_2
+2018,SCHOO,12,vehicle_2
+2018,SCHOOL BUS,27,vehicle_2
+2018,SCOOT,23,vehicle_2
+2018,SE,1,vehicle_2
+2018,SEDAN,81144,vehicle_2
+2018,SEMI,1,vehicle_2
+2018,SEMI-,4,vehicle_2
+2018,SEMI-TRAIL,1,vehicle_2
+2018,SHCOO,1,vehicle_2
+2018,SKATE,2,vehicle_2
+2018,SMART,1,vehicle_2
+2018,SNOW PLOW,18,vehicle_2
+2018,SNOWMOBILE,1,vehicle_2
+2018,SPC,1,vehicle_2
+2018,SPC P,1,vehicle_2
+2018,SPRIN,3,vehicle_2
+2018,STAK,1,vehicle_2
+2018,STAKE OR RACK,22,vehicle_2
+2018,STATION WAGON/SPORT UTILITY VEHICLE,65041,vehicle_2
+2018,STREE,5,vehicle_2
+2018,SUBN/,1,vehicle_2
+2018,SUBUR,3,vehicle_2
+2018,SUDAN,1,vehicle_2
+2018,TANK,2,vehicle_2
+2018,TANKE,2,vehicle_2
+2018,TANKER,140,vehicle_2
+2018,TAXI,9471,vehicle_2
+2018,TK,4,vehicle_2
+2018,TL TR,1,vehicle_2
+2018,TLC V,1,vehicle_2
+2018,TLR,1,vehicle_2
+2018,TOUR,1,vehicle_2
+2018,TOW,7,vehicle_2
+2018,TOW T,16,vehicle_2
+2018,TOW TRUCK,7,vehicle_2
+2018,TOW TRUCK / WRECKER,215,vehicle_2
+2018,TOWTR,2,vehicle_2
+2018,TRAC,4,vehicle_2
+2018,TRACK,2,vehicle_2
+2018,TRACT,20,vehicle_2
+2018,TRACTOR TRUCK DIESEL,1822,vehicle_2
+2018,TRACTOR TRUCK GASOLINE,280,vehicle_2
+2018,TRAIL,68,vehicle_2
+2018,TRAILER,2,vehicle_2
+2018,TRAILOR,1,vehicle_2
+2018,TRANSIT VA,1,vehicle_2
+2018,TRASH,1,vehicle_2
+2018,TRIAL,1,vehicle_2
+2018,TRK,2,vehicle_2
+2018,TRL,5,vehicle_2
+2018,TRLR,1,vehicle_2
+2018,TRUCK,48,vehicle_2
+2018,U-HAU,4,vehicle_2
+2018,UBER,1,vehicle_2
+2018,UHAUL,1,vehicle_2
+2018,UHUAL,1,vehicle_2
+2018,UKN,1,vehicle_2
+2018,UNK,16,vehicle_2
+2018,"UNK,",1,vehicle_2
+2018,UNKN,1,vehicle_2
+2018,UNKNO,24,vehicle_2
+2018,UNKNOW,1,vehicle_2
+2018,UNKOW,1,vehicle_2
+2018,UPS T,1,vehicle_2
+2018,US MA,1,vehicle_2
+2018,US PO,5,vehicle_2
+2018,USPS,12,vehicle_2
+2018,USPS TRUCK,1,vehicle_2
+2018,USPST,1,vehicle_2
+2018,UTIL,6,vehicle_2
+2018,UTILI,6,vehicle_2
+2018,UTILITY VA,1,vehicle_2
+2018,UTLL,1,vehicle_2
+2018,VAN,1567,vehicle_2
+2018,VAN C,1,vehicle_2
+2018,VAN CAMPER,5,vehicle_2
+2018,VAN F,1,vehicle_2
+2018,VAN T,5,vehicle_2
+2018,VAN/T,1,vehicle_2
+2018,VANETTE,1,vehicle_2
+2018,VAN\T,1,vehicle_2
+2018,VAN`,1,vehicle_2
+2018,VEH L,1,vehicle_2
+2018,VOL,1,vehicle_2
+2018,WAGON,1,vehicle_2
+2018,WC,1,vehicle_2
+2018,WELL DRILLER,3,vehicle_2
+2018,WHBL,1,vehicle_2
+2018,WHITE,6,vehicle_2
+2018,WORK,1,vehicle_2
+2018,YELLO,3,vehicle_2
+2019,00000,1,vehicle_2
+2019,11 PA,1,vehicle_2
+2019,16M,1,vehicle_2
+2019,2 DR SEDAN,4,vehicle_2
+2019,2 HOR,1,vehicle_2
+2019,3-DOOR,44,vehicle_2
+2019,4 DR SEDAN,115,vehicle_2
+2019,52? T,1,vehicle_2
+2019,72000,1,vehicle_2
+2019,ACCESS A R,1,vehicle_2
+2019,ALUMI,1,vehicle_2
+2019,AMB,4,vehicle_2
+2019,AMBU,9,vehicle_2
+2019,AMBUL,69,vehicle_2
+2019,AMBULANCE,330,vehicle_2
+2019,APURP,1,vehicle_2
+2019,ARMOR,3,vehicle_2
+2019,ARMORED TRUCK,52,vehicle_2
+2019,ART M,1,vehicle_2
+2019,ASPHA,1,vehicle_2
+2019,ASTRO,1,vehicle_2
+2019,BACK,1,vehicle_2
+2019,BACKH,6,vehicle_2
+2019,BED,1,vehicle_2
+2019,BEVERAGE TRUCK,53,vehicle_2
+2019,BIKE,4338,vehicle_2
+2019,BLACK,1,vehicle_2
+2019,BOB C,1,vehicle_2
+2019,BOBCA,5,vehicle_2
+2019,BOOM,2,vehicle_2
+2019,BOOM CRANE,1,vehicle_2
+2019,BOX,2,vehicle_2
+2019,BOX T,15,vehicle_2
+2019,BOX TRUCK,5063,vehicle_2
+2019,BROWN,1,vehicle_2
+2019,BUCKE,1,vehicle_2
+2019,BULK AGRICULTURE,20,vehicle_2
+2019,BULLD,2,vehicle_2
+2019,BUMP,1,vehicle_2
+2019,BUS,3115,vehicle_2
+2019,C1,2,vehicle_2
+2019,C7C,1,vehicle_2
+2019,CAMPE,1,vehicle_2
+2019,CAR C,1,vehicle_2
+2019,CARGO,2,vehicle_2
+2019,CARRY ALL,312,vehicle_2
+2019,CASE,2,vehicle_2
+2019,CAT,1,vehicle_2
+2019,CAT32,1,vehicle_2
+2019,CATER,2,vehicle_2
+2019,CEMEN,2,vehicle_2
+2019,CHASSIS CAB,133,vehicle_2
+2019,CHERRY PIC,1,vehicle_2
+2019,CHEVY,1,vehicle_2
+2019,CHURC,1,vehicle_2
+2019,CITY,2,vehicle_2
+2019,CMIX,1,vehicle_2
+2019,COM,7,vehicle_2
+2019,COMM,1,vehicle_2
+2019,COMME,8,vehicle_2
+2019,CONCR,1,vehicle_2
+2019,CONCRETE MIXER,107,vehicle_2
+2019,CONST,6,vehicle_2
+2019,CONT,1,vehicle_2
+2019,CONTA,1,vehicle_2
+2019,CONV,1,vehicle_2
+2019,CONVERTIBLE,430,vehicle_2
+2019,COURI,1,vehicle_2
+2019,CRANE,4,vehicle_2
+2019,CRWZK,1,vehicle_2
+2019,D,1,vehicle_2
+2019,D1,1,vehicle_2
+2019,DELIV,8,vehicle_2
+2019,DELIVERY,1,vehicle_2
+2019,DELIVERY T,1,vehicle_2
+2019,DELV,6,vehicle_2
+2019,DEPAR,1,vehicle_2
+2019,DETAC,1,vehicle_2
+2019,DIRT,2,vehicle_2
+2019,DIRTB,2,vehicle_2
+2019,DP,1,vehicle_2
+2019,DSNY,1,vehicle_2
+2019,DUMP,673,vehicle_2
+2019,DUMP TRUCK,1,vehicle_2
+2019,DUMPS,1,vehicle_2
+2019,E,1,vehicle_2
+2019,E BIK,7,vehicle_2
+2019,E SCO,2,vehicle_2
+2019,E-BIK,166,vehicle_2
+2019,E-BIKE,36,vehicle_2
+2019,E-SCO,182,vehicle_2
+2019,E-SCOOTER,34,vehicle_2
+2019,E-SKA,1,vehicle_2
+2019,E250,1,vehicle_2
+2019,E350,2,vehicle_2
+2019,EBIKE,1,vehicle_2
+2019,ECONO,1,vehicle_2
+2019,ELECR,1,vehicle_2
+2019,ELECT,30,vehicle_2
+2019,ELECTRIC S,1,vehicle_2
+2019,EMS,1,vehicle_2
+2019,EMS A,1,vehicle_2
+2019,EMS B,1,vehicle_2
+2019,EMT,1,vehicle_2
+2019,ENCLO,1,vehicle_2
+2019,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,1,vehicle_2
+2019,ENCLOSED BODY - REMOVABLE ENCLOSURE,1,vehicle_2
+2019,ENGIN,1,vehicle_2
+2019,EXCAV,3,vehicle_2
+2019,EXPRE,1,vehicle_2
+2019,FD TR,1,vehicle_2
+2019,FD TRUCK,1,vehicle_2
+2019,FDNY,40,vehicle_2
+2019,FDNY FIRE,1,vehicle_2
+2019,FDNY TRUCK,1,vehicle_2
+2019,FED E,1,vehicle_2
+2019,FEDER,2,vehicle_2
+2019,FIRE,51,vehicle_2
+2019,FIRE ENGIN,2,vehicle_2
+2019,FIRE TRUCK,9,vehicle_2
+2019,FIRET,15,vehicle_2
+2019,FIRETRUCK,3,vehicle_2
+2019,FLAT,4,vehicle_2
+2019,FLAT BED,501,vehicle_2
+2019,FLAT RACK,54,vehicle_2
+2019,FLATB,4,vehicle_2
+2019,FLATBED,1,vehicle_2
+2019,FOOD,3,vehicle_2
+2019,FOOD CART,1,vehicle_2
+2019,FORD,2,vehicle_2
+2019,FORK,13,vehicle_2
+2019,FORK LIFT,2,vehicle_2
+2019,FORKL,26,vehicle_2
+2019,FORKLIFT,1,vehicle_2
+2019,FREIG,1,vehicle_2
+2019,FRONT,1,vehicle_2
+2019,G COM,1,vehicle_2
+2019,GARAB,1,vehicle_2
+2019,GARBA,4,vehicle_2
+2019,GARBAGE OR REFUSE,359,vehicle_2
+2019,GAS T,1,vehicle_2
+2019,GATOR,2,vehicle_2
+2019,GLASS RACK,4,vehicle_2
+2019,GLBEN,1,vehicle_2
+2019,GRAIN,2,vehicle_2
+2019,HAND,1,vehicle_2
+2019,HARVE,1,vehicle_2
+2019,HI-LO,1,vehicle_2
+2019,HOPPER,7,vehicle_2
+2019,HORSE,3,vehicle_2
+2019,ICE C,1,vehicle_2
+2019,INTER,1,vehicle_2
+2019,IP,1,vehicle_2
+2019,JEEP,1,vehicle_2
+2019,JLG L,1,vehicle_2
+2019,JOHN,1,vehicle_2
+2019,JOHND,1,vehicle_2
+2019,LADDE,1,vehicle_2
+2019,LADDER TRU,1,vehicle_2
+2019,LAUND,1,vehicle_2
+2019,LIEBH,1,vehicle_2
+2019,LIFT,3,vehicle_2
+2019,LIFT BOOM,33,vehicle_2
+2019,LIMO,52,vehicle_2
+2019,LIVESTOCK RACK,6,vehicle_2
+2019,LOG,1,vehicle_2
+2019,LUNCH WAGON,3,vehicle_2
+2019,MACK,5,vehicle_2
+2019,MAIL,2,vehicle_2
+2019,MAN B,1,vehicle_2
+2019,MAN L,1,vehicle_2
+2019,MINI,1,vehicle_2
+2019,MINIBIKE,8,vehicle_2
+2019,MINICYCLE,2,vehicle_2
+2019,MISSING,44454,vehicle_2
+2019,MO-PE,1,vehicle_2
+2019,MOBIL,1,vehicle_2
+2019,MOPD,1,vehicle_2
+2019,MOPED,149,vehicle_2
+2019,MOPEN,1,vehicle_2
+2019,MOTOR,9,vehicle_2
+2019,MOTORBIKE,67,vehicle_2
+2019,MOTORCYCLE,829,vehicle_2
+2019,MOTORIZED HOME,5,vehicle_2
+2019,MOTORSCOOTER,78,vehicle_2
+2019,MOVIN,2,vehicle_2
+2019,MTA B,13,vehicle_2
+2019,MTA BUS,1,vehicle_2
+2019,MTRIZ,1,vehicle_2
+2019,MULTI-WHEELED VEHICLE,16,vehicle_2
+2019,N/A,1,vehicle_2
+2019,NV CA,1,vehicle_2
+2019,NV150,1,vehicle_2
+2019,NYC B,1,vehicle_2
+2019,NYC F,2,vehicle_2
+2019,NYFD,1,vehicle_2
+2019,N\A,1,vehicle_2
+2019,OIL T,1,vehicle_2
+2019,OML/,1,vehicle_2
+2019,OMNIBUS,1,vehicle_2
+2019,OMR,1,vehicle_2
+2019,OMS,1,vehicle_2
+2019,OPEN BODY,16,vehicle_2
+2019,P/SH,1,vehicle_2
+2019,PALLET,6,vehicle_2
+2019,PALLET JAC,1,vehicle_2
+2019,PASS,1,vehicle_2
+2019,PCH,1,vehicle_2
+2019,PEDIC,2,vehicle_2
+2019,PEDICAB,30,vehicle_2
+2019,PICK,3,vehicle_2
+2019,PICK UP,3,vehicle_2
+2019,PICK-UP TRUCK,6078,vehicle_2
+2019,PICKU,1,vehicle_2
+2019,PICKUP WITH MOUNTED CAMPER,10,vehicle_2
+2019,PK,284,vehicle_2
+2019,POST,1,vehicle_2
+2019,POSTA,3,vehicle_2
+2019,POSTAL TRU,1,vehicle_2
+2019,POSTAL VEH,2,vehicle_2
+2019,POWER,4,vehicle_2
+2019,R/V,1,vehicle_2
+2019,RAM,1,vehicle_2
+2019,RAZOR,1,vehicle_2
+2019,RD BLDNG M,1,vehicle_2
+2019,RD/S,2,vehicle_2
+2019,REFG,2,vehicle_2
+2019,REFRI,1,vehicle_2
+2019,REFRIGERATED VAN,78,vehicle_2
+2019,REP,2,vehicle_2
+2019,ROAD,4,vehicle_2
+2019,S/SP,1,vehicle_2
+2019,SAFET,1,vehicle_2
+2019,SANIT,5,vehicle_2
+2019,SANITATION,1,vehicle_2
+2019,SCAVA,1,vehicle_2
+2019,SCHOO,18,vehicle_2
+2019,SCHOOL BUS,18,vehicle_2
+2019,SCHOOLBUS,1,vehicle_2
+2019,SCISS,1,vehicle_2
+2019,SCOOT,24,vehicle_2
+2019,SE,1,vehicle_2
+2019,SEDAN,69641,vehicle_2
+2019,SELF,2,vehicle_2
+2019,SELF-,1,vehicle_2
+2019,SEMI,2,vehicle_2
+2019,SEMI-,2,vehicle_2
+2019,SKATE,2,vehicle_2
+2019,SKID,3,vehicle_2
+2019,SKIDSTEERL,1,vehicle_2
+2019,SMALL,1,vehicle_2
+2019,SNOW PLOW,15,vehicle_2
+2019,SPC,2,vehicle_2
+2019,SPEC-,1,vehicle_2
+2019,SPECI,1,vehicle_2
+2019,SPRIN,1,vehicle_2
+2019,STAK,1,vehicle_2
+2019,STAKE OR RACK,25,vehicle_2
+2019,STATION WAGON/SPORT UTILITY VEHICLE,61490,vehicle_2
+2019,STREE,4,vehicle_2
+2019,STREET SWE,2,vehicle_2
+2019,SUBN,2,vehicle_2
+2019,SW,1,vehicle_2
+2019,SWEEP,1,vehicle_2
+2019,SWT,1,vehicle_2
+2019,T650,1,vehicle_2
+2019,TANK,2,vehicle_2
+2019,TANKER,139,vehicle_2
+2019,TAXI,7405,vehicle_2
+2019,TCR,1,vehicle_2
+2019,TK,1,vehicle_2
+2019,TKP,1,vehicle_2
+2019,TOW T,16,vehicle_2
+2019,TOW TRUCK,7,vehicle_2
+2019,TOW TRUCK / WRECKER,189,vehicle_2
+2019,TOWER,1,vehicle_2
+2019,TOWIN,1,vehicle_2
+2019,TR,2,vehicle_2
+2019,TRA/R,1,vehicle_2
+2019,TRAC,5,vehicle_2
+2019,TRACK,2,vehicle_2
+2019,TRACT,19,vehicle_2
+2019,TRACTOR,1,vehicle_2
+2019,TRACTOR TR,3,vehicle_2
+2019,TRACTOR TRUCK DIESEL,1706,vehicle_2
+2019,TRACTOR TRUCK GASOLINE,228,vehicle_2
+2019,TRAIL,69,vehicle_2
+2019,TRAILER,7,vehicle_2
+2019,TRAIN,2,vehicle_2
+2019,TRANS,1,vehicle_2
+2019,TRIM,1,vehicle_2
+2019,TRK,1,vehicle_2
+2019,TRL,4,vehicle_2
+2019,TRLR,2,vehicle_2
+2019,TRT,1,vehicle_2
+2019,TRUCK,62,vehicle_2
+2019,TUGGE,1,vehicle_2
+2019,U HAU,1,vehicle_2
+2019,U-HAU,1,vehicle_2
+2019,U-TRU,1,vehicle_2
+2019,UNK,22,vehicle_2
+2019,UNKNO,28,vehicle_2
+2019,UNKNOWN,1,vehicle_2
+2019,UNKOW,1,vehicle_2
+2019,UNNKO,1,vehicle_2
+2019,US PO,5,vehicle_2
+2019,US POSTAL,1,vehicle_2
+2019,USPOS,1,vehicle_2
+2019,USPS,23,vehicle_2
+2019,USPS TRUCK,2,vehicle_2
+2019,UTIL,4,vehicle_2
+2019,UTIL WH,1,vehicle_2
+2019,UTILI,8,vehicle_2
+2019,UTILITY,1,vehicle_2
+2019,VAN,1267,vehicle_2
+2019,VAN (,1,vehicle_2
+2019,VAN A,1,vehicle_2
+2019,VAN C,1,vehicle_2
+2019,VAN CAMPER,7,vehicle_2
+2019,VAN T,5,vehicle_2
+2019,VAN/T,2,vehicle_2
+2019,VANETTE,6,vehicle_2
+2019,VESPA,1,vehicle_2
+2019,VMS T,1,vehicle_2
+2019,WAGON,2,vehicle_2
+2019,WASTE,1,vehicle_2
+2019,WHEEL,1,vehicle_2
+2019,WHITE,4,vehicle_2
+2019,WORK,3,vehicle_2
+2019,YELLO,1,vehicle_2
+2020,18 WEELER,1,vehicle_2
+2020,2 DR SEDAN,8,vehicle_2
+2020,3-DOOR,23,vehicle_2
+2020,4 DR SEDAN,116,vehicle_2
+2020,4DSD,2,vehicle_2
+2020,600AJ,1,vehicle_2
+2020,ACCESS A R,1,vehicle_2
+2020,AMAZON SPR,1,vehicle_2
+2020,AMAZON TRU,1,vehicle_2
+2020,AMB,2,vehicle_2
+2020,AMBU,4,vehicle_2
+2020,AMBULANCE,320,vehicle_2
+2020,AMBULANCE`,1,vehicle_2
+2020,AMBULENCE,3,vehicle_2
+2020,AMBULETTE,1,vehicle_2
+2020,ARMORED TR,1,vehicle_2
+2020,ARMORED TRUCK,22,vehicle_2
+2020,BACKHOE LO,1,vehicle_2
+2020,BEVERAGE TRUCK,17,vehicle_2
+2020,BIKE,3795,vehicle_2
+2020,BLU BUS,1,vehicle_2
+2020,BOB CAT,1,vehicle_2
+2020,BOBCAT,1,vehicle_2
+2020,BOOM LIFT,1,vehicle_2
+2020,BOX TRUCK,2262,vehicle_2
+2020,BULDOZER,1,vehicle_2
+2020,BULK AGRICULTURE,8,vehicle_2
+2020,BUS,1257,vehicle_2
+2020,BUS (OMNIBUS),1,vehicle_2
+2020,C1,2,vehicle_2
+2020,CADET,1,vehicle_2
+2020,CAR TRAILE,3,vehicle_2
+2020,CARGO TRUC,1,vehicle_2
+2020,CARGO VAN,2,vehicle_2
+2020,CARRY ALL,114,vehicle_2
+2020,CHASSIS CAB,78,vehicle_2
+2020,CHERRY PIC,1,vehicle_2
+2020,CITY MTA B,1,vehicle_2
+2020,CITY OF NE,1,vehicle_2
+2020,CMIX,1,vehicle_2
+2020,COM,4,vehicle_2
+2020,COMM FOOD,1,vehicle_2
+2020,COMME,1,vehicle_2
+2020,COMMERCIAL,6,vehicle_2
+2020,COMMERICAL,2,vehicle_2
+2020,CONCRETE MIXER,44,vehicle_2
+2020,CONST EQUI,1,vehicle_2
+2020,CONSTRUCTI,2,vehicle_2
+2020,CONVERTIBLE,215,vehicle_2
+2020,COURIER,1,vehicle_2
+2020,CRANE,2,vehicle_2
+2020,DEL,1,vehicle_2
+2020,DELIVERY,5,vehicle_2
+2020,DELIVERY T,5,vehicle_2
+2020,DELIVERY V,1,vehicle_2
+2020,DELV,10,vehicle_2
+2020,DIRT BIKE,6,vehicle_2
+2020,DIRTBIKE,1,vehicle_2
+2020,DOT TRUCK,1,vehicle_2
+2020,DUMP,341,vehicle_2
+2020,DUMP TRUCK,4,vehicle_2
+2020,E SCOOTER,1,vehicle_2
+2020,E- MOTOR B,1,vehicle_2
+2020,E-BIKE,608,vehicle_2
+2020,E-SCOOTER,679,vehicle_2
+2020,E-SCOTER,1,vehicle_2
+2020,E-SKATEBOA,1,vehicle_2
+2020,E-SOOTER,1,vehicle_2
+2020,ECONOLINE,1,vehicle_2
+2020,ELECTRIC M,1,vehicle_2
+2020,ELECTRIC S,4,vehicle_2
+2020,EMERGANCY,1,vehicle_2
+2020,EMS,1,vehicle_2
+2020,EMS TRUCK,1,vehicle_2
+2020,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,3,vehicle_2
+2020,ESCAVATOR,2,vehicle_2
+2020,ESCOOTER,1,vehicle_2
+2020,ESCOVATOR,1,vehicle_2
+2020,ESU REP,1,vehicle_2
+2020,EXCAVATOR,2,vehicle_2
+2020,FD TRUCK,1,vehicle_2
+2020,FDNY,4,vehicle_2
+2020,FDNY AMBUL,2,vehicle_2
+2020,FDNY EMS,2,vehicle_2
+2020,FDNY FIRE,7,vehicle_2
+2020,FDNY FIRET,2,vehicle_2
+2020,FDNY LADDE,1,vehicle_2
+2020,FDNY TRUCK,11,vehicle_2
+2020,FED EX,2,vehicle_2
+2020,FEDERAL EX,1,vehicle_2
+2020,FIRE,1,vehicle_2
+2020,FIRE ENGIN,2,vehicle_2
+2020,FIRE TRUCK,51,vehicle_2
+2020,FIRETRUCK,17,vehicle_2
+2020,FLAT,1,vehicle_2
+2020,FLAT BED,237,vehicle_2
+2020,FLAT RACK,11,vehicle_2
+2020,FLATBED,2,vehicle_2
+2020,FLATBED TR,1,vehicle_2
+2020,FLEET,1,vehicle_2
+2020,FOLK LIFT,1,vehicle_2
+2020,FORK LIFT,4,vehicle_2
+2020,FORKLIFT,16,vehicle_2
+2020,FORKLIFT T,1,vehicle_2
+2020,FREIGHT,1,vehicle_2
+2020,FREIGHTLIN,1,vehicle_2
+2020,FRIEGHTLIN,1,vehicle_2
+2020,FRT,1,vehicle_2
+2020,GARBAGE OR REFUSE,187,vehicle_2
+2020,GARBAGE TR,3,vehicle_2
+2020,GAS SCOOTE,2,vehicle_2
+2020,GATOR,1,vehicle_2
+2020,GLASS RACK,1,vehicle_2
+2020,GLBEN,1,vehicle_2
+2020,GLNEN,1,vehicle_2
+2020,GLP050VXEV,1,vehicle_2
+2020,GMC,1,vehicle_2
+2020,GOLF CART,4,vehicle_2
+2020,GOV,1,vehicle_2
+2020,HAUL FOR H,1,vehicle_2
+2020,HEARSE,1,vehicle_2
+2020,HINO TANK,1,vehicle_2
+2020,HISTORICAL,1,vehicle_2
+2020,HOPPER,3,vehicle_2
+2020,HORSE,1,vehicle_2
+2020,HORSE CARR,1,vehicle_2
+2020,I1,1,vehicle_2
+2020,ICE CREAM,3,vehicle_2
+2020,INTERNATIO,1,vehicle_2
+2020,ITAS,1,vehicle_2
+2020,JETSKI,1,vehicle_2
+2020,JOHN DEERE,1,vehicle_2
+2020,KENWO,1,vehicle_2
+2020,LAWN MOWER,1,vehicle_2
+2020,LCOM,1,vehicle_2
+2020,LEFT THE S,1,vehicle_2
+2020,LIFT BOOM,16,vehicle_2
+2020,LIGHT TRAI,1,vehicle_2
+2020,LIMO,43,vehicle_2
+2020,LIVERY OMN,1,vehicle_2
+2020,LLV MAIL T,1,vehicle_2
+2020,LMA,1,vehicle_2
+2020,LOG,1,vehicle_2
+2020,LUNCH WAGON,1,vehicle_2
+2020,MAIL TRUCK,3,vehicle_2
+2020,MAILTRUCK,2,vehicle_2
+2020,MINI VAN,1,vehicle_2
+2020,MINIBIKE,15,vehicle_2
+2020,MINICYCLE,2,vehicle_2
+2020,MISSING,34134,vehicle_2
+2020,MOBILE,1,vehicle_2
+2020,MOBILE FOO,1,vehicle_2
+2020,MOPD,2,vehicle_2
+2020,MOPED,183,vehicle_2
+2020,MOPED ELEC,1,vehicle_2
+2020,MOPED SCOO,2,vehicle_2
+2020,MOTOR,1,vehicle_2
+2020,MOTOR SCOO,1,vehicle_2
+2020,MOTORBIKE,102,vehicle_2
+2020,MOTORCYCLE,698,vehicle_2
+2020,MOTORIZED HOME,2,vehicle_2
+2020,MOTORIZEDS,1,vehicle_2
+2020,MOTORSCOOTER,73,vehicle_2
+2020,MTA BUS,1,vehicle_2
+2020,MTA TRUCK,1,vehicle_2
+2020,MULTI-WHEELED VEHICLE,13,vehicle_2
+2020,NY EMS,1,vehicle_2
+2020,NYC ACS VA,1,vehicle_2
+2020,NYC BUS,1,vehicle_2
+2020,NYC DOT,1,vehicle_2
+2020,NYC FIRE T,1,vehicle_2
+2020,NYC FIRETR,1,vehicle_2
+2020,NYC TRANSI,1,vehicle_2
+2020,OMT,2,vehicle_2
+2020,OPEN BODY,18,vehicle_2
+2020,P/SH,1,vehicle_2
+2020,PALFINGER,1,vehicle_2
+2020,PALLET,8,vehicle_2
+2020,PAS,1,vehicle_2
+2020,PASSENGER,1,vehicle_2
+2020,PC,1,vehicle_2
+2020,PEDI CAB,1,vehicle_2
+2020,PEDICAB,3,vehicle_2
+2020,PICK RD,1,vehicle_2
+2020,PICK TRUCK,1,vehicle_2
+2020,PICK UP,4,vehicle_2
+2020,PICK UP TR,2,vehicle_2
+2020,PICK-UP TR,1,vehicle_2
+2020,PICK-UP TRUCK,2139,vehicle_2
+2020,PICKUP,6,vehicle_2
+2020,PICKUP TOW,1,vehicle_2
+2020,PICKUP TRU,1,vehicle_2
+2020,PICKUP WITH MOUNTED CAMPER,1,vehicle_2
+2020,PK,166,vehicle_2
+2020,POLICE VEH,1,vehicle_2
+2020,POSTAL CAR,1,vehicle_2
+2020,POSTAL SER,1,vehicle_2
+2020,POSTAL TRU,4,vehicle_2
+2020,POSTAL VEH,2,vehicle_2
+2020,POWER SHOV,5,vehicle_2
+2020,PSD,4,vehicle_2
+2020,PUMPER TRU,1,vehicle_2
+2020,PUSH SCOOT,1,vehicle_2
+2020,RAM,1,vehicle_2
+2020,RAZOR SCOO,1,vehicle_2
+2020,RD/S,1,vehicle_2
+2020,RDS,1,vehicle_2
+2020,REFG,2,vehicle_2
+2020,REFRIGERATED VAN,29,vehicle_2
+2020,RENTED BOO,1,vehicle_2
+2020,REVEL,1,vehicle_2
+2020,ROAD SWEEP,2,vehicle_2
+2020,SANITATION,7,vehicle_2
+2020,SCHOOL BUS,25,vehicle_2
+2020,SCOOT,1,vehicle_2
+2020,SCOOTER,26,vehicle_2
+2020,SCOTTER,1,vehicle_2
+2020,SEDAN,34110,vehicle_2
+2020,SELF INSUR,2,vehicle_2
+2020,SEMI TRAIL,1,vehicle_2
+2020,SEMI-TRAIL,1,vehicle_2
+2020,SHORT BUS,1,vehicle_2
+2020,SKATEBOARD,2,vehicle_2
+2020,SKID LOADE,1,vehicle_2
+2020,SNOW PLOW,6,vehicle_2
+2020,SPECIAL PU,1,vehicle_2
+2020,SPINTER VA,1,vehicle_2
+2020,SPRINTER V,4,vehicle_2
+2020,STAKE OR RACK,22,vehicle_2
+2020,STATION WAGON/SPORT UTILITY VEHICLE,26291,vehicle_2
+2020,STREET CLE,2,vehicle_2
+2020,STREET SWE,3,vehicle_2
+2020,SUV,1,vehicle_2
+2020,SWEEPER,2,vehicle_2
+2020,T630 FORKL,1,vehicle_2
+2020,TANK WH,1,vehicle_2
+2020,TANKER,65,vehicle_2
+2020,TAXI,2134,vehicle_2
+2020,TILT TANDE,1,vehicle_2
+2020,TK,1,vehicle_2
+2020,TL,1,vehicle_2
+2020,TOUR BUS,1,vehicle_2
+2020,TOW TRICK,1,vehicle_2
+2020,TOW TRK,1,vehicle_2
+2020,TOW TRUCK,11,vehicle_2
+2020,TOW TRUCK / WRECKER,103,vehicle_2
+2020,TOYOTA,1,vehicle_2
+2020,TRAC,3,vehicle_2
+2020,TRACT,1,vehicle_2
+2020,TRACTOR,5,vehicle_2
+2020,TRACTOR TR,9,vehicle_2
+2020,TRACTOR TRUCK DIESEL,847,vehicle_2
+2020,TRACTOR TRUCK GASOLINE,117,vehicle_2
+2020,TRAILER,39,vehicle_2
+2020,TRAILOR,2,vehicle_2
+2020,TRANSPORT,1,vehicle_2
+2020,TREE CUTTE,1,vehicle_2
+2020,TRK,1,vehicle_2
+2020,TRL,3,vehicle_2
+2020,TRUCK,21,vehicle_2
+2020,TRUCK CRAN,1,vehicle_2
+2020,TRUCK TRAI,1,vehicle_2
+2020,U-HAUL,1,vehicle_2
+2020,UHAUL,1,vehicle_2
+2020,UHAUL BOX,1,vehicle_2
+2020,UHAUL TRUC,2,vehicle_2
+2020,UKN,1,vehicle_2
+2020,UKNOWN,1,vehicle_2
+2020,UNK,24,vehicle_2
+2020,UNKNOWN,37,vehicle_2
+2020,UNKNOWN VE,1,vehicle_2
+2020,UPS TRUCK,1,vehicle_2
+2020,US GOVT VE,1,vehicle_2
+2020,US POSTAL,2,vehicle_2
+2020,USPCS TRUC,1,vehicle_2
+2020,USPS,5,vehicle_2
+2020,USPS MAIL,1,vehicle_2
+2020,USPS POSTA,1,vehicle_2
+2020,USPS TRUCK,3,vehicle_2
+2020,USPS VAN,1,vehicle_2
+2020,UT,1,vehicle_2
+2020,UTIL,2,vehicle_2
+2020,UTILITY,3,vehicle_2
+2020,UTILITY TR,2,vehicle_2
+2020,VAN,573,vehicle_2
+2020,VAN CAMPER,4,vehicle_2
+2020,VAN/TRANSI,1,vehicle_2
+2020,VANETTE,1,vehicle_2
+2020,VEHICLE 2,1,vehicle_2
+2020,VENDOR CHA,1,vehicle_2
+2020,WELL DRILLER,1,vehicle_2
+2020,WHEEL BARR,1,vehicle_2
+2020,WORKH UTIL,1,vehicle_2
+2021,0,2,vehicle_2
+2021,12 PASS VA,1,vehicle_2
+2021,18 WHEEL,1,vehicle_2
+2021,2 DR SEDAN,2,vehicle_2
+2021,2DCP,1,vehicle_2
+2021,3-DOOR,28,vehicle_2
+2021,4 DR SEDAN,36,vehicle_2
+2021,50 CC MOTO,1,vehicle_2
+2021,999,1,vehicle_2
+2021,AERIAL LIF,1,vehicle_2
+2021,AMB,2,vehicle_2
+2021,AMBIANCE,1,vehicle_2
+2021,AMBU,6,vehicle_2
+2021,AMBULAMCE,1,vehicle_2
+2021,AMBULANCE,356,vehicle_2
+2021,AMBULCANCE,1,vehicle_2
+2021,AMBULETTE,1,vehicle_2
+2021,ARMORED TRUCK,28,vehicle_2
+2021,BACK HO,1,vehicle_2
+2021,BACK HOE,1,vehicle_2
+2021,BASIC PSD,1,vehicle_2
+2021,BAY CRANE,1,vehicle_2
+2021,BEVERAGE TRUCK,19,vehicle_2
+2021,BIKE,3626,vehicle_2
+2021,BLUE CHEVY,1,vehicle_2
+2021,BMW,1,vehicle_2
+2021,BOBCAT,3,vehicle_2
+2021,BOBCAT 216,1,vehicle_2
+2021,BOOM LIFT,2,vehicle_2
+2021,BOOM LIFT/,1,vehicle_2
+2021,BOX,1,vehicle_2
+2021,BOX TRUCK,2269,vehicle_2
+2021,BUCKET TRU,1,vehicle_2
+2021,BULK AGRICULTURE,6,vehicle_2
+2021,BUS,1457,vehicle_2
+2021,BUSV,1,vehicle_2
+2021,C1,2,vehicle_2
+2021,CARGO,1,vehicle_2
+2021,CARGO VAN,1,vehicle_2
+2021,CARRY ALL,140,vehicle_2
+2021,CART,1,vehicle_2
+2021,CAT PAYLOA,1,vehicle_2
+2021,CATERPILLA,1,vehicle_2
+2021,CHASSIS CAB,77,vehicle_2
+2021,CHEVY CARG,1,vehicle_2
+2021,CITY VEHIC,1,vehicle_2
+2021,CMIX,1,vehicle_2
+2021,CO,1,vehicle_2
+2021,COLLECTION,1,vehicle_2
+2021,COM,6,vehicle_2
+2021,COMM,1,vehicle_2
+2021,COMM VAN,1,vehicle_2
+2021,COMMAND PO,2,vehicle_2
+2021,COMMERCIAL,3,vehicle_2
+2021,CONCRETE MIXER,21,vehicle_2
+2021,CONEDISON,1,vehicle_2
+2021,CONSTRUCTI,1,vehicle_2
+2021,CONVERTIBLE,134,vehicle_2
+2021,COURIER,1,vehicle_2
+2021,COURIER VA,1,vehicle_2
+2021,CRANE TRUC,1,vehicle_2
+2021,DELIVERY,3,vehicle_2
+2021,DELIVERY T,7,vehicle_2
+2021,DELIVERY W,1,vehicle_2
+2021,DELV,4,vehicle_2
+2021,DIRT BIKE,8,vehicle_2
+2021,DIRTBIKE,4,vehicle_2
+2021,DL,1,vehicle_2
+2021,DOLLAR VAN,1,vehicle_2
+2021,DOT VEHICL,1,vehicle_2
+2021,DUMP,326,vehicle_2
+2021,DUMP TRUCK,6,vehicle_2
+2021,E BIKE,1,vehicle_2
+2021,E-BIKE,1745,vehicle_2
+2021,E-SCOOTER,861,vehicle_2
+2021,EC3,1,vehicle_2
+2021,ELECTRIC M,1,vehicle_2
+2021,ELECTRIC S,2,vehicle_2
+2021,EMBULANCE,1,vehicle_2
+2021,EMS,1,vehicle_2
+2021,EMS TRUCK,3,vehicle_2
+2021,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,2,vehicle_2
+2021,ENCLOSED BODY - REMOVABLE ENCLOSURE,2,vehicle_2
+2021,ENGINE,1,vehicle_2
+2021,ENTERPRISE,1,vehicle_2
+2021,ESCAVATER,1,vehicle_2
+2021,ESCOOTER S,2,vehicle_2
+2021,ESCOOTERSI,1,vehicle_2
+2021,EXCAVATOR,3,vehicle_2
+2021,EZ GO,1,vehicle_2
+2021,F550,1,vehicle_2
+2021,FD TRUCK,2,vehicle_2
+2021,FDNY,4,vehicle_2
+2021,FDNY AMBU,1,vehicle_2
+2021,FDNY AMBUL,5,vehicle_2
+2021,FDNY EMS,2,vehicle_2
+2021,FDNY ENGIN,2,vehicle_2
+2021,FDNY FIRE,5,vehicle_2
+2021,FDNY FIRET,2,vehicle_2
+2021,FDNY LADDE,2,vehicle_2
+2021,FDNY RIG,1,vehicle_2
+2021,FDNY TRUCK,12,vehicle_2
+2021,FED EX VAN,1,vehicle_2
+2021,FEDEX BOX,1,vehicle_2
+2021,FEDEX TRUC,2,vehicle_2
+2021,FIRE,2,vehicle_2
+2021,FIRE APPAR,1,vehicle_2
+2021,FIRE ENGIN,1,vehicle_2
+2021,FIRE TRUCK,49,vehicle_2
+2021,FIRE TURCK,1,vehicle_2
+2021,FIRETRUCK,23,vehicle_2
+2021,FLAT,3,vehicle_2
+2021,FLAT BED,205,vehicle_2
+2021,FLAT RACK,23,vehicle_2
+2021,FLATBED,1,vehicle_2
+2021,FOOD CART,2,vehicle_2
+2021,FOOD TRUCK,1,vehicle_2
+2021,FOR VAN,1,vehicle_2
+2021,FORD TRANS,1,vehicle_2
+2021,FORK LIFT,7,vehicle_2
+2021,FORKLIFT,13,vehicle_2
+2021,FREIG,1,vehicle_2
+2021,FREIGHT,1,vehicle_2
+2021,FREIGHT TO,1,vehicle_2
+2021,FREIGHT TR,1,vehicle_2
+2021,FRONT END,1,vehicle_2
+2021,G AMB,2,vehicle_2
+2021,GARAGE,1,vehicle_2
+2021,GARBAGE OR REFUSE,182,vehicle_2
+2021,GARBAGE TR,7,vehicle_2
+2021,GAS BICYCL,1,vehicle_2
+2021,GAS MO-PED,1,vehicle_2
+2021,GAS MOPED,2,vehicle_2
+2021,GAS SCOOTE,3,vehicle_2
+2021,GATOR,1,vehicle_2
+2021,GLASS RACK,1,vehicle_2
+2021,GMC DELIVE,1,vehicle_2
+2021,GO KART,1,vehicle_2
+2021,GOLF CART,2,vehicle_2
+2021,GOLF KART,1,vehicle_2
+2021,HOPPER,3,vehicle_2
+2021,HORSE CARR,1,vehicle_2
+2021,HOVERBOARD,1,vehicle_2
+2021,INDUSTRIAL,1,vehicle_2
+2021,INTE TRUCK,1,vehicle_2
+2021,LATERAL TR,1,vehicle_2
+2021,LEFT SCENE,2,vehicle_2
+2021,LIFT BOOM,13,vehicle_2
+2021,LIMIT USE,1,vehicle_2
+2021,LIMO,16,vehicle_2
+2021,LTRL,1,vehicle_2
+2021,LUNCH WAGON,3,vehicle_2
+2021,M21,1,vehicle_2
+2021,MACK,1,vehicle_2
+2021,MARKED VAN,1,vehicle_2
+2021,MINI,1,vehicle_2
+2021,MINIBIKE,15,vehicle_2
+2021,MINICYCLE,4,vehicle_2
+2021,MISSING,36899,vehicle_2
+2021,MO PED,1,vehicle_2
+2021,MOPAD,1,vehicle_2
+2021,MOPED,402,vehicle_2
+2021,MOPED CLAS,1,vehicle_2
+2021,MOPED SCOO,1,vehicle_2
+2021,MOPET,1,vehicle_2
+2021,MOPPED,2,vehicle_2
+2021,MOTOR DIRT,1,vehicle_2
+2021,MOTOR HOME,3,vehicle_2
+2021,MOTOR SCOO,5,vehicle_2
+2021,MOTORBIKE,143,vehicle_2
+2021,MOTORCYCLE,809,vehicle_2
+2021,MOTORED SC,1,vehicle_2
+2021,MOTORHOME,1,vehicle_2
+2021,MOTORSCOOT,1,vehicle_2
+2021,MOTORSCOOTER,139,vehicle_2
+2021,MOWER,1,vehicle_2
+2021,MTA,1,vehicle_2
+2021,MTA BUS,4,vehicle_2
+2021,MTA BUS 4,1,vehicle_2
+2021,MTA NYC BU,1,vehicle_2
+2021,MTA TRUCK,1,vehicle_2
+2021,MTABUS,1,vehicle_2
+2021,MULTI-WHEELED VEHICLE,24,vehicle_2
+2021,NICE BUS,1,vehicle_2
+2021,NYC FIRE T,1,vehicle_2
+2021,NYC SANITA,1,vehicle_2
+2021,NYCFIREDEP,1,vehicle_2
+2021,NYPD ESU T,1,vehicle_2
+2021,NYPD VAN,1,vehicle_2
+2021,OIL TANKER,1,vehicle_2
+2021,OPEN BODY,24,vehicle_2
+2021,ORANGE JLG,1,vehicle_2
+2021,OTHER,1,vehicle_2
+2021,PALLET,7,vehicle_2
+2021,PAS,1,vehicle_2
+2021,PC,1,vehicle_2
+2021,PEDESTRIAN,1,vehicle_2
+2021,PEDI CAB,1,vehicle_2
+2021,PEDICAB,17,vehicle_2
+2021,PICK UP,2,vehicle_2
+2021,PICK UP TR,4,vehicle_2
+2021,PICK-UP TR,1,vehicle_2
+2021,PICK-UP TRUCK,1713,vehicle_2
+2021,PICKUP,2,vehicle_2
+2021,PICKUP TRU,4,vehicle_2
+2021,PICKUP WITH MOUNTED CAMPER,4,vehicle_2
+2021,PK,213,vehicle_2
+2021,PLOW,1,vehicle_2
+2021,PLOW TRUC,1,vehicle_2
+2021,PLOW TRUCK,1,vehicle_2
+2021,POSTAL TRU,1,vehicle_2
+2021,POWER SHOV,6,vehicle_2
+2021,PRIVATE,1,vehicle_2
+2021,PSD,2,vehicle_2
+2021,PUMPER,1,vehicle_2
+2021,REFG,2,vehicle_2
+2021,REFRIGERATED VAN,26,vehicle_2
+2021,RENTAL TRU,1,vehicle_2
+2021,REVEL,1,vehicle_2
+2021,REVEL MO'E,1,vehicle_2
+2021,REVEL MOPE,1,vehicle_2
+2021,REVEL SCOO,3,vehicle_2
+2021,RIDE ON SC,1,vehicle_2
+2021,RMP,1,vehicle_2
+2021,ROAD SWEEP,2,vehicle_2
+2021,ROADROLLER,1,vehicle_2
+2021,RV,3,vehicle_2
+2021,SANITATION,5,vehicle_2
+2021,SCHOOL BUS,19,vehicle_2
+2021,SCHOOL VAN,1,vehicle_2
+2021,SCOOTER,28,vehicle_2
+2021,SCOOTER GA,1,vehicle_2
+2021,SCOOTER NO,1,vehicle_2
+2021,SEDAN,32143,vehicle_2
+2021,SEGWAY,1,vehicle_2
+2021,SELF INSUR,3,vehicle_2
+2021,SEMI TRAIL,1,vehicle_2
+2021,SEMI-TRAIL,1,vehicle_2
+2021,SHORT SCHO,1,vehicle_2
+2021,SKATE BOAR,1,vehicle_2
+2021,SKATEBOARD,4,vehicle_2
+2021,SKID LOADE,1,vehicle_2
+2021,SNOW PLOW,24,vehicle_2
+2021,SNOW PLOWE,1,vehicle_2
+2021,SPC,2,vehicle_2
+2021,SPECIAL PU,1,vehicle_2
+2021,SPRINTER,2,vehicle_2
+2021,SPRINTER V,1,vehicle_2
+2021,STAK,1,vehicle_2
+2021,STAKE OR RACK,18,vehicle_2
+2021,STAKE TRUC,1,vehicle_2
+2021,STANDING S,1,vehicle_2
+2021,STATION WAGON/SPORT UTILITY VEHICLE,22778,vehicle_2
+2021,STREET SWE,3,vehicle_2
+2021,SUBN,2,vehicle_2
+2021,SUBN TN,1,vehicle_2
+2021,SUBURBAN,4,vehicle_2
+2021,SUV,1,vehicle_2
+2021,SWINGLOADE,1,vehicle_2
+2021,TANKER,49,vehicle_2
+2021,TAXI,1196,vehicle_2
+2021,TL,1,vehicle_2
+2021,TOOLCAT,1,vehicle_2
+2021,TOW,1,vehicle_2
+2021,TOW TRUCK,19,vehicle_2
+2021,TOW TRUCK / WRECKER,121,vehicle_2
+2021,TOW4,1,vehicle_2
+2021,TOWTRUCK,1,vehicle_2
+2021,TRACTOR,6,vehicle_2
+2021,TRACTOR TR,5,vehicle_2
+2021,TRACTOR TRUCK DIESEL,780,vehicle_2
+2021,TRACTOR TRUCK GASOLINE,108,vehicle_2
+2021,TRAILER,35,vehicle_2
+2021,TRAILER NO,1,vehicle_2
+2021,TRAILOR,1,vehicle_2
+2021,TRANSIT,1,vehicle_2
+2021,TRK,2,vehicle_2
+2021,TRL,1,vehicle_2
+2021,TRLR,1,vehicle_2
+2021,TRUCK,18,vehicle_2
+2021,TRUCK LADD,1,vehicle_2
+2021,U HAUL TRU,1,vehicle_2
+2021,UHAUL,1,vehicle_2
+2021,UHAUL TRUC,1,vehicle_2
+2021,UHAUL VAN,1,vehicle_2
+2021,UKNOWN,1,vehicle_2
+2021,UNI E-BIKE,1,vehicle_2
+2021,UNK,43,vehicle_2
+2021,UNK FEMALE,1,vehicle_2
+2021,UNKNOW,1,vehicle_2
+2021,UNKNOWN,52,vehicle_2
+2021,UNKNOWN VE,4,vehicle_2
+2021,UNKOWN,2,vehicle_2
+2021,UPS,1,vehicle_2
+2021,UPS VAN,1,vehicle_2
+2021,USPS,3,vehicle_2
+2021,USPS MAIL,1,vehicle_2
+2021,USPS MAILT,1,vehicle_2
+2021,USPS SELF,1,vehicle_2
+2021,USPS TRUCK,6,vehicle_2
+2021,UTIL,2,vehicle_2
+2021,UTIL TRUCK,1,vehicle_2
+2021,UTIL.,1,vehicle_2
+2021,UTILITY,2,vehicle_2
+2021,UTILITY CA,1,vehicle_2
+2021,UTILITY TR,2,vehicle_2
+2021,UTILITY VE,1,vehicle_2
+2021,VAN,586,vehicle_2
+2021,VAN BOX TR,1,vehicle_2
+2021,VAN CAMPER,6,vehicle_2
+2021,VAN TRUCK,2,vehicle_2
+2021,VAN/TRUCK,1,vehicle_2
+2021,VANETTE,1,vehicle_2
+2021,WH,1,vehicle_2
+2021,WHEEL LOAD,1,vehicle_2
+2021,WHEELCHAIR,2,vehicle_2
+2021,WHITE,1,vehicle_2
+2021,WORK VAN,2,vehicle_2
+2022,0,1,vehicle_2
+2022,16M,1,vehicle_2
+2022,2 DR SEDAN,1,vehicle_2
+2022,3 WHEEL SC,1,vehicle_2
+2022,3-DOOR,25,vehicle_2
+2022,325FLCR,1,vehicle_2
+2022,4 DR SEDAN,20,vehicle_2
+2022,ACCESS A R,2,vehicle_2
+2022,AMB,2,vehicle_2
+2022,AMBU,4,vehicle_2
+2022,AMBULANCE,393,vehicle_2
+2022,AMBULENCE,1,vehicle_2
+2022,ARCIMOTO,1,vehicle_2
+2022,ARMORED TRUCK,14,vehicle_2
+2022,AUTOTRLR T,1,vehicle_2
+2022,B55 EXCAVA,1,vehicle_2
+2022,BACKHOE,3,vehicle_2
+2022,BACKHOE LO,1,vehicle_2
+2022,BEVERAGE TRUCK,18,vehicle_2
+2022,BIKE,3696,vehicle_2
+2022,BOBCAT SNO,1,vehicle_2
+2022,BOOM LIFT,2,vehicle_2
+2022,BOX TRUCK,2403,vehicle_2
+2022,BOX VAN,1,vehicle_2
+2022,BOXTRUCK,1,vehicle_2
+2022,BULK AGRICULTURE,6,vehicle_2
+2022,BULL DOZER,1,vehicle_2
+2022,BULLDOZER,2,vehicle_2
+2022,BUS,1706,vehicle_2
+2022,C1,2,vehicle_2
+2022,CAMPER TRA,2,vehicle_2
+2022,CARGO TRAI,1,vehicle_2
+2022,CARGO VAN,2,vehicle_2
+2022,CARRY ALL,142,vehicle_2
+2022,CAT,1,vehicle_2
+2022,CAT CATERP,1,vehicle_2
+2022,CAT ESCABA,1,vehicle_2
+2022,CATER,1,vehicle_2
+2022,CHARTER BU,1,vehicle_2
+2022,CHASSIS CAB,62,vehicle_2
+2022,CHERRY PIC,1,vehicle_2
+2022,CHEVROLET,1,vehicle_2
+2022,CITIBIKE,1,vehicle_2
+2022,COM,3,vehicle_2
+2022,COMM TRUCK,1,vehicle_2
+2022,COMMERCIAL,10,vehicle_2
+2022,COMMERIAL,1,vehicle_2
+2022,COMMERICAL,2,vehicle_2
+2022,CONCRETE MIXER,45,vehicle_2
+2022,CONSTRUCTI,3,vehicle_2
+2022,CONTRUCTIO,1,vehicle_2
+2022,CONVERTIBLE,94,vehicle_2
+2022,CRANE,1,vehicle_2
+2022,DART BIKE,1,vehicle_2
+2022,DELIVERY,2,vehicle_2
+2022,DELIVERY T,4,vehicle_2
+2022,DELV,1,vehicle_2
+2022,DEPARTMENT,1,vehicle_2
+2022,DETACHED T,2,vehicle_2
+2022,DIRT BIKE,2,vehicle_2
+2022,DIRTBIKE,4,vehicle_2
+2022,DISTRIBUTO,1,vehicle_2
+2022,DSNY SANIT,1,vehicle_2
+2022,DSNY SWEEP,1,vehicle_2
+2022,DSNY TRUCK,1,vehicle_2
+2022,DUMP,333,vehicle_2
+2022,DUMP GR,1,vehicle_2
+2022,DUMP TRUCK,4,vehicle_2
+2022,E BIKE,1,vehicle_2
+2022,E BIKE W P,1,vehicle_2
+2022,E COM,1,vehicle_2
+2022,E SCOOTER,6,vehicle_2
+2022,E SKATEBOA,2,vehicle_2
+2022,E WHEELCHA,1,vehicle_2
+2022,E- SCOOTER,1,vehicle_2
+2022,E-BIKE,1658,vehicle_2
+2022,E-SCOOTER,955,vehicle_2
+2022,E-SKATEBOA,1,vehicle_2
+2022,E-UNICYCLE,1,vehicle_2
+2022,E350,1,vehicle_2
+2022,ECOLINE VA,1,vehicle_2
+2022,ELECTRIC M,4,vehicle_2
+2022,ELECTRIC S,3,vehicle_2
+2022,EMS,3,vehicle_2
+2022,EMT TRUCK,1,vehicle_2
+2022,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,2,vehicle_2
+2022,EXCAVATOR,1,vehicle_2
+2022,F45,1,vehicle_2
+2022,F550,1,vehicle_2
+2022,FD APPARAT,1,vehicle_2
+2022,FD ENGINE,1,vehicle_2
+2022,FD LADDER,1,vehicle_2
+2022,FD TRUCK,1,vehicle_2
+2022,FDNY,4,vehicle_2
+2022,FDNY AMBUL,11,vehicle_2
+2022,FDNY BUS,1,vehicle_2
+2022,FDNY ENGIN,1,vehicle_2
+2022,FDNY FIRE,10,vehicle_2
+2022,FDNY FIRET,2,vehicle_2
+2022,FDNY LADDE,2,vehicle_2
+2022,FDNY PICKU,1,vehicle_2
+2022,FDNY RIG,1,vehicle_2
+2022,FDNY TRUCK,7,vehicle_2
+2022,FDNY VEHIC,1,vehicle_2
+2022,FED EX,1,vehicle_2
+2022,FEDEX VAN,1,vehicle_2
+2022,FIRE,1,vehicle_2
+2022,FIRE BUS,1,vehicle_2
+2022,FIRE DEPAR,1,vehicle_2
+2022,FIRE ENGIN,3,vehicle_2
+2022,FIRE TRUCK,55,vehicle_2
+2022,FIRETRUCK,11,vehicle_2
+2022,FLAT,3,vehicle_2
+2022,FLAT BED,218,vehicle_2
+2022,FLAT BED T,1,vehicle_2
+2022,FLAT RACK,22,vehicle_2
+2022,FLATBED,3,vehicle_2
+2022,FOOD CART,3,vehicle_2
+2022,FOOD DELIV,1,vehicle_2
+2022,FOOD TRUCK,1,vehicle_2
+2022,FOOD VENDE,1,vehicle_2
+2022,FORD,1,vehicle_2
+2022,FORD AMBUL,1,vehicle_2
+2022,FORD EC2,1,vehicle_2
+2022,FORK LIFT,4,vehicle_2
+2022,FORKLIFT,12,vehicle_2
+2022,FREIG,1,vehicle_2
+2022,FREIGHNTLI,1,vehicle_2
+2022,GARBAGE OR REFUSE,202,vehicle_2
+2022,GARBAGE TR,10,vehicle_2
+2022,GAS BIKE,1,vehicle_2
+2022,GAS SCOOTE,4,vehicle_2
+2022,GLASS RACK,2,vehicle_2
+2022,GLBEN,1,vehicle_2
+2022,GOLF CART,1,vehicle_2
+2022,GOV,1,vehicle_2
+2022,GOV VEHICL,1,vehicle_2
+2022,GOVERNMENT,1,vehicle_2
+2022,H1,1,vehicle_2
+2022,HOPPER,6,vehicle_2
+2022,HORSE CARR,3,vehicle_2
+2022,HYSTER FOR,1,vehicle_2
+2022,IC,1,vehicle_2
+2022,ICE CREAM,1,vehicle_2
+2022,JOHNDEERE,1,vehicle_2
+2022,KOMATSU LO,1,vehicle_2
+2022,LEFT SCENE,2,vehicle_2
+2022,LIFT,1,vehicle_2
+2022,LIFT BOOM,17,vehicle_2
+2022,LIMO,25,vehicle_2
+2022,LMB,1,vehicle_2
+2022,LUNCH WAGON,8,vehicle_2
+2022,MAIL TRUCK,2,vehicle_2
+2022,MAINTENANC,1,vehicle_2
+2022,MCR,1,vehicle_2
+2022,MECHANICAL,1,vehicle_2
+2022,MINIBIKE,11,vehicle_2
+2022,MINICYCLE,1,vehicle_2
+2022,MISSING,35323,vehicle_2
+2022,MOBILITY S,2,vehicle_2
+2022,MOP PAD,1,vehicle_2
+2022,MOPAD,1,vehicle_2
+2022,MOPD,1,vehicle_2
+2022,MOPED,506,vehicle_2
+2022,MOPED BIKE,2,vehicle_2
+2022,MOPED CLAS,1,vehicle_2
+2022,MOPED SCOO,1,vehicle_2
+2022,MOPOED,1,vehicle_2
+2022,MOTOR SCOO,7,vehicle_2
+2022,MOTORBIKE,110,vehicle_2
+2022,MOTORCYCLE,805,vehicle_2
+2022,MOTORIZED,1,vehicle_2
+2022,MOTORIZED HOME,1,vehicle_2
+2022,MOTORIZEDS,1,vehicle_2
+2022,MOTORSCOOTER,129,vehicle_2
+2022,MTA BUS,5,vehicle_2
+2022,MTA WORK T,1,vehicle_2
+2022,MULTI-WHEELED VEHICLE,30,vehicle_2
+2022,N/A,1,vehicle_2
+2022,NA,1,vehicle_2
+2022,NEW FLYER,1,vehicle_2
+2022,NYC FDNY,1,vehicle_2
+2022,NYC FIRE D,1,vehicle_2
+2022,NYC FIRE T,1,vehicle_2
+2022,NYC SANITA,2,vehicle_2
+2022,NYC TRUCK,1,vehicle_2
+2022,NYS AMBULA,1,vehicle_2
+2022,OPEN BODY,17,vehicle_2
+2022,OTHER,1,vehicle_2
+2022,P/U,1,vehicle_2
+2022,PALLET,5,vehicle_2
+2022,PAS,2,vehicle_2
+2022,PASS,2,vehicle_2
+2022,PASSENGER,1,vehicle_2
+2022,PAYLOADER,1,vehicle_2
+2022,PEDICAB,19,vehicle_2
+2022,PICK,1,vehicle_2
+2022,PICK UP,1,vehicle_2
+2022,PICK UP TR,2,vehicle_2
+2022,PICK-UP TR,1,vehicle_2
+2022,PICK-UP TRUCK,1788,vehicle_2
+2022,PICKUP,4,vehicle_2
+2022,PICKUP TRU,1,vehicle_2
+2022,PICKUP WITH MOUNTED CAMPER,5,vehicle_2
+2022,PK,197,vehicle_2
+2022,POSTAL TRU,4,vehicle_2
+2022,PRIV AMBUL,1,vehicle_2
+2022,PSD,1,vehicle_2
+2022,PUMP,1,vehicle_2
+2022,PUSH CART,1,vehicle_2
+2022,PUSH SCOOT,1,vehicle_2
+2022,RAM,1,vehicle_2
+2022,RAZOR SCOO,2,vehicle_2
+2022,RD/S,1,vehicle_2
+2022,RED VEHICL,1,vehicle_2
+2022,REFG,1,vehicle_2
+2022,REFRIGER T,1,vehicle_2
+2022,REFRIGERATED VAN,24,vehicle_2
+2022,REVEL MOPE,1,vehicle_2
+2022,ROAD SWEEP,5,vehicle_2
+2022,RV,3,vehicle_2
+2022,RZ,1,vehicle_2
+2022,SANITATION,9,vehicle_2
+2022,SAVANA VAN,1,vehicle_2
+2022,SCHOOL BUS,16,vehicle_2
+2022,SCOOTER,32,vehicle_2
+2022,SCOOTER BI,1,vehicle_2
+2022,SEDAN,28453,vehicle_2
+2022,SELF INSUR,1,vehicle_2
+2022,SEMI-TRAIL,2,vehicle_2
+2022,SKATBOARD,1,vehicle_2
+2022,SKATEBOARD,6,vehicle_2
+2022,SLINGSHOOT,1,vehicle_2
+2022,SNOW PLOW,5,vehicle_2
+2022,SPECIAL CO,1,vehicle_2
+2022,SPRINTER V,5,vehicle_2
+2022,STAK,1,vehicle_2
+2022,STAKE OR RACK,11,vehicle_2
+2022,STAND UP S,1,vehicle_2
+2022,STATION WAGON/SPORT UTILITY VEHICLE,21021,vehicle_2
+2022,STRAIGHT T,1,vehicle_2
+2022,STREET SWE,4,vehicle_2
+2022,SUBURBAN,3,vehicle_2
+2022,SUV,1,vehicle_2
+2022,SWEEPER,1,vehicle_2
+2022,T350HD,1,vehicle_2
+2022,TANK,1,vehicle_2
+2022,TANKER,65,vehicle_2
+2022,TAXI,1121,vehicle_2
+2022,TK,2,vehicle_2
+2022,TOOLCAT FO,1,vehicle_2
+2022,TOW TRUCK,13,vehicle_2
+2022,TOW TRUCK / WRECKER,106,vehicle_2
+2022,TRAC,1,vehicle_2
+2022,TRACTOR,4,vehicle_2
+2022,TRACTOR TR,2,vehicle_2
+2022,TRACTOR TRUCK DIESEL,711,vehicle_2
+2022,TRACTOR TRUCK GASOLINE,140,vehicle_2
+2022,TRAILER,25,vehicle_2
+2022,TRAILER NO,1,vehicle_2
+2022,TRAILER TR,2,vehicle_2
+2022,TRAILOR,3,vehicle_2
+2022,TRAIN,1,vehicle_2
+2022,TRAIN CART,1,vehicle_2
+2022,TRANSIT MT,1,vehicle_2
+2022,TRUCK,15,vehicle_2
+2022,U HAUL,1,vehicle_2
+2022,U HAUL MOV,1,vehicle_2
+2022,U-HAUL,1,vehicle_2
+2022,U-HAUL TRU,1,vehicle_2
+2022,UHAUL,3,vehicle_2
+2022,UHAUL TRAI,1,vehicle_2
+2022,UHAUL TRUC,3,vehicle_2
+2022,UHAULWTOWD,1,vehicle_2
+2022,UHUAL,1,vehicle_2
+2022,UKNOWN,2,vehicle_2
+2022,UNICYCLE,1,vehicle_2
+2022,UNK,31,vehicle_2
+2022,UNKN,1,vehicle_2
+2022,UNKNOWN,47,vehicle_2
+2022,US POSTAL,2,vehicle_2
+2022,USPS,2,vehicle_2
+2022,USPS BOX T,1,vehicle_2
+2022,USPS MAIL,3,vehicle_2
+2022,USPS POSTA,1,vehicle_2
+2022,USPS TRUCK,3,vehicle_2
+2022,USPS VEHIC,1,vehicle_2
+2022,UTIL,2,vehicle_2
+2022,UTILITY,6,vehicle_2
+2022,VAN,522,vehicle_2
+2022,VAN CAMPER,2,vehicle_2
+2022,VAN TRUCK,4,vehicle_2
+2022,VAN/TRUCK,1,vehicle_2
+2022,VANETTE,1,vehicle_2
+2022,WHEELCHAIR,2,vehicle_2
+2022,WHITE BOX,1,vehicle_2
+2022,WHITE VAN,1,vehicle_2
+2022,WHITE WORK,1,vehicle_2
+2022,WORK VAN,3,vehicle_2
+2022,X,1,vehicle_2
+2022,X TRAILER,1,vehicle_2
+2022,YELLOW BUS,1,vehicle_2
+2023,12 PASSENG,2,vehicle_2
+2023,17,1,vehicle_2
+2023,2YDSWHEELL,1,vehicle_2
+2023,3-DOOR,30,vehicle_2
+2023,4 DR SEDAN,12,vehicle_2
+2023,4 WHEELER,1,vehicle_2
+2023,4DSD,1,vehicle_2
+2023,787,1,vehicle_2
+2023,A,1,vehicle_2
+2023,A BULANCE,1,vehicle_2
+2023,ABMU,1,vehicle_2
+2023,ACUR,1,vehicle_2
+2023,ALL-TERRAIN VEHICLE,1,vehicle_2
+2023,AMAZON VAN,1,vehicle_2
+2023,AMB,2,vehicle_2
+2023,AMBLUANCE,1,vehicle_2
+2023,AMBU,1,vehicle_2
+2023,AMBULANCE,348,vehicle_2
+2023,AMBULENCE,1,vehicle_2
+2023,ARMORED TRUCK,18,vehicle_2
+2023,BACKHOE LO,1,vehicle_2
+2023,BEVERAGE TRUCK,19,vehicle_2
+2023,BEYOND SCO,1,vehicle_2
+2023,BIKE,3696,vehicle_2
+2023,BLACK,1,vehicle_2
+2023,BLACK MOPE,1,vehicle_2
+2023,BOBCAT,1,vehicle_2
+2023,BOBCAT/FOR,1,vehicle_2
+2023,BOX CAR,1,vehicle_2
+2023,BOX MAIL T,1,vehicle_2
+2023,BOX TRUCK,2070,vehicle_2
+2023,BOX VAN,1,vehicle_2
+2023,BUCKET TRU,1,vehicle_2
+2023,BULK AGRICULTURE,6,vehicle_2
+2023,BULL DOZER,1,vehicle_2
+2023,BULLDOZER,1,vehicle_2
+2023,BUS,1574,vehicle_2
+2023,C,2,vehicle_2
+2023,C3,2,vehicle_2
+2023,C40,1,vehicle_2
+2023,C45 BOC TR,1,vehicle_2
+2023,CAMPER,1,vehicle_2
+2023,CAR TRAILE,1,vehicle_2
+2023,CARAVAN,1,vehicle_2
+2023,CARGO VAN,3,vehicle_2
+2023,CARRIER,1,vehicle_2
+2023,CARRY ALL,144,vehicle_2
+2023,CEMENT MIX,1,vehicle_2
+2023,CHASSIS CAB,74,vehicle_2
+2023,CHEVY VAN,1,vehicle_2
+2023,COM,4,vehicle_2
+2023,COMM VAN,2,vehicle_2
+2023,COMMERCIAL,10,vehicle_2
+2023,CONCRETE MIXER,43,vehicle_2
+2023,CONSTRUCTI,1,vehicle_2
+2023,CONVERTIBLE,92,vehicle_2
+2023,CRANE,2,vehicle_2
+2023,DELIVERY,2,vehicle_2
+2023,DELIVERY T,2,vehicle_2
+2023,DELV,1,vehicle_2
+2023,DEPARTMENT,1,vehicle_2
+2023,DERELICT V,1,vehicle_2
+2023,DIRT BIKE,1,vehicle_2
+2023,DIRTBIKE,1,vehicle_2
+2023,DOT SAFETY,1,vehicle_2
+2023,DOT TOW TR,1,vehicle_2
+2023,DUMP,284,vehicle_2
+2023,DUMP TRUCK,6,vehicle_2
+2023,DUMPSTER T,1,vehicle_2
+2023,E SCOOTER,1,vehicle_2
+2023,E-BIKE,1680,vehicle_2
+2023,E-SCOOTER,982,vehicle_2
+2023,E-SKATEBOA,1,vehicle_2
+2023,E-UNICYCLE,2,vehicle_2
+2023,EBIKE,1,vehicle_2
+2023,ELECTRIC M,2,vehicle_2
+2023,ELECTRIC S,6,vehicle_2
+2023,ELECTRICT,1,vehicle_2
+2023,ELECTRICUN,1,vehicle_2
+2023,EMS AMBULA,1,vehicle_2
+2023,ENCLOSED BODY - REMOVABLE ENCLOSURE,1,vehicle_2
+2023,ESCOOTER,2,vehicle_2
+2023,EXCABATOR,1,vehicle_2
+2023,EXCAVATOR,4,vehicle_2
+2023,F,1,vehicle_2
+2023,F1,1,vehicle_2
+2023,FD AMBULAN,1,vehicle_2
+2023,FD PICKUP,1,vehicle_2
+2023,FDNY,5,vehicle_2
+2023,FDNY 331 K,1,vehicle_2
+2023,FDNY AMBUL,2,vehicle_2
+2023,FDNY ENGIN,1,vehicle_2
+2023,FDNY FERRA,1,vehicle_2
+2023,FDNY FIRE,9,vehicle_2
+2023,FDNY FIRET,3,vehicle_2
+2023,FDNY LADDE,1,vehicle_2
+2023,FDNY SP200,1,vehicle_2
+2023,FDNY SUPER,1,vehicle_2
+2023,FDNY TRUCK,11,vehicle_2
+2023,FED EX VAN,1,vehicle_2
+2023,FEDEX TRUC,2,vehicle_2
+2023,FIRE,2,vehicle_2
+2023,FIRE TRUCK,43,vehicle_2
+2023,FIRETRUCK,15,vehicle_2
+2023,FLAT BED,184,vehicle_2
+2023,FLAT BED T,2,vehicle_2
+2023,FLAT RACK,18,vehicle_2
+2023,FLATBED,1,vehicle_2
+2023,FLYWING,1,vehicle_2
+2023,FOGLIFT,1,vehicle_2
+2023,FOOD CART,2,vehicle_2
+2023,FOOD TRUCK,1,vehicle_2
+2023,FORD TRANS,1,vehicle_2
+2023,FORD TWO T,1,vehicle_2
+2023,FORK LIFT,9,vehicle_2
+2023,FORKLIFT,14,vehicle_2
+2023,FREIGHT LI,1,vehicle_2
+2023,FREIGHT VA,2,vehicle_2
+2023,FRHT VEHIC,1,vehicle_2
+2023,FRHT-SPR,1,vehicle_2
+2023,G SCL,1,vehicle_2
+2023,GARBAGE OR REFUSE,193,vehicle_2
+2023,GARBAGE TR,7,vehicle_2
+2023,GAS MOPED,2,vehicle_2
+2023,GAS PWR SC,1,vehicle_2
+2023,GAS SCOOTE,7,vehicle_2
+2023,GSPC,1,vehicle_2
+2023,GTH-1056,1,vehicle_2
+2023,HOPPER,1,vehicle_2
+2023,HORSE CARR,1,vehicle_2
+2023,HOUSE ON W,1,vehicle_2
+2023,I1,1,vehicle_2
+2023,JEEP,2,vehicle_2
+2023,JJ150T-4A,1,vehicle_2
+2023,JLG ULTRA,1,vehicle_2
+2023,JOHND,1,vehicle_2
+2023,KME,1,vehicle_2
+2023,L1,1,vehicle_2
+2023,LAWNMOWER,1,vehicle_2
+2023,LEFT SCENE,1,vehicle_2
+2023,LIFT,2,vehicle_2
+2023,LIFT BOOM,10,vehicle_2
+2023,LIMO,26,vehicle_2
+2023,LOG,1,vehicle_2
+2023,LTR,1,vehicle_2
+2023,LUNCH WAGON,3,vehicle_2
+2023,M/C,1,vehicle_2
+2023,MACK,1,vehicle_2
+2023,MAIL TRUCK,2,vehicle_2
+2023,MC,1,vehicle_2
+2023,MCY,3,vehicle_2
+2023,MECHANICAL,1,vehicle_2
+2023,METROTECH,1,vehicle_2
+2023,MINI VAN,1,vehicle_2
+2023,MINIBIKE,7,vehicle_2
+2023,MINICYCLE,3,vehicle_2
+2023,MINIVAN,2,vehicle_2
+2023,MISSING,32284,vehicle_2
+2023,MOPAD,1,vehicle_2
+2023,MOPED,1196,vehicle_2
+2023,MOPED CLAS,1,vehicle_2
+2023,MOPED GAS,1,vehicle_2
+2023,MOTO-SCOOT,1,vehicle_2
+2023,MOTOR SCOO,7,vehicle_2
+2023,MOTOR. SCO,1,vehicle_2
+2023,MOTORBIKE,95,vehicle_2
+2023,MOTORCYCLE,1025,vehicle_2
+2023,MOTORIZED,1,vehicle_2
+2023,MOTORIZED HOME,3,vehicle_2
+2023,MOTORIZEDS,1,vehicle_2
+2023,MOTORSCOOTER,191,vehicle_2
+2023,MOVING VAN,1,vehicle_2
+2023,MTA BUS,6,vehicle_2
+2023,MTA BUS 40,1,vehicle_2
+2023,MTA ESU VE,1,vehicle_2
+2023,MULTI-WHEELED VEHICLE,17,vehicle_2
+2023,NE/FL,1,vehicle_2
+2023,NYC AMBULA,1,vehicle_2
+2023,NYC TRANSI,1,vehicle_2
+2023,NYCHA FORK,1,vehicle_2
+2023,NYPD TOW T,1,vehicle_2
+2023,NYS AMBULA,1,vehicle_2
+2023,OPEN BODY,16,vehicle_2
+2023,OTHER,1,vehicle_2
+2023,P PSD,1,vehicle_2
+2023,P/SH YW,1,vehicle_2
+2023,P/U,1,vehicle_2
+2023,PALLET,3,vehicle_2
+2023,PAS,4,vehicle_2
+2023,PASS,1,vehicle_2
+2023,PASSENGER,2,vehicle_2
+2023,PEDICAB,23,vehicle_2
+2023,PENSKE BOX,1,vehicle_2
+2023,PICK,4,vehicle_2
+2023,PICK UP,4,vehicle_2
+2023,PICK UP TR,10,vehicle_2
+2023,PICK-UP TRUCK,1749,vehicle_2
+2023,PICKUP,1,vehicle_2
+2023,PICKUP SL,1,vehicle_2
+2023,PICKUP TOW,1,vehicle_2
+2023,PICKUP TRU,4,vehicle_2
+2023,PICKUP W/T,1,vehicle_2
+2023,PICKUP WITH MOUNTED CAMPER,2,vehicle_2
+2023,PK,186,vehicle_2
+2023,PKUP,1,vehicle_2
+2023,POLICE VAN,1,vehicle_2
+2023,POSTAL TRU,2,vehicle_2
+2023,POSTOFFICE,1,vehicle_2
+2023,POWER SHOV,5,vehicle_2
+2023,PRIVATE AM,1,vehicle_2
+2023,PSD,1,vehicle_2
+2023,PUSH SCOOT,1,vehicle_2
+2023,RAM,1,vehicle_2
+2023,RAM COMM.,1,vehicle_2
+2023,RD\S,1,vehicle_2
+2023,REAR END,1,vehicle_2
+2023,RED,1,vehicle_2
+2023,REFG,1,vehicle_2
+2023,REFRIGERATED VAN,29,vehicle_2
+2023,REVEL SCOO,1,vehicle_2
+2023,RMP,2,vehicle_2
+2023,ROAD SWEEP,3,vehicle_2
+2023,ROLLOFF,1,vehicle_2
+2023,RV,3,vehicle_2
+2023,SANITATION,4,vehicle_2
+2023,SCHOOL BU,1,vehicle_2
+2023,SCHOOL BUS,19,vehicle_2
+2023,SCOOTER,27,vehicle_2
+2023,SCOOTER (G,1,vehicle_2
+2023,SCOOTER SI,1,vehicle_2
+2023,SCOOTER/MO,2,vehicle_2
+2023,SEAGRAVE T,1,vehicle_2
+2023,SEDAN,25485,vehicle_2
+2023,SEMI,1,vehicle_2
+2023,SEMITRAILE,1,vehicle_2
+2023,SITING MOP,1,vehicle_2
+2023,SKATEBOARD,3,vehicle_2
+2023,SNOW PLOW,4,vehicle_2
+2023,SPC,1,vehicle_2
+2023,SPRINTER,2,vehicle_2
+2023,SPRINTER V,4,vehicle_2
+2023,STAK,1,vehicle_2
+2023,STAKE OR RACK,10,vehicle_2
+2023,STAND UP S,2,vehicle_2
+2023,STATION WAGON/SPORT UTILITY VEHICLE,19445,vehicle_2
+2023,STREET CLE,1,vehicle_2
+2023,STREET SWE,7,vehicle_2
+2023,SUB,1,vehicle_2
+2023,SUBN,41,vehicle_2
+2023,SUBN/AMBUL,1,vehicle_2
+2023,SUBURBAN,2,vehicle_2
+2023,SUV,1,vehicle_2
+2023,TANK TRUCK,1,vehicle_2
+2023,TANKER,54,vehicle_2
+2023,TAXI,1087,vehicle_2
+2023,TELEHANDLE,1,vehicle_2
+2023,TF,1,vehicle_2
+2023,TL TRAILER,1,vehicle_2
+2023,TOW,1,vehicle_2
+2023,TOW TRUCK,16,vehicle_2
+2023,TOW TRUCK / WRECKER,107,vehicle_2
+2023,TOYOT,1,vehicle_2
+2023,TR,1,vehicle_2
+2023,TRACKTOR T,1,vehicle_2
+2023,TRACTOR,1,vehicle_2
+2023,TRACTOR TR,4,vehicle_2
+2023,TRACTOR TRUCK DIESEL,675,vehicle_2
+2023,TRACTOR TRUCK GASOLINE,143,vehicle_2
+2023,TRAILER,40,vehicle_2
+2023,TRAILER FL,1,vehicle_2
+2023,TRAILER TR,1,vehicle_2
+2023,TRAILER/TR,1,vehicle_2
+2023,TRAILOR,1,vehicle_2
+2023,TRANSIT VA,1,vehicle_2
+2023,TRUCK,20,vehicle_2
+2023,U HAUL,1,vehicle_2
+2023,U HAUL TRA,1,vehicle_2
+2023,UKNOWN,1,vehicle_2
+2023,UNK,38,vehicle_2
+2023,UNKN,1,vehicle_2
+2023,UNKNOWN,39,vehicle_2
+2023,UNKNOWN CA,1,vehicle_2
+2023,UNKNOWN VE,3,vehicle_2
+2023,UNKOWM,1,vehicle_2
+2023,UNKOWN,1,vehicle_2
+2023,UPS TRUCK,3,vehicle_2
+2023,US POSTAL,1,vehicle_2
+2023,USPS MAIL,1,vehicle_2
+2023,USPS POST,1,vehicle_2
+2023,USPS TRUCK,7,vehicle_2
+2023,USPS VAN,1,vehicle_2
+2023,UTIL,1,vehicle_2
+2023,UTILITY,2,vehicle_2
+2023,UTILITY TR,3,vehicle_2
+2023,UTILITY VE,2,vehicle_2
+2023,VAN,518,vehicle_2
+2023,VAN CAMPER,2,vehicle_2
+2023,VAN TRUCK,3,vehicle_2
+2023,VAN/TRUCK,1,vehicle_2
+2023,VENDOR FOO,1,vehicle_2
+2023,VESPA,1,vehicle_2
+2023,WHEELCHAIR,3,vehicle_2
+2023,WHITE DODG,1,vehicle_2
+2023,WHITE FORD,1,vehicle_2
+2023,WHITE VAN,2,vehicle_2
+2023,WHITE WORK,1,vehicle_2
+2023,WORK VAN,1,vehicle_2
+2023,WORKCART,1,vehicle_2
+2023,WSTR,1,vehicle_2
+2023,X COM,3,vehicle_2
+2023,YELLOW BUS,1,vehicle_2
+2024,0,1,vehicle_2
+2024,000,2,vehicle_2
+2024,0000,1,vehicle_2
+2024,09,1,vehicle_2
+2024,2,3,vehicle_2
+2024,2 DR SEDAN,1,vehicle_2
+2024,263,1,vehicle_2
+2024,3-DOOR,24,vehicle_2
+2024,4,1,vehicle_2
+2024,4 DR SEDAN,4,vehicle_2
+2024,AMAZON TRU,2,vehicle_2
+2024,AMAZON VAN,1,vehicle_2
+2024,AMB,1,vehicle_2
+2024,AMBU,5,vehicle_2
+2024,AMBULANCE,322,vehicle_2
+2024,AMBULETTE,1,vehicle_2
+2024,AMSGC,1,vehicle_2
+2024,APPORTIONE,2,vehicle_2
+2024,ARMORED TRUCK,12,vehicle_2
+2024,BACKHOE,5,vehicle_2
+2024,BEVERAGE TRUCK,6,vehicle_2
+2024,BICYCLE,1,vehicle_2
+2024,BIKE,3727,vehicle_2
+2024,BLACK SUV,1,vehicle_2
+2024,BOB CAT MA,1,vehicle_2
+2024,BOBCAT,1,vehicle_2
+2024,BOX TRUCK,1957,vehicle_2
+2024,BOX VAN,1,vehicle_2
+2024,BRONX CARE,1,vehicle_2
+2024,BULK AGRICULTURE,5,vehicle_2
+2024,BUS,1586,vehicle_2
+2024,C1,11,vehicle_2
+2024,C3,3,vehicle_2
+2024,CAR HAULER,1,vehicle_2
+2024,CARRY ALL,143,vehicle_2
+2024,CATER,1,vehicle_2
+2024,CEMENT MIX,1,vehicle_2
+2024,CHASSIS &,1,vehicle_2
+2024,CHASSIS CAB,79,vehicle_2
+2024,CI,1,vehicle_2
+2024,COM,2,vehicle_2
+2024,COM VAN,1,vehicle_2
+2024,COMM VEHIC,1,vehicle_2
+2024,COMMERCIAL,7,vehicle_2
+2024,COMMERICAL,1,vehicle_2
+2024,COMPACT LO,1,vehicle_2
+2024,CON ED BOX,1,vehicle_2
+2024,CON/A,1,vehicle_2
+2024,CONCRETE MIXER,33,vehicle_2
+2024,CONSTRUCT,1,vehicle_2
+2024,CONSTRUCTI,1,vehicle_2
+2024,CONV,1,vehicle_2
+2024,CONVERTIBLE,151,vehicle_2
+2024,COURIER VA,1,vehicle_2
+2024,D1,1,vehicle_2
+2024,D3,1,vehicle_2
+2024,DELIVERY,1,vehicle_2
+2024,DELIVERY T,7,vehicle_2
+2024,DELIVERY V,1,vehicle_2
+2024,DIRT BIKE,1,vehicle_2
+2024,DIRTBIKE,1,vehicle_2
+2024,DODGE,1,vehicle_2
+2024,DOLLAR VAN,1,vehicle_2
+2024,DOT RENTAL,1,vehicle_2
+2024,DOT TOW TR,1,vehicle_2
+2024,DRONE,1,vehicle_2
+2024,DSNY SWEEP,1,vehicle_2
+2024,DUMP,280,vehicle_2
+2024,DUMP TRUCK,2,vehicle_2
+2024,DUMPTRUCK,1,vehicle_2
+2024,E MOPED,1,vehicle_2
+2024,E-BIKE,1079,vehicle_2
+2024,E-SCOOTER,919,vehicle_2
+2024,E1,1,vehicle_2
+2024,ELECTRIC M,2,vehicle_2
+2024,ELECTRIC S,2,vehicle_2
+2024,ELECTRICUN,1,vehicle_2
+2024,EMPTYBOX T,1,vehicle_2
+2024,EMS AMBULA,3,vehicle_2
+2024,EMT AMBULA,1,vehicle_2
+2024,ENCLOSED BODY - NONREMOVABLE ENCLOSURE,1,vehicle_2
+2024,ESCOOTER,1,vehicle_2
+2024,ESCOOTER W,1,vehicle_2
+2024,ESU,1,vehicle_2
+2024,EVOLVESKAT,1,vehicle_2
+2024,EXCAVATOR,2,vehicle_2
+2024,FD ENGINE,1,vehicle_2
+2024,FD TRUCK,1,vehicle_2
+2024,FDNY,12,vehicle_2
+2024,FDNY AMBUL,11,vehicle_2
+2024,FDNY EMS,1,vehicle_2
+2024,FDNY EMT,2,vehicle_2
+2024,FDNY FIRE,16,vehicle_2
+2024,FDNY FIRET,3,vehicle_2
+2024,FDNY LADDE,1,vehicle_2
+2024,FDNY TRUCK,12,vehicle_2
+2024,FDNYLADDER,1,vehicle_2
+2024,FEDEX TRUC,1,vehicle_2
+2024,FIRE,1,vehicle_2
+2024,FIRE ENGIN,2,vehicle_2
+2024,FIRE RUCK,1,vehicle_2
+2024,FIRE TRUCK,35,vehicle_2
+2024,FIRETRUCK,13,vehicle_2
+2024,FLAT BED,193,vehicle_2
+2024,FLAT RACK,23,vehicle_2
+2024,FLATBED,3,vehicle_2
+2024,FNDY EMS,1,vehicle_2
+2024,FOOD CART,1,vehicle_2
+2024,FOOD TRAIL,1,vehicle_2
+2024,FOOD TRUCK,3,vehicle_2
+2024,FORD NONTR,1,vehicle_2
+2024,FORK LIFT,5,vehicle_2
+2024,FORKLIFT,18,vehicle_2
+2024,FORKLIFT L,1,vehicle_2
+2024,FORKLIFT T,1,vehicle_2
+2024,FTL,1,vehicle_2
+2024,G COM,2,vehicle_2
+2024,GARBAGE,1,vehicle_2
+2024,GARBAGE OR REFUSE,192,vehicle_2
+2024,GARBAGE TR,10,vehicle_2
+2024,GARBAGE VE,1,vehicle_2
+2024,GARGAGE TR,1,vehicle_2
+2024,GAS BICYCL,1,vehicle_2
+2024,GAS BIKE,1,vehicle_2
+2024,GAS MOPED,1,vehicle_2
+2024,GAS SCOOTE,3,vehicle_2
+2024,GLASS RACK,1,vehicle_2
+2024,GMC SAVANN,1,vehicle_2
+2024,GMC TRAILE,1,vehicle_2
+2024,GMC VAN,1,vehicle_2
+2024,GOLF CART,3,vehicle_2
+2024,GOVERNMENT,1,vehicle_2
+2024,GRATER,1,vehicle_2
+2024,HINO,1,vehicle_2
+2024,HOPPER,3,vehicle_2
+2024,HORSE CARR,2,vehicle_2
+2024,HOVERBOARD,1,vehicle_2
+2024,ICE CREAM,1,vehicle_2
+2024,ICECREAM T,1,vehicle_2
+2024,INTER,1,vehicle_2
+2024,ISUZU,1,vehicle_2
+2024,JOHN DEERE,1,vehicle_2
+2024,KICK SCOOT,1,vehicle_2
+2024,L1,1,vehicle_2
+2024,LAWN MOWER,1,vehicle_2
+2024,LEFT SCENE,1,vehicle_2
+2024,LIFT BOOM,10,vehicle_2
+2024,LIME SCOOT,1,vehicle_2
+2024,LIMO,33,vehicle_2
+2024,LIMO VAN,1,vehicle_2
+2024,LIVESTOCK RACK,1,vehicle_2
+2024,LUNCH WAGON,4,vehicle_2
+2024,MACK DUMP,1,vehicle_2
+2024,"MARSH ,OPE",1,vehicle_2
+2024,MC,1,vehicle_2
+2024,MINI TRUCK,1,vehicle_2
+2024,MINI VAN,3,vehicle_2
+2024,MINIBIKE,10,vehicle_2
+2024,MINICYCLE,7,vehicle_2
+2024,MISSING,30902,vehicle_2
+2024,MOBILE FOO,1,vehicle_2
+2024,MOBILITY S,1,vehicle_2
+2024,MOP,1,vehicle_2
+2024,MOPED,1208,vehicle_2
+2024,MOPED SCOO,1,vehicle_2
+2024,MOPER,1,vehicle_2
+2024,MOPPED,1,vehicle_2
+2024,MOT,2,vehicle_2
+2024,MOTOR SCOO,1,vehicle_2
+2024,MOTOR UNIC,1,vehicle_2
+2024,MOTORBIKE,89,vehicle_2
+2024,MOTORCYCLE,911,vehicle_2
+2024,MOTORIZED,1,vehicle_2
+2024,MOTORIZED HOME,2,vehicle_2
+2024,MOTORSCOOTER,131,vehicle_2
+2024,MTA BUS,4,vehicle_2
+2024,MULTI-WHEELED VEHICLE,8,vehicle_2
+2024,NISSA,1,vehicle_2
+2024,NYC EMS,1,vehicle_2
+2024,NYPD TOW T,1,vehicle_2
+2024,NYS AMBULA,3,vehicle_2
+2024,OML,2,vehicle_2
+2024,OMT,1,vehicle_2
+2024,OPEN BODY,7,vehicle_2
+2024,OTHER,2,vehicle_2
+2024,PALLET,5,vehicle_2
+2024,PARKED,1,vehicle_2
+2024,PARKS GOLF,1,vehicle_2
+2024,PASORGVWOR,1,vehicle_2
+2024,PASSENGER,2,vehicle_2
+2024,PEDESTRIAN,1,vehicle_2
+2024,PEDICAB,20,vehicle_2
+2024,PICK,4,vehicle_2
+2024,PICK UP,7,vehicle_2
+2024,PICK UP TR,7,vehicle_2
+2024,PICK-UP,3,vehicle_2
+2024,PICK-UP TR,3,vehicle_2
+2024,PICK-UP TRUCK,1705,vehicle_2
+2024,PICKUP,3,vehicle_2
+2024,PICKUP TRU,1,vehicle_2
+2024,PICKUP WITH MOUNTED CAMPER,1,vehicle_2
+2024,PICKUP-TOW,1,vehicle_2
+2024,PK,199,vehicle_2
+2024,POST OFFIC,2,vehicle_2
+2024,POSTAL VAN,2,vehicle_2
+2024,POSTALVAN,1,vehicle_2
+2024,POWER SHOV,6,vehicle_2
+2024,PSD,1,vehicle_2
+2024,PUSH SCOOT,2,vehicle_2
+2024,RAM PRM,1,vehicle_2
+2024,RAZOR SCOO,1,vehicle_2
+2024,REFRIGERATED VAN,16,vehicle_2
+2024,REG.AMBULA,1,vehicle_2
+2024,RIDINGMOWN,1,vehicle_2
+2024,RMP,1,vehicle_2
+2024,ROAD SWEEP,4,vehicle_2
+2024,ROLLERBLAD,1,vehicle_2
+2024,RV,1,vehicle_2
+2024,S,1,vehicle_2
+2024,SANITATION,16,vehicle_2
+2024,SANTIATION,1,vehicle_2
+2024,SCHOOL BUS,20,vehicle_2
+2024,SCOOTER,10,vehicle_2
+2024,SEATED SCO,1,vehicle_2
+2024,SEDAN,23766,vehicle_2
+2024,SELF INSUR,2,vehicle_2
+2024,SEMI,1,vehicle_2
+2024,SEMI TRAIL,2,vehicle_2
+2024,SEMI-TRAIL,1,vehicle_2
+2024,SHOVEL,1,vehicle_2
+2024,SKATE BOAR,2,vehicle_2
+2024,SKATEBOARD,4,vehicle_2
+2024,SKID STEER,1,vehicle_2
+2024,SMALL FOOD,1,vehicle_2
+2024,SNOW PLOW,8,vehicle_2
+2024,SPRINTER V,2,vehicle_2
+2024,STAKE OR RACK,12,vehicle_2
+2024,STAKE TRUC,1,vehicle_2
+2024,STAND-UP S,1,vehicle_2
+2024,STANDING S,4,vehicle_2
+2024,STANDUP SC,1,vehicle_2
+2024,STATE FARM,1,vehicle_2
+2024,STATION WAGON/SPORT UTILITY VEHICLE,18113,vehicle_2
+2024,STREET CLE,1,vehicle_2
+2024,STREET SWE,3,vehicle_2
+2024,SUBN,58,vehicle_2
+2024,SUPERCAB,1,vehicle_2
+2024,SUV,1,vehicle_2
+2024,SWEEPER,2,vehicle_2
+2024,TAC,1,vehicle_2
+2024,TANK,2,vehicle_2
+2024,TANKER,60,vehicle_2
+2024,TAXI,1164,vehicle_2
+2024,TOW TRUCK,15,vehicle_2
+2024,TOW TRUCK / WRECKER,121,vehicle_2
+2024,TOYOTA,1,vehicle_2
+2024,TRAC,2,vehicle_2
+2024,TRACTOR,2,vehicle_2
+2024,TRACTOR TR,5,vehicle_2
+2024,TRACTOR TRUCK DIESEL,690,vehicle_2
+2024,TRACTOR TRUCK GASOLINE,116,vehicle_2
+2024,TRAILER,32,vehicle_2
+2024,TRAILER BO,1,vehicle_2
+2024,TRAILER TR,2,vehicle_2
+2024,TRAILER-VA,1,vehicle_2
+2024,TRAILER.,1,vehicle_2
+2024,TRAILOR,1,vehicle_2
+2024,TRANSIT VA,1,vehicle_2
+2024,TRANSPORT,1,vehicle_2
+2024,TRLR,1,vehicle_2
+2024,TRUCK,26,vehicle_2
+2024,TRUCK TRAC,1,vehicle_2
+2024,U HAUL,1,vehicle_2
+2024,UHAUL,1,vehicle_2
+2024,UHAUL TRUC,1,vehicle_2
+2024,UHAUL VAN,2,vehicle_2
+2024,UHUAL,1,vehicle_2
+2024,UK,1,vehicle_2
+2024,UNICYCLE,1,vehicle_2
+2024,UNK,29,vehicle_2
+2024,UNKN,1,vehicle_2
+2024,UNKNOWN,64,vehicle_2
+2024,UNKNOWN VE,2,vehicle_2
+2024,UNKOWN,2,vehicle_2
+2024,UNKOWN VEH,1,vehicle_2
+2024,US POSTAL,1,vehicle_2
+2024,US SANITAT,1,vehicle_2
+2024,USPS,3,vehicle_2
+2024,USPS DELIV,1,vehicle_2
+2024,USPS MAIL,1,vehicle_2
+2024,USPS TRUCK,3,vehicle_2
+2024,USPS VEHIC,1,vehicle_2
+2024,UTILITY,5,vehicle_2
+2024,UTILITY VE,1,vehicle_2
+2024,VAN,473,vehicle_2
+2024,VAN CAMPER,5,vehicle_2
+2024,VAN TRUCK,4,vehicle_2
+2024,VAN/TRUCK,1,vehicle_2
+2024,VEHICLE TR,1,vehicle_2
+2024,VERIZON VA,1,vehicle_2
+2024,VOLVO,1,vehicle_2
+2024,WAGON,2,vehicle_2
+2024,WELL DRILLER,1,vehicle_2
+2024,WELLS,1,vehicle_2
+2024,WHITE SUBU,1,vehicle_2
+2024,WHITE TRUC,1,vehicle_2
+2024,WHITE VAN,3,vehicle_2
+2024,WOOD CHIPP,1,vehicle_2
+2024,X TOW,1,vehicle_2
+2024,YELLOW BUS,1,vehicle_2
+2025,-,1,vehicle_2
+2025,3 WHEEL VE,1,vehicle_2
+2025,3-DOOR,33,vehicle_2
+2025,340AJ,1,vehicle_2
+2025,4 DR SEDAN,15,vehicle_2
+2025,4D,1,vehicle_2
+2025,ACCESS A RIDE,2,vehicle_2
+2025,ALL-TERRAIN VEHICLE,1,vehicle_2
+2025,AMAZON VAN,1,vehicle_2
+2025,AMB,4,vehicle_2
+2025,AMBU,1,vehicle_2
+2025,AMBULANCE,306,vehicle_2
+2025,AMBULANCES FDNY,1,vehicle_2
+2025,AMBULENCE,1,vehicle_2
+2025,AMBULETTE,2,vehicle_2
+2025,ARMORED TR,1,vehicle_2
+2025,ARMORED TRUCK,13,vehicle_2
+2025,B,1,vehicle_2
+2025,BACK HOE,1,vehicle_2
+2025,BEVERAGE TRUCK,6,vehicle_2
+2025,BICYCLE,1,vehicle_2
+2025,BICYCLIST,2,vehicle_2
+2025,BIKE,3724,vehicle_2
+2025,BOBCAT,2,vehicle_2
+2025,BOOM LIFT,1,vehicle_2
+2025,BOOM SKY RIDER,1,vehicle_2
+2025,BOX TRUCK,1842,vehicle_2
+2025,BOX VAN,1,vehicle_2
+2025,BULK AGRICULTURE,7,vehicle_2
+2025,BULLDOZER,1,vehicle_2
+2025,BUS,1621,vehicle_2
+2025,BUS (OMNIBUS),1,vehicle_2
+2025,C1,3,vehicle_2
+2025,C3,1,vehicle_2
+2025,CAN,1,vehicle_2
+2025,CARGO TRUCK,1,vehicle_2
+2025,CARGO VAN,3,vehicle_2
+2025,CARRY ALL,142,vehicle_2
+2025,CARRY ALL 500,1,vehicle_2
+2025,CART,1,vehicle_2
+2025,CEMENT TRUCK,1,vehicle_2
+2025,CHASSIS CAB,66,vehicle_2
+2025,CITY CARE VAN,1,vehicle_2
+2025,CITY MTA BUS,1,vehicle_2
+2025,CITY OF NEW YORK,1,vehicle_2
+2025,COMMERCIAL,6,vehicle_2
+2025,COMMERCIAL VAN,2,vehicle_2
+2025,COMMERICAL,1,vehicle_2
+2025,CONCRETE MIXER,22,vehicle_2
+2025,CONVERTIBLE,142,vehicle_2
+2025,COURIER,2,vehicle_2
+2025,D1,1,vehicle_2
+2025,D2,1,vehicle_2
+2025,DELIVERY T,2,vehicle_2
+2025,DELIVERY TRUCK,5,vehicle_2
+2025,DELIVERY V,1,vehicle_2
+2025,DELIVERY VAN,1,vehicle_2
+2025,DELIVERY VEHICLE,1,vehicle_2
+2025,DELV,1,vehicle_2
+2025,DEPARTMENT,1,vehicle_2
+2025,DIRT BIKE,35,vehicle_2
+2025,DOT MACK TRUCK,1,vehicle_2
+2025,DOT TRUCK,3,vehicle_2
+2025,DUMP,247,vehicle_2
+2025,DUMP TRUCK,8,vehicle_2
+2025,E BIKE,1,vehicle_2
+2025,E BIKE NO PEDELS,1,vehicle_2
+2025,E WHEELCHAIR,1,vehicle_2
+2025,E-BIKE,871,vehicle_2
+2025,E-BIKE NO PEDALS,1,vehicle_2
+2025,E-SCOOTER,331,vehicle_2
+2025,EBIKE,2,vehicle_2
+2025,ELECTRIC BIKE,1,vehicle_2
+2025,ELECTRIC MOPED,2,vehicle_2
+2025,ELECTRIC SCOOTER,7,vehicle_2
+2025,ELETRIC BIKE,1,vehicle_2
+2025,ESCOOTER S,1,vehicle_2
+2025,EXCAVATOR,1,vehicle_2
+2025,F 55 TOW TRUCK,1,vehicle_2
+2025,FD TRUCK,2,vehicle_2
+2025,FDNY,5,vehicle_2
+2025,FDNY AMBUL,1,vehicle_2
+2025,FDNY AMBULANCE,9,vehicle_2
+2025,FDNY EMS,1,vehicle_2
+2025,FDNY EMS VEHICLE,1,vehicle_2
+2025,FDNY ENGINE,2,vehicle_2
+2025,FDNY ENGINE 5,1,vehicle_2
+2025,FDNY FIRE,1,vehicle_2
+2025,FDNY FIRE TRUCK,13,vehicle_2
+2025,FDNY FIRE TURCK,1,vehicle_2
+2025,FDNY FIRET,2,vehicle_2
+2025,FDNY FIRETRUCK,3,vehicle_2
+2025,FDNY LADDER,1,vehicle_2
+2025,FDNY LADDER 11,1,vehicle_2
+2025,FDNY LADDER 33,1,vehicle_2
+2025,FDNY TRUCK,10,vehicle_2
+2025,FDNY VAN,1,vehicle_2
+2025,FDNY VEHIC,1,vehicle_2
+2025,FDNYEMSAMB,1,vehicle_2
+2025,FED EX TRUCK,1,vehicle_2
+2025,FEDEX BOX VAN,1,vehicle_2
+2025,FEDEX TRUCK,1,vehicle_2
+2025,FIRE,1,vehicle_2
+2025,FIRE APPARATUS,1,vehicle_2
+2025,FIRE DEPT,1,vehicle_2
+2025,FIRE DEPT TRUCK,1,vehicle_2
+2025,FIRE ENGINE,1,vehicle_2
+2025,FIRE TRUCK,56,vehicle_2
+2025,FIRE TRUCK L127,1,vehicle_2
+2025,FIRE-TRUCK,1,vehicle_2
+2025,FIRETRUCK,21,vehicle_2
+2025,FIRETURCK,1,vehicle_2
+2025,FLAT BED,208,vehicle_2
+2025,FLAT RACK,27,vehicle_2
+2025,FLATBED,1,vehicle_2
+2025,FLATBED TR,1,vehicle_2
+2025,FLATBED TRAILER,1,vehicle_2
+2025,FLY BIRD,1,vehicle_2
+2025,FORD AMBULANCE,1,vehicle_2
+2025,FORD TRANSIT VAN,1,vehicle_2
+2025,FORD VAN,1,vehicle_2
+2025,FORK LIFT,2,vehicle_2
+2025,FORKLIFT,12,vehicle_2
+2025,FREIGHT TRUCK,1,vehicle_2
+2025,FREIGHT VA,1,vehicle_2
+2025,FRONT LOADER,1,vehicle_2
+2025,GARBAGE OR REFUSE,171,vehicle_2
+2025,GARBAGE TRUCK,5,vehicle_2
+2025,GAS SCOOTER,1,vehicle_2
+2025,HANDICAP SCOOTER,1,vehicle_2
+2025,HEAVY TRUC,1,vehicle_2
+2025,HINO TRUCK,1,vehicle_2
+2025,HOPPER,3,vehicle_2
+2025,HORSE DRAWN CAB,1,vehicle_2
+2025,HYUND,1,vehicle_2
+2025,J I CASE C,1,vehicle_2
+2025,J3,1,vehicle_2
+2025,KENWORTH T,1,vehicle_2
+2025,KICK SCOOT,1,vehicle_2
+2025,LADDER,1,vehicle_2
+2025,LIFT BOOM,12,vehicle_2
+2025,LIGHT TOWER,1,vehicle_2
+2025,LIGHT TRAI,1,vehicle_2
+2025,LIME SCOOTER,1,vehicle_2
+2025,LIMO,27,vehicle_2
+2025,LIVESTOCK RACK,1,vehicle_2
+2025,LOG,1,vehicle_2
+2025,LUNCH WAGON,2,vehicle_2
+2025,MAILVAN#5500268,1,vehicle_2
+2025,ME/BE SUBN,1,vehicle_2
+2025,MINI TRUCK,1,vehicle_2
+2025,MINIBIKE,2,vehicle_2
+2025,MINICYCLE,2,vehicle_2
+2025,MINIVAN,4,vehicle_2
+2025,MISSING,29255,vehicle_2
+2025,MNI-MOTORC,1,vehicle_2
+2025,MOBILITY,1,vehicle_2
+2025,MOPED,1054,vehicle_2
+2025,MOPED GASO,1,vehicle_2
+2025,MOTOR HOME,1,vehicle_2
+2025,MOTOR SCOOTER,2,vehicle_2
+2025,MOTOR WHEE,1,vehicle_2
+2025,MOTORBIKE,33,vehicle_2
+2025,MOTORCYCLE,1014,vehicle_2
+2025,MOTORIST SCOOTER,1,vehicle_2
+2025,MOTORIZED,1,vehicle_2
+2025,MOTORIZED GATOR,1,vehicle_2
+2025,MOTORIZED HOME,3,vehicle_2
+2025,MOTORSCOOTER,35,vehicle_2
+2025,MOUNTAIN AIR VAN,1,vehicle_2
+2025,MOVING TRUCK,2,vehicle_2
+2025,MTA,2,vehicle_2
+2025,MTA BUS,7,vehicle_2
+2025,MTA CITY BUS,1,vehicle_2
+2025,MTA TRANSIT BUS,1,vehicle_2
+2025,MULTI-WHEELED VEHICLE,7,vehicle_2
+2025,NYC VAN,1,vehicle_2
+2025,NYCHA BOBCAT,1,vehicle_2
+2025,NYPD VAN,1,vehicle_2
+2025,NYS AMBULANCE,2,vehicle_2
+2025,OFFICE TRAILER,1,vehicle_2
+2025,OMNIBUS,2,vehicle_2
+2025,OMT,2,vehicle_2
+2025,OPEN BODY,9,vehicle_2
+2025,OTHER,1,vehicle_2
+2025,PALLET,11,vehicle_2
+2025,PASSENGER,1,vehicle_2
+2025,PASSENGER VAN,1,vehicle_2
+2025,PEDICAB,23,vehicle_2
+2025,PI,1,vehicle_2
+2025,PICK,1,vehicle_2
+2025,PICK UP,5,vehicle_2
+2025,PICK UP TR,2,vehicle_2
+2025,PICK UP TRUCK,4,vehicle_2
+2025,PICK-UP TRUCK,1651,vehicle_2
+2025,PICKUP,2,vehicle_2
+2025,PICKUP TRAILER,1,vehicle_2
+2025,PICKUP TRUCK,2,vehicle_2
+2025,PICKUP WITH MOUNTED CAMPER,1,vehicle_2
+2025,PK,176,vehicle_2
+2025,POWER SHOV,1,vehicle_2
+2025,POWER SHOVEL,1,vehicle_2
+2025,PRATT CRAN,1,vehicle_2
+2025,PSD,1,vehicle_2
+2025,RED SCOOTER,1,vehicle_2
+2025,REFRIGERATED VAN,14,vehicle_2
+2025,ROAD BUILDING,1,vehicle_2
+2025,ROAD SWEEP,1,vehicle_2
+2025,ROAD SWEEPER,1,vehicle_2
+2025,SAND TRUCK,1,vehicle_2
+2025,SANITATION,4,vehicle_2
+2025,SANITATION TRUCK,1,vehicle_2
+2025,SCHOOL BUS,13,vehicle_2
+2025,SCOOTER,8,vehicle_2
+2025,SEDAN,21973,vehicle_2
+2025,SEGWAY,1,vehicle_2
+2025,SELF INSUR,1,vehicle_2
+2025,SEMI TRAIL,1,vehicle_2
+2025,SINGLE UNIT,1,vehicle_2
+2025,SKATEBOARD,4,vehicle_2
+2025,SNOW PLOW,12,vehicle_2
+2025,SPRINTER,1,vehicle_2
+2025,SPRINTER V,1,vehicle_2
+2025,SPRINTER VAN,2,vehicle_2
+2025,STAKE OR RACK,12,vehicle_2
+2025,STAND UP SCOOTER,1,vehicle_2
+2025,STANDING SCOOTER,650,vehicle_2
+2025,STARC,1,vehicle_2
+2025,STATION WAGON/SPORT UTILITY VEHICLE,16587,vehicle_2
+2025,STREET SWEEPER,2,vehicle_2
+2025,SUBN,8,vehicle_2
+2025,SUBURBAN,3,vehicle_2
+2025,SUV,2,vehicle_2
+2025,SWEEPER,2,vehicle_2
+2025,T2,1,vehicle_2
+2025,TANK,1,vehicle_2
+2025,TANKER,52,vehicle_2
+2025,TARILER,1,vehicle_2
+2025,TAXI,1159,vehicle_2
+2025,TL TRAILER,1,vehicle_2
+2025,TOW TRUCK,11,vehicle_2
+2025,TOW TRUCK / WRECKER,120,vehicle_2
+2025,TR/C RD,1,vehicle_2
+2025,TRA,1,vehicle_2
+2025,TRACK,1,vehicle_2
+2025,TRACTOR,3,vehicle_2
+2025,TRACTOR TR,1,vehicle_2
+2025,TRACTOR TRAILER,1,vehicle_2
+2025,TRACTOR TRAILOR,1,vehicle_2
+2025,TRACTOR TRUCK DIESEL,619,vehicle_2
+2025,TRACTOR TRUCK GASOLINE,113,vehicle_2
+2025,TRAFFIC,1,vehicle_2
+2025,TRAILER,39,vehicle_2
+2025,TRAILER TRUCK,1,vehicle_2
+2025,TRANSIT VAN,1,vehicle_2
+2025,TRL,2,vehicle_2
+2025,TROPICANA TRUCK,1,vehicle_2
+2025,TRUCK,23,vehicle_2
+2025,TRUCK CRANE,1,vehicle_2
+2025,U HAUL,1,vehicle_2
+2025,U-HAUL,1,vehicle_2
+2025,U-HAUL BOX TRUCK,1,vehicle_2
+2025,U-HAUL TRUCK,1,vehicle_2
+2025,U-HAUL VAN,2,vehicle_2
+2025,U/K,1,vehicle_2
+2025,UHAL TRUCK,1,vehicle_2
+2025,UHAUL,1,vehicle_2
+2025,UHAUL VAN,1,vehicle_2
+2025,UHUAL,1,vehicle_2
+2025,UKNOWN,1,vehicle_2
+2025,UNK,42,vehicle_2
+2025,UNK MOTOR VEH,1,vehicle_2
+2025,UNK VEHICL,1,vehicle_2
+2025,UNKN,1,vehicle_2
+2025,UNKNOWN,37,vehicle_2
+2025,UNKNOWN VE,2,vehicle_2
+2025,UNKNOWN VEHICLE,1,vehicle_2
+2025,UNKOWN,1,vehicle_2
+2025,UNL,1,vehicle_2
+2025,UNNOWN,1,vehicle_2
+2025,UPS VAN TRUCK,1,vehicle_2
+2025,US POSTAL,1,vehicle_2
+2025,USPS,1,vehicle_2
+2025,USPS MAIL,1,vehicle_2
+2025,USPS MAIL TRUCK,1,vehicle_2
+2025,USPS TRUCK,4,vehicle_2
+2025,USPS VAN,2,vehicle_2
+2025,USPS VEHICLE,1,vehicle_2
+2025,UTIL,1,vehicle_2
+2025,UTIL WH,1,vehicle_2
+2025,UTILITY,2,vehicle_2
+2025,UTILTY VAN,1,vehicle_2
+2025,VAN,447,vehicle_2
+2025,VAN CAMPER,4,vehicle_2
+2025,VAN TRUCK,4,vehicle_2
+2025,VAN/TRUCK,1,vehicle_2
+2025,VERIZON TRUCK,1,vehicle_2
+2025,WHITE CAR,1,vehicle_2
+2025,WHITE TOW TRUCK,1,vehicle_2
+2025,WHITE VAN,1,vehicle_2
+2025,WORK TRUCK,1,vehicle_2
+2025,WORK VAN,3,vehicle_2
+2025,X COM,1,vehicle_2
+2025,YELLOW BUS,4,vehicle_2
+2017,4 DR SEDAN,5,vehicle_3
+2017,AMBUL,2,vehicle_3
+2017,AMBULANCE,4,vehicle_3
+2017,AMUBL,1,vehicle_3
+2017,ARMORED TRUCK,1,vehicle_3
+2017,BIKE,74,vehicle_3
+2017,BOX TRUCK,82,vehicle_3
+2017,BUS,80,vehicle_3
+2017,CARRY ALL,12,vehicle_3
+2017,CHASSIS CAB,3,vehicle_3
+2017,COM,1,vehicle_3
+2017,CONCRETE MIXER,3,vehicle_3
+2017,CONVERTIBLE,38,vehicle_3
+2017,DUMP,21,vehicle_3
+2017,ELECT,1,vehicle_3
+2017,FDNY,1,vehicle_3
+2017,FIRET,1,vehicle_3
+2017,FLAT BED,14,vehicle_3
+2017,FORK,1,vehicle_3
+2017,GARBAGE OR REFUSE,7,vehicle_3
+2017,GMC T,1,vehicle_3
+2017,HARVE,1,vehicle_3
+2017,HEAVY,1,vehicle_3
+2017,HORSE,1,vehicle_3
+2017,LIFT BOOM,1,vehicle_3
+2017,MISSING,217201,vehicle_3
+2017,MOPED,4,vehicle_3
+2017,MOTOR,1,vehicle_3
+2017,MOTORBIKE,3,vehicle_3
+2017,MOTORCYCLE,52,vehicle_3
+2017,MOTORIZED HOME,1,vehicle_3
+2017,MOTORSCOOTER,5,vehicle_3
+2017,MULTI-WHEELED VEHICLE,4,vehicle_3
+2017,OLM,1,vehicle_3
+2017,OMT,2,vehicle_3
+2017,PAS,1,vehicle_3
+2017,PEDICAB,1,vehicle_3
+2017,PICK-UP TRUCK,333,vehicle_3
+2017,PK,11,vehicle_3
+2017,POWER,1,vehicle_3
+2017,REFRIGERATED VAN,1,vehicle_3
+2017,ROAD,1,vehicle_3
+2017,RV,1,vehicle_3
+2017,SCHOO,1,vehicle_3
+2017,SEDAN,7418,vehicle_3
+2017,STATION WAGON/SPORT UTILITY VEHICLE,5046,vehicle_3
+2017,STREE,1,vehicle_3
+2017,SUV /,1,vehicle_3
+2017,TANKER,2,vehicle_3
+2017,TAXI,425,vehicle_3
+2017,TOW,1,vehicle_3
+2017,TOW T,2,vehicle_3
+2017,TOW TRUCK / WRECKER,18,vehicle_3
+2017,TRACT,4,vehicle_3
+2017,TRACTOR TRUCK DIESEL,40,vehicle_3
+2017,TRACTOR TRUCK GASOLINE,7,vehicle_3
+2017,TRUCK,5,vehicle_3
+2017,UNKNO,1,vehicle_3
+2017,USPS,1,vehicle_3
+2017,VAN,52,vehicle_3
+2017,VANETTE,1,vehicle_3
+2018,3-DOOR,1,vehicle_3
+2018,AMBUL,5,vehicle_3
+2018,AMBULANCE,9,vehicle_3
+2018,ARMORED TRUCK,1,vehicle_3
+2018,BIKE,51,vehicle_3
+2018,BOX TRUCK,106,vehicle_3
+2018,BSD,1,vehicle_3
+2018,BULK AGRICULTURE,1,vehicle_3
+2018,BUS,61,vehicle_3
+2018,CARRY ALL,5,vehicle_3
+2018,CHASSIS CAB,7,vehicle_3
+2018,CMIX,1,vehicle_3
+2018,COM,1,vehicle_3
+2018,COMME,1,vehicle_3
+2018,CONCRETE MIXER,2,vehicle_3
+2018,CONVERTIBLE,38,vehicle_3
+2018,DUMP,17,vehicle_3
+2018,ELECT,1,vehicle_3
+2018,FDNY,1,vehicle_3
+2018,FIRE,1,vehicle_3
+2018,FLAT,1,vehicle_3
+2018,FLAT BED,8,vehicle_3
+2018,FLAT RACK,2,vehicle_3
+2018,FOOD,1,vehicle_3
+2018,FREIG,1,vehicle_3
+2018,GARBAGE OR REFUSE,7,vehicle_3
+2018,GOVER,1,vehicle_3
+2018,LIFT BOOM,1,vehicle_3
+2018,MISSING,217582,vehicle_3
+2018,MOPED,6,vehicle_3
+2018,MOTORBIKE,2,vehicle_3
+2018,MOTORCYCLE,80,vehicle_3
+2018,MOTORSCOOTER,4,vehicle_3
+2018,MULTI-WHEELED VEHICLE,2,vehicle_3
+2018,P/SH,1,vehicle_3
+2018,PEDICAB,3,vehicle_3
+2018,PICK-UP TRUCK,336,vehicle_3
+2018,PK,11,vehicle_3
+2018,POSTA,1,vehicle_3
+2018,REFRIGERATED VAN,1,vehicle_3
+2018,SANIT,1,vehicle_3
+2018,SEDAN,7085,vehicle_3
+2018,STATION WAGON/SPORT UTILITY VEHICLE,5484,vehicle_3
+2018,TANKER,1,vehicle_3
+2018,TAXI,509,vehicle_3
+2018,TLR,1,vehicle_3
+2018,TOW TRUCK,1,vehicle_3
+2018,TOW TRUCK / WRECKER,6,vehicle_3
+2018,TRACT,1,vehicle_3
+2018,TRACTOR TR,1,vehicle_3
+2018,TRACTOR TRUCK DIESEL,46,vehicle_3
+2018,TRACTOR TRUCK GASOLINE,5,vehicle_3
+2018,TRAIL,5,vehicle_3
+2018,TRIALER,1,vehicle_3
+2018,UTILI,1,vehicle_3
+2018,VAN,52,vehicle_3
+2018,VERIZ,1,vehicle_3
+2018,YELLO,1,vehicle_3
+2019,3-DOOR,1,vehicle_3
+2019,38AB-,1,vehicle_3
+2019,4 DR SEDAN,8,vehicle_3
+2019,AMBUL,4,vehicle_3
+2019,AMBULANCE,10,vehicle_3
+2019,BEVERAGE TRUCK,1,vehicle_3
+2019,BIKE,45,vehicle_3
+2019,BOOM,1,vehicle_3
+2019,BOX T,1,vehicle_3
+2019,BOX TRUCK,109,vehicle_3
+2019,BULK AGRICULTURE,1,vehicle_3
+2019,BUS,63,vehicle_3
+2019,CARRY ALL,3,vehicle_3
+2019,CONCRETE MIXER,2,vehicle_3
+2019,CONVERTIBLE,37,vehicle_3
+2019,DELIV,1,vehicle_3
+2019,DIRT-,1,vehicle_3
+2019,DUAL,1,vehicle_3
+2019,DUMP,12,vehicle_3
+2019,E-BIK,4,vehicle_3
+2019,E-BIKE,1,vehicle_3
+2019,E-SCOOTER,3,vehicle_3
+2019,FIRE,1,vehicle_3
+2019,FLAT BED,8,vehicle_3
+2019,FOOD,1,vehicle_3
+2019,FOOD TRUCK,1,vehicle_3
+2019,GARBAGE OR REFUSE,7,vehicle_3
+2019,GARBAGE TR,1,vehicle_3
+2019,HRSE,1,vehicle_3
+2019,LIFT BOOM,2,vehicle_3
+2019,LIMO,3,vehicle_3
+2019,MISSING,198002,vehicle_3
+2019,MOPED,8,vehicle_3
+2019,MOTORBIKE,6,vehicle_3
+2019,MOTORCYCLE,52,vehicle_3
+2019,MOTORSCOOTER,7,vehicle_3
+2019,MULTI-WHEELED VEHICLE,1,vehicle_3
+2019,OPEN BODY,1,vehicle_3
+2019,PALLET,3,vehicle_3
+2019,PASSENGER,1,vehicle_3
+2019,PICK-UP TRUCK,332,vehicle_3
+2019,PICKUP WITH MOUNTED CAMPER,1,vehicle_3
+2019,PK,7,vehicle_3
+2019,REFRIGERATED VAN,1,vehicle_3
+2019,RV,2,vehicle_3
+2019,SCHOO,2,vehicle_3
+2019,SCHOOL BUS,1,vehicle_3
+2019,SCOOT,1,vehicle_3
+2019,SEDAN,6648,vehicle_3
+2019,STAKE OR RACK,3,vehicle_3
+2019,STATION WAGON/SPORT UTILITY VEHICLE,5536,vehicle_3
+2019,TANK,1,vehicle_3
+2019,TANKER,2,vehicle_3
+2019,TAXI,393,vehicle_3
+2019,TOW TRUCK,2,vehicle_3
+2019,TOW TRUCK / WRECKER,13,vehicle_3
+2019,TRACT,1,vehicle_3
+2019,TRACTOR TRUCK DIESEL,51,vehicle_3
+2019,TRACTOR TRUCK GASOLINE,9,vehicle_3
+2019,TRAIL,4,vehicle_3
+2019,TRAILER,1,vehicle_3
+2019,TRUCK,3,vehicle_3
+2019,VAN,57,vehicle_3
+2020,3-DOOR,2,vehicle_3
+2020,4 DR SEDAN,13,vehicle_3
+2020,AMBULANCE,8,vehicle_3
+2020,ARMORED TRUCK,1,vehicle_3
+2020,BEVERAGE TRUCK,1,vehicle_3
+2020,BIKE,48,vehicle_3
+2020,BMW MOPED,1,vehicle_3
+2020,BOX TRUCK,106,vehicle_3
+2020,BULK AGRICULTURE,1,vehicle_3
+2020,BUS,59,vehicle_3
+2020,CARGO VAN,1,vehicle_3
+2020,CARRY ALL,6,vehicle_3
+2020,CHASSIS CAB,3,vehicle_3
+2020,CONCRETE M,1,vehicle_3
+2020,CONCRETE MIXER,5,vehicle_3
+2020,CONVERTIBLE,28,vehicle_3
+2020,DUMP,8,vehicle_3
+2020,E-BIKE,6,vehicle_3
+2020,E-SCOOTER,10,vehicle_3
+2020,FDNY FIRET,1,vehicle_3
+2020,FIRE TRUCK,1,vehicle_3
+2020,FLAT BED,16,vehicle_3
+2020,FLAT RACK,3,vehicle_3
+2020,FORD,1,vehicle_3
+2020,GARBAGE OR REFUSE,6,vehicle_3
+2020,HOUSE ON W,1,vehicle_3
+2020,LIFT BOOM,1,vehicle_3
+2020,LIMO,3,vehicle_3
+2020,MISSING,102827,vehicle_3
+2020,MOPED,1,vehicle_3
+2020,MOTORBIKE,5,vehicle_3
+2020,MOTORCYCLE,31,vehicle_3
+2020,MOTORIZED HOME,1,vehicle_3
+2020,MOTORSCOOTER,3,vehicle_3
+2020,MTA BUS,2,vehicle_3
+2020,MULTI-WHEELED VEHICLE,3,vehicle_3
+2020,PICK UP,1,vehicle_3
+2020,PICK-UP TRUCK,225,vehicle_3
+2020,PK,14,vehicle_3
+2020,REFRIGERATED VAN,1,vehicle_3
+2020,SEDAN,4984,vehicle_3
+2020,SNOW PLOW,1,vehicle_3
+2020,SPC,1,vehicle_3
+2020,STAKE OR RACK,1,vehicle_3
+2020,STATION WAGON/SPORT UTILITY VEHICLE,4164,vehicle_3
+2020,TANKER,2,vehicle_3
+2020,TAXI,182,vehicle_3
+2020,TOW TRUCK / WRECKER,8,vehicle_3
+2020,TRACTOR TR,1,vehicle_3
+2020,TRACTOR TRUCK DIESEL,52,vehicle_3
+2020,TRACTOR TRUCK GASOLINE,5,vehicle_3
+2020,TRAILER,3,vehicle_3
+2020,TRANSPORT,1,vehicle_3
+2020,TRUCK,2,vehicle_3
+2020,UHAUL BOX,1,vehicle_3
+2020,UHAUL TRAI,1,vehicle_3
+2020,UHAUL VAN,1,vehicle_3
+2020,UNATTACHED,1,vehicle_3
+2020,UNK,1,vehicle_3
+2020,UNKNOWN,1,vehicle_3
+2020,UNKOWN,1,vehicle_3
+2020,USPS MAIL,1,vehicle_3
+2020,VAN,53,vehicle_3
+2020,VAN TRUCK,1,vehicle_3
+2021,3-DOOR,1,vehicle_3
+2021,4 DR SEDAN,6,vehicle_3
+2021,AMBULANCE,13,vehicle_3
+2021,ARMORED TRUCK,1,vehicle_3
+2021,BIKE,51,vehicle_3
+2021,BOX TRUCK,128,vehicle_3
+2021,BUDGET TRU,1,vehicle_3
+2021,BUS,71,vehicle_3
+2021,C1,1,vehicle_3
+2021,CARRY ALL,3,vehicle_3
+2021,CHASSIS CAB,2,vehicle_3
+2021,COMMERCIAL,1,vehicle_3
+2021,CONCRETE MIXER,1,vehicle_3
+2021,CONVERTIBLE,24,vehicle_3
+2021,DELIVERY T,1,vehicle_3
+2021,DIRT BIKE,1,vehicle_3
+2021,DUMP,17,vehicle_3
+2021,E-BIKE,22,vehicle_3
+2021,E-SCOOTER,11,vehicle_3
+2021,FDNY FIRE,2,vehicle_3
+2021,FIRE TRUCK,1,vehicle_3
+2021,FLAT BED,14,vehicle_3
+2021,GARBAGE OR REFUSE,11,vehicle_3
+2021,GARBAGE TR,1,vehicle_3
+2021,LIFT BOOM,1,vehicle_3
+2021,LIMO,3,vehicle_3
+2021,MISSING,99984,vehicle_3
+2021,MOPED,10,vehicle_3
+2021,MOPED SCOO,1,vehicle_3
+2021,MOTOR HOME,1,vehicle_3
+2021,MOTORBIKE,2,vehicle_3
+2021,MOTORCYCLE,38,vehicle_3
+2021,MOTORSCOOTER,2,vehicle_3
+2021,MULTI-WHEELED VEHICLE,1,vehicle_3
+2021,NYC AMBULA,1,vehicle_3
+2021,NYC SANITA,1,vehicle_3
+2021,OPEN BODY,2,vehicle_3
+2021,PASSENGER,1,vehicle_3
+2021,PICK-UP TRUCK,256,vehicle_3
+2021,PICKUP,1,vehicle_3
+2021,PK,8,vehicle_3
+2021,POWER SHOV,1,vehicle_3
+2021,REFRIGERATED VAN,2,vehicle_3
+2021,RV,1,vehicle_3
+2021,SCHOOL BUS,4,vehicle_3
+2021,SEDAN,5360,vehicle_3
+2021,SEMITRAILE,1,vehicle_3
+2021,SIERRA,1,vehicle_3
+2021,SPRINTER,1,vehicle_3
+2021,SPRINTER V,1,vehicle_3
+2021,STATION WA,1,vehicle_3
+2021,STATION WAGON/SPORT UTILITY VEHICLE,4247,vehicle_3
+2021,TANKER,2,vehicle_3
+2021,TAXI,130,vehicle_3
+2021,TOW TRUCK,1,vehicle_3
+2021,TOW TRUCK / WRECKER,8,vehicle_3
+2021,TRACTOR TRUCK DIESEL,38,vehicle_3
+2021,TRACTOR TRUCK GASOLINE,4,vehicle_3
+2021,TRAILER,7,vehicle_3
+2021,TRUCK,1,vehicle_3
+2021,UNK,4,vehicle_3
+2021,UNKNOWN,3,vehicle_3
+2021,US GOVERME,1,vehicle_3
+2021,VAN,39,vehicle_3
+2021,VEHICLE TR,1,vehicle_3
+2021,VS2,1,vehicle_3
+2022,3-DOOR,2,vehicle_3
+2022,4 DR SEDAN,1,vehicle_3
+2022,AMB,1,vehicle_3
+2022,AMBULANCE,9,vehicle_3
+2022,BEVERAGE TRUCK,1,vehicle_3
+2022,BIKE,51,vehicle_3
+2022,BK,1,vehicle_3
+2022,BOOM 60FT,1,vehicle_3
+2022,BOX TRUCK,138,vehicle_3
+2022,BULK AGRICULTURE,2,vehicle_3
+2022,BUS,86,vehicle_3
+2022,CARGO,1,vehicle_3
+2022,CARRY ALL,3,vehicle_3
+2022,CHASSIS CAB,4,vehicle_3
+2022,COM,1,vehicle_3
+2022,COMMERCIAL,1,vehicle_3
+2022,CONCRETE MIXER,2,vehicle_3
+2022,CONVERTIBLE,20,vehicle_3
+2022,DOLLAR VAN,1,vehicle_3
+2022,DUMP,8,vehicle_3
+2022,E-BIKE,17,vehicle_3
+2022,E-SCOOTER,12,vehicle_3
+2022,ECOLINE VA,1,vehicle_3
+2022,ELECTRIC S,1,vehicle_3
+2022,FDNY FIRE,1,vehicle_3
+2022,FIRE RIG T,1,vehicle_3
+2022,FIRE TRUCK,2,vehicle_3
+2022,FLAT BED,8,vehicle_3
+2022,FLAT RACK,1,vehicle_3
+2022,GARBAGE OR REFUSE,8,vehicle_3
+2022,GARBAGE TR,1,vehicle_3
+2022,HOME MADE,1,vehicle_3
+2022,ICE CREAM,1,vehicle_3
+2022,JEEP,1,vehicle_3
+2022,LIFT BOOM,1,vehicle_3
+2022,LIMO,4,vehicle_3
+2022,MINIVAN,1,vehicle_3
+2022,MISSING,94657,vehicle_3
+2022,MOPED,14,vehicle_3
+2022,MOTOR HOME,1,vehicle_3
+2022,MOTORBIKE,1,vehicle_3
+2022,MOTORCYCLE,31,vehicle_3
+2022,MOTORHOME,1,vehicle_3
+2022,MOTORSCOOTER,6,vehicle_3
+2022,PICK-UP TRUCK,260,vehicle_3
+2022,PICKUP,1,vehicle_3
+2022,PK,18,vehicle_3
+2022,POWER SHOV,1,vehicle_3
+2022,REFRIGERATED VAN,2,vehicle_3
+2022,RENTAL VAN,1,vehicle_3
+2022,SCHOOL BUS,1,vehicle_3
+2022,SEDAN,4503,vehicle_3
+2022,SPRINTER V,1,vehicle_3
+2022,STATION WAGON/SPORT UTILITY VEHICLE,3732,vehicle_3
+2022,TANKER,4,vehicle_3
+2022,TAXI,136,vehicle_3
+2022,TOW TRUCK,1,vehicle_3
+2022,TOW TRUCK / WRECKER,10,vehicle_3
+2022,TOW-TRUCK,1,vehicle_3
+2022,TRACTOR TRUCK DIESEL,48,vehicle_3
+2022,TRACTOR TRUCK GASOLINE,2,vehicle_3
+2022,TRAILER,5,vehicle_3
+2022,TRAILOR,1,vehicle_3
+2022,TRL,1,vehicle_3
+2022,UNICYCLE,1,vehicle_3
+2022,UNKNOWN,1,vehicle_3
+2022,USPS POSTA,1,vehicle_3
+2022,UTILITY,1,vehicle_3
+2022,UTILITY VA,1,vehicle_3
+2022,VAN,46,vehicle_3
+2022,WORK VAN,1,vehicle_3
+2023,3-DOOR,1,vehicle_3
+2023,4 DR SEDAN,3,vehicle_3
+2023,AMBULANCE,11,vehicle_3
+2023,ARMORED TRUCK,1,vehicle_3
+2023,BEVERAGE TRUCK,1,vehicle_3
+2023,BIKE,42,vehicle_3
+2023,BOX TRUCK,104,vehicle_3
+2023,BULK AGRICULTURE,1,vehicle_3
+2023,BUS,83,vehicle_3
+2023,CARRY ALL,7,vehicle_3
+2023,CHASSIS CAB,4,vehicle_3
+2023,COM,1,vehicle_3
+2023,CONCRETE MIXER,4,vehicle_3
+2023,CONVERTIBLE,17,vehicle_3
+2023,DELV,1,vehicle_3
+2023,DSNY GARBA,1,vehicle_3
+2023,DUMP,14,vehicle_3
+2023,DUMP TRUCK,1,vehicle_3
+2023,E-BIKE,21,vehicle_3
+2023,E-SCOOTER,12,vehicle_3
+2023,F1,1,vehicle_3
+2023,FDNY TRUCK,1,vehicle_3
+2023,FDNY285 EN,1,vehicle_3
+2023,FLAT,1,vehicle_3
+2023,FLAT BED,12,vehicle_3
+2023,FLAT RACK,1,vehicle_3
+2023,FLATBED,2,vehicle_3
+2023,FORD,2,vehicle_3
+2023,FORD-TCN,1,vehicle_3
+2023,GARBAGE OR REFUSE,5,vehicle_3
+2023,GOLF CART,1,vehicle_3
+2023,HURSE,1,vehicle_3
+2023,LEFT SCENE,1,vehicle_3
+2023,LIMO,4,vehicle_3
+2023,MISSING,88325,vehicle_3
+2023,MOPED,27,vehicle_3
+2023,MOTORBIKE,3,vehicle_3
+2023,MOTORCYCLE,35,vehicle_3
+2023,MOTORSCOOTER,2,vehicle_3
+2023,MTA BUS,1,vehicle_3
+2023,MULTI-WHEELED VEHICLE,1,vehicle_3
+2023,PASSENGER,1,vehicle_3
+2023,PEDICAB,1,vehicle_3
+2023,PICK-UP TRUCK,253,vehicle_3
+2023,PK,11,vehicle_3
+2023,POLICE VEH,1,vehicle_3
+2023,REFRIGERATED VAN,1,vehicle_3
+2023,RIDGELINE,1,vehicle_3
+2023,SALTSPREAD,1,vehicle_3
+2023,SCHOOL BUS,1,vehicle_3
+2023,SEDAN,3918,vehicle_3
+2023,STAKE OR RACK,1,vehicle_3
+2023,STATION WAGON/SPORT UTILITY VEHICLE,3393,vehicle_3
+2023,SUBN,10,vehicle_3
+2023,SUBURBAN,1,vehicle_3
+2023,TANKER,3,vehicle_3
+2023,TAXI,122,vehicle_3
+2023,TOW TRUCK,2,vehicle_3
+2023,TOW TRUCK / WRECKER,7,vehicle_3
+2023,TRAC,1,vehicle_3
+2023,TRACTOR TRUCK DIESEL,44,vehicle_3
+2023,TRACTOR TRUCK GASOLINE,11,vehicle_3
+2023,TRAILER,7,vehicle_3
+2023,TRANSPORT,1,vehicle_3
+2023,TRUCK,2,vehicle_3
+2023,U HAUL,1,vehicle_3
+2023,UHAL RENTA,1,vehicle_3
+2023,UNK,1,vehicle_3
+2023,UNKNOWN,3,vehicle_3
+2023,UPS VAN,1,vehicle_3
+2023,USPS,1,vehicle_3
+2023,UTILITY TR,1,vehicle_3
+2023,VAN,46,vehicle_3
+2023,VAN CAMPER,1,vehicle_3
+2024,3-DOOR,1,vehicle_3
+2024,AMBULANCE,8,vehicle_3
+2024,ARMORED TRUCK,1,vehicle_3
+2024,BIKE,44,vehicle_3
+2024,BOBCAT,1,vehicle_3
+2024,BOX,1,vehicle_3
+2024,BOX TRUCK,83,vehicle_3
+2024,BULK AGRICULTURE,1,vehicle_3
+2024,BUS,77,vehicle_3
+2024,C1,1,vehicle_3
+2024,CARRY ALL,4,vehicle_3
+2024,CHASSIS CAB,7,vehicle_3
+2024,CONCRETE MIXER,4,vehicle_3
+2024,CONSTRUCTI,1,vehicle_3
+2024,CONVERTIBLE,20,vehicle_3
+2024,DUMP,11,vehicle_3
+2024,DUMP TRUCK,1,vehicle_3
+2024,E-BIKE,15,vehicle_3
+2024,E-SCOOTER,12,vehicle_3
+2024,FDNY FIRET,1,vehicle_3
+2024,FDNY LADDE,1,vehicle_3
+2024,FLAT BED,10,vehicle_3
+2024,GARBAGE OR REFUSE,6,vehicle_3
+2024,GMC SIENNA,1,vehicle_3
+2024,HINO MOTOR,1,vehicle_3
+2024,JO/DE,1,vehicle_3
+2024,LIFT BOOM,1,vehicle_3
+2024,LIMO,10,vehicle_3
+2024,LUNCH WAGON,1,vehicle_3
+2024,MINICYCLE,1,vehicle_3
+2024,MISSING,83757,vehicle_3
+2024,MOPED,26,vehicle_3
+2024,MOTOR HOME,1,vehicle_3
+2024,MOTORBIKE,2,vehicle_3
+2024,MOTORCYCLE,33,vehicle_3
+2024,MOTORSCOOTER,1,vehicle_3
+2024,MOVING VAN,1,vehicle_3
+2024,PICK UP,2,vehicle_3
+2024,PICK UP TR,1,vehicle_3
+2024,PICK-UP TR,1,vehicle_3
+2024,PICK-UP TRUCK,218,vehicle_3
+2024,PICKUP,1,vehicle_3
+2024,PICKUP TRU,1,vehicle_3
+2024,PK,19,vehicle_3
+2024,RV MOTOR H,1,vehicle_3
+2024,SCHOOL BUS,2,vehicle_3
+2024,SCOOTER,1,vehicle_3
+2024,SEDAN,3682,vehicle_3
+2024,STAKE OR RACK,1,vehicle_3
+2024,STATION WAGON/SPORT UTILITY VEHICLE,3004,vehicle_3
+2024,STREET SWE,1,vehicle_3
+2024,SUBN,11,vehicle_3
+2024,TANKER,1,vehicle_3
+2024,TAXI,114,vehicle_3
+2024,TOW TRUCK,3,vehicle_3
+2024,TOW TRUCK / WRECKER,7,vehicle_3
+2024,TRACTOR TRUCK DIESEL,30,vehicle_3
+2024,TRACTOR TRUCK GASOLINE,5,vehicle_3
+2024,TRAILER,5,vehicle_3
+2024,UNK,2,vehicle_3
+2024,UNKNOWN,1,vehicle_3
+2024,UPS TRUCK,1,vehicle_3
+2024,UTILITY,1,vehicle_3
+2024,VAN,52,vehicle_3
+2024,VAN TRUCK,1,vehicle_3
+2025,3-DOOR,3,vehicle_3
+2025,AMBULANCE,7,vehicle_3
+2025,BIKE,48,vehicle_3
+2025,BOX TRUCK,72,vehicle_3
+2025,BUS,61,vehicle_3
+2025,C3,1,vehicle_3
+2025,CARRY ALL,6,vehicle_3
+2025,CHASSIS CAB,3,vehicle_3
+2025,COMMERCIAL,1,vehicle_3
+2025,CONCRETE MIXER,2,vehicle_3
+2025,CONVERTIBLE,18,vehicle_3
+2025,DELIVERY V,1,vehicle_3
+2025,DUMP,6,vehicle_3
+2025,DUMP TRUCK,1,vehicle_3
+2025,E - MOPED,1,vehicle_3
+2025,E-BIKE,9,vehicle_3
+2025,E-SCOOTER,3,vehicle_3
+2025,EMS,1,vehicle_3
+2025,ENCLOSED TRAILER,1,vehicle_3
+2025,FIRE TRUCK,2,vehicle_3
+2025,FLAT BED,8,vehicle_3
+2025,FLAT RACK,2,vehicle_3
+2025,FORKLIFT,1,vehicle_3
+2025,GARBAGE OR REFUSE,6,vehicle_3
+2025,GARBAGE TR,1,vehicle_3
+2025,GARBAGE TRUCK,1,vehicle_3
+2025,GATOR,1,vehicle_3
+2025,GLASS RACK,1,vehicle_3
+2025,LIMO,2,vehicle_3
+2025,LIVESTOCK RACK,1,vehicle_3
+2025,MISSING,79000,vehicle_3
+2025,MOPED,25,vehicle_3
+2025,MOTORBIKE,3,vehicle_3
+2025,MOTORCYCLE,33,vehicle_3
+2025,MOTORIZED HOME,1,vehicle_3
+2025,PALLET,1,vehicle_3
+2025,PEDICAB,1,vehicle_3
+2025,PICK UP,1,vehicle_3
+2025,PICK-UP TRUCK,216,vehicle_3
+2025,PICKUP WITH MOUNTED CAMPER,1,vehicle_3
+2025,PK,9,vehicle_3
+2025,POSTAL TRU,1,vehicle_3
+2025,PROGRESSIV,1,vehicle_3
+2025,REFRIGERATED VAN,1,vehicle_3
+2025,ROAD SWEEPER,1,vehicle_3
+2025,SANITATION TRUCK,2,vehicle_3
+2025,SCOOTER,1,vehicle_3
+2025,SEDAN,3138,vehicle_3
+2025,SPRINTER,1,vehicle_3
+2025,SPRINTER VAN,1,vehicle_3
+2025,STANDING SCOOTER,5,vehicle_3
+2025,STATION WAGON/SPORT UTILITY VEHICLE,2636,vehicle_3
+2025,SUBN,2,vehicle_3
+2025,TANKER,4,vehicle_3
+2025,TAXI,100,vehicle_3
+2025,TOW TRUCK / WRECKER,15,vehicle_3
+2025,TRACTOR TRUCK DIESEL,37,vehicle_3
+2025,TRACTOR TRUCK GASOLINE,8,vehicle_3
+2025,TRAILER,2,vehicle_3
+2025,TRL,1,vehicle_3
+2025,UHAUL BOX TRUCK,1,vehicle_3
+2025,UNK,4,vehicle_3
+2025,UNKNOWN,3,vehicle_3
+2025,USPS,1,vehicle_3
+2025,VAN,29,vehicle_3
+2025,VAN CAMPER,1,vehicle_3
+2025,VAN TRUCK,1,vehicle_3
+2025,WHITE VAN,1,vehicle_3
+2017,2 DR SEDAN,1,vehicle_4
+2017,4 DR SEDAN,1,vehicle_4
+2017,AMBUL,1,vehicle_4
+2017,BIKE,3,vehicle_4
+2017,BOX TRUCK,17,vehicle_4
+2017,BUS,17,vehicle_4
+2017,CONVERTIBLE,8,vehicle_4
+2017,DUMP,3,vehicle_4
+2017,FLAT BED,2,vehicle_4
+2017,LIFT BOOM,1,vehicle_4
+2017,MISSING,228102,vehicle_4
+2017,MOPED,1,vehicle_4
+2017,MOTORCYCLE,10,vehicle_4
+2017,MOTORSCOOTER,1,vehicle_4
+2017,PAS 5,1,vehicle_4
+2017,PICK-UP TRUCK,64,vehicle_4
+2017,PK,2,vehicle_4
+2017,SEDAN,1573,vehicle_4
+2017,STATION WAGON/SPORT UTILITY VEHICLE,1103,vehicle_4
+2017,TANKER,1,vehicle_4
+2017,TAXI,76,vehicle_4
+2017,TOW T,1,vehicle_4
+2017,TOW TRUCK / WRECKER,4,vehicle_4
+2017,TRACT,1,vehicle_4
+2017,TRACTOR TRUCK DIESEL,5,vehicle_4
+2017,TRAIL,1,vehicle_4
+2017,VAN,7,vehicle_4
+2018,BIKE,2,vehicle_4
+2018,BOX TRUCK,16,vehicle_4
+2018,BUS,13,vehicle_4
+2018,CARRY ALL,2,vehicle_4
+2018,CONVERTIBLE,1,vehicle_4
+2018,DELIV,1,vehicle_4
+2018,DUMP,1,vehicle_4
+2018,GARBAGE OR REFUSE,6,vehicle_4
+2018,MISSING,228662,vehicle_4
+2018,MOPED,1,vehicle_4
+2018,MOTORCYCLE,9,vehicle_4
+2018,MULTI-WHEELED VEHICLE,1,vehicle_4
+2018,PICK-UP TRUCK,52,vehicle_4
+2018,PK,2,vehicle_4
+2018,SEDAN,1604,vehicle_4
+2018,STATION WAGON/SPORT UTILITY VEHICLE,1077,vehicle_4
+2018,TAXI,101,vehicle_4
+2018,TRACTOR TRUCK DIESEL,7,vehicle_4
+2018,TRAIL,1,vehicle_4
+2018,VAN,5,vehicle_4
+2019,AMBULANCE,3,vehicle_4
+2019,BEVERAGE TRUCK,1,vehicle_4
+2019,BIKE,3,vehicle_4
+2019,BOX TRUCK,8,vehicle_4
+2019,BUS,12,vehicle_4
+2019,CARRY ALL,2,vehicle_4
+2019,CONVERTIBLE,9,vehicle_4
+2019,DUMP,3,vehicle_4
+2019,FLAT BED,1,vehicle_4
+2019,MISSING,208587,vehicle_4
+2019,MOPED,2,vehicle_4
+2019,MOTORCYCLE,6,vehicle_4
+2019,MOTORSCOOTER,1,vehicle_4
+2019,PICK-UP TRUCK,64,vehicle_4
+2019,REFRIGERATED VAN,1,vehicle_4
+2019,SEDAN,1471,vehicle_4
+2019,SPRIN,1,vehicle_4
+2019,STATION WAGON/SPORT UTILITY VEHICLE,1222,vehicle_4
+2019,TAXI,77,vehicle_4
+2019,TLR,1,vehicle_4
+2019,TOYOT,1,vehicle_4
+2019,TRACTOR TRUCK DIESEL,3,vehicle_4
+2019,VAN,8,vehicle_4
+2020,4 DR SEDAN,1,vehicle_4
+2020,AMBULANCE,1,vehicle_4
+2020,BIKE,7,vehicle_4
+2020,BOX,1,vehicle_4
+2020,BOX TRUCK,14,vehicle_4
+2020,BUS,14,vehicle_4
+2020,CARGO VAN,1,vehicle_4
+2020,CARRY ALL,2,vehicle_4
+2020,CHASSIS CAB,2,vehicle_4
+2020,CONVERTIBLE,9,vehicle_4
+2020,DUMP,6,vehicle_4
+2020,E-BIKE,1,vehicle_4
+2020,E-SCOOTER,3,vehicle_4
+2020,FDNY,1,vehicle_4
+2020,FLATBED TR,1,vehicle_4
+2020,LIMO,2,vehicle_4
+2020,MISSING,110140,vehicle_4
+2020,MOTORCYCLE,9,vehicle_4
+2020,OPEN BODY,1,vehicle_4
+2020,PICK-UP TR,1,vehicle_4
+2020,PICK-UP TRUCK,62,vehicle_4
+2020,PK,3,vehicle_4
+2020,REFRIGERATED VAN,2,vehicle_4
+2020,SEDAN,1423,vehicle_4
+2020,STATION WAGON/SPORT UTILITY VEHICLE,1157,vehicle_4
+2020,TAXI,41,vehicle_4
+2020,TRACTOR TRUCK DIESEL,6,vehicle_4
+2020,TRAILER,1,vehicle_4
+2020,TRAILOR,1,vehicle_4
+2020,UHAUL,1,vehicle_4
+2020,VAN,10,vehicle_4
+2021,4 DR SEDAN,2,vehicle_4
+2021,BEVERAGE TRUCK,2,vehicle_4
+2021,BIKE,8,vehicle_4
+2021,BOX TRUCK,17,vehicle_4
+2021,BUS,8,vehicle_4
+2021,CARRY ALL,1,vehicle_4
+2021,CONVERTIBLE,5,vehicle_4
+2021,DELIVERY T,1,vehicle_4
+2021,DUMP,5,vehicle_4
+2021,E-BIKE,4,vehicle_4
+2021,E-SCOOTER,4,vehicle_4
+2021,ECONOLINE,1,vehicle_4
+2021,FIRETRUCK,1,vehicle_4
+2021,FLAT BED,2,vehicle_4
+2021,GARBAGE OR REFUSE,1,vehicle_4
+2021,LIMO,1,vehicle_4
+2021,MISSING,107619,vehicle_4
+2021,MOPED,3,vehicle_4
+2021,MOTORCYCLE,7,vehicle_4
+2021,MOTORSCOOTER,1,vehicle_4
+2021,NYC TRANSI,1,vehicle_4
+2021,PEDICAB,1,vehicle_4
+2021,PICK-UP TRUCK,72,vehicle_4
+2021,PK,3,vehicle_4
+2021,SCHOOL BUS,1,vehicle_4
+2021,SEDAN,1453,vehicle_4
+2021,SNOWMOBILE,1,vehicle_4
+2021,STATION WAGON/SPORT UTILITY VEHICLE,1281,vehicle_4
+2021,TANKER,1,vehicle_4
+2021,TAXI,33,vehicle_4
+2021,TOW TRUCK / WRECKER,1,vehicle_4
+2021,TRACTOR TRUCK DIESEL,6,vehicle_4
+2021,TRACTOR TRUCK GASOLINE,1,vehicle_4
+2021,UNK,1,vehicle_4
+2021,VAN,8,vehicle_4
+2021,WORK VAN,1,vehicle_4
+2022,3-DOOR,1,vehicle_4
+2022,AMBULANCE,2,vehicle_4
+2022,BIKE,1,vehicle_4
+2022,BOAT,1,vehicle_4
+2022,BOX TRUCK,22,vehicle_4
+2022,BULK AGRICULTURE,1,vehicle_4
+2022,BUS,14,vehicle_4
+2022,CARRY ALL,1,vehicle_4
+2022,CONVERTIBLE,5,vehicle_4
+2022,COURIER,1,vehicle_4
+2022,DUMP,6,vehicle_4
+2022,E-BIKE,5,vehicle_4
+2022,E-SCOOTER,1,vehicle_4
+2022,ECONOLINE,1,vehicle_4
+2022,FLAT BED,4,vehicle_4
+2022,GARBAGE OR REFUSE,3,vehicle_4
+2022,LIFT BOOM,1,vehicle_4
+2022,LIMO,1,vehicle_4
+2022,MISSING,101394,vehicle_4
+2022,MOPED,2,vehicle_4
+2022,MOTORBIKE,1,vehicle_4
+2022,MOTORCYCLE,15,vehicle_4
+2022,MULTI-WHEELED VEHICLE,1,vehicle_4
+2022,PICK UP TR,1,vehicle_4
+2022,PICK-UP TRUCK,68,vehicle_4
+2022,PK,1,vehicle_4
+2022,SCHOOL BUS,1,vehicle_4
+2022,SEDAN,1212,vehicle_4
+2022,STATION WAGON/SPORT UTILITY VEHICLE,1066,vehicle_4
+2022,SUBURBAN,1,vehicle_4
+2022,TANKER,1,vehicle_4
+2022,TAXI,32,vehicle_4
+2022,TOW TRUCK / WRECKER,1,vehicle_4
+2022,TRACTOR TR,1,vehicle_4
+2022,TRACTOR TRUCK DIESEL,5,vehicle_4
+2022,TRAILOR,1,vehicle_4
+2022,VAN,13,vehicle_4
+2023,4 DR SEDAN,2,vehicle_4
+2023,BIKE,5,vehicle_4
+2023,BOX TRUCK,20,vehicle_4
+2023,BUS,8,vehicle_4
+2023,CARRY ALL,3,vehicle_4
+2023,CHASSIS CAB,2,vehicle_4
+2023,COMMERCIAL,1,vehicle_4
+2023,CONVERTIBLE,4,vehicle_4
+2023,DUMP,3,vehicle_4
+2023,E-BIKE,4,vehicle_4
+2023,E-SCOOTER,1,vehicle_4
+2023,FLAT BED,1,vehicle_4
+2023,GARBAGE OR REFUSE,2,vehicle_4
+2023,LIMO,1,vehicle_4
+2023,MISSING,94373,vehicle_4
+2023,MOPED,2,vehicle_4
+2023,MOTORCYCLE,8,vehicle_4
+2023,MULTI-WHEELED VEHICLE,1,vehicle_4
+2023,PICK UP TR,1,vehicle_4
+2023,PICK-UP,1,vehicle_4
+2023,PICK-UP TRUCK,52,vehicle_4
+2023,PICKUP TRU,1,vehicle_4
+2023,PK,5,vehicle_4
+2023,RV MOTORHO,1,vehicle_4
+2023,SEDAN,1096,vehicle_4
+2023,SEMI-TRUCK,1,vehicle_4
+2023,STAKE OR RACK,1,vehicle_4
+2023,STATION WAGON/SPORT UTILITY VEHICLE,961,vehicle_4
+2023,SUBN,4,vehicle_4
+2023,TANKER,1,vehicle_4
+2023,TAXI,19,vehicle_4
+2023,TOW TRUCK / WRECKER,1,vehicle_4
+2023,TRACTOR TRUCK DIESEL,10,vehicle_4
+2023,TRACTOR TRUCK GASOLINE,1,vehicle_4
+2023,VAN,11,vehicle_4
+2024,AMBULANCE,1,vehicle_4
+2024,BIKE,2,vehicle_4
+2024,BOX TRUCK,20,vehicle_4
+2024,BULLDOZER,1,vehicle_4
+2024,BUS,7,vehicle_4
+2024,COM,1,vehicle_4
+2024,CONVERTIBLE,7,vehicle_4
+2024,DUMP,1,vehicle_4
+2024,E-SCOOTER,1,vehicle_4
+2024,ELECRIC MO,1,vehicle_4
+2024,ELECTRIC M,1,vehicle_4
+2024,FIRETRUCK,1,vehicle_4
+2024,FLAT BED,2,vehicle_4
+2024,GARBAGE OR REFUSE,1,vehicle_4
+2024,LIMO,1,vehicle_4
+2024,MISSING,89262,vehicle_4
+2024,MOPED,2,vehicle_4
+2024,MOTORCYCLE,5,vehicle_4
+2024,OMNI BUS,1,vehicle_4
+2024,PASSENGER,1,vehicle_4
+2024,PICK UP,1,vehicle_4
+2024,PICK-UP TRUCK,51,vehicle_4
+2024,PK,4,vehicle_4
+2024,RV,1,vehicle_4
+2024,SEDAN,977,vehicle_4
+2024,STATION WAGON/SPORT UTILITY VEHICLE,916,vehicle_4
+2024,SUBN,2,vehicle_4
+2024,TAXI,37,vehicle_4
+2024,TOW TRUCK / WRECKER,1,vehicle_4
+2024,TRACTOR TRUCK DIESEL,1,vehicle_4
+2024,TRAILER,1,vehicle_4
+2024,UNK,1,vehicle_4
+2024,VAN,5,vehicle_4
+2025,AMBULANCE,2,vehicle_4
+2025,BIKE,7,vehicle_4
+2025,BOX TRUCK,11,vehicle_4
+2025,BUS,8,vehicle_4
+2025,CONCRETE MIXER,1,vehicle_4
+2025,CONVERTIBLE,3,vehicle_4
+2025,DUMP,3,vehicle_4
+2025,E-BIKE,1,vehicle_4
+2025,FDNY FRIE TRUCK,1,vehicle_4
+2025,GARBAGE OR REFUSE,2,vehicle_4
+2025,LIMO,2,vehicle_4
+2025,MISSING,83862,vehicle_4
+2025,MOPED,7,vehicle_4
+2025,MOTORCYCLE,9,vehicle_4
+2025,PASSENGER,1,vehicle_4
+2025,PEDICAB,1,vehicle_4
+2025,PICK UP TR,1,vehicle_4
+2025,PICK-UP TRUCK,35,vehicle_4
+2025,PK,4,vehicle_4
+2025,SANITATION,1,vehicle_4
+2025,SCHOOL BUS,1,vehicle_4
+2025,SEDAN,810,vehicle_4
+2025,STATION WAGON/SPORT UTILITY VEHICLE,740,vehicle_4
+2025,TANKER,1,vehicle_4
+2025,TAXI,25,vehicle_4
+2025,TOW TRUCK / WRECKER,5,vehicle_4
+2025,TRACTOR TRUCK DIESEL,8,vehicle_4
+2025,TRACTOR TRUCK GASOLINE,1,vehicle_4
+2025,VAN,7,vehicle_4
+2017,BIKE,3,vehicle_5
+2017,BOX TRUCK,3,vehicle_5
+2017,BULK AGRICULTURE,1,vehicle_5
+2017,BUS,1,vehicle_5
+2017,CONVERTIBLE,3,vehicle_5
+2017,DUMP,2,vehicle_5
+2017,FLAT RACK,1,vehicle_5
+2017,MISSING,230229,vehicle_5
+2017,MOPED,1,vehicle_5
+2017,MOTORCYCLE,1,vehicle_5
+2017,OML,1,vehicle_5
+2017,PICK-UP TRUCK,16,vehicle_5
+2017,PK,1,vehicle_5
+2017,SEDAN,445,vehicle_5
+2017,STATION WAGON/SPORT UTILITY VEHICLE,277,vehicle_5
+2017,TANKER,1,vehicle_5
+2017,TAXI,17,vehicle_5
+2017,TRACTOR TRUCK DIESEL,1,vehicle_5
+2017,TRACTOR TRUCK GASOLINE,2,vehicle_5
+2017,VAN,1,vehicle_5
+2018,BOX TRUCK,5,vehicle_5
+2018,BUS,1,vehicle_5
+2018,CARRY ALL,1,vehicle_5
+2018,CONVERTIBLE,2,vehicle_5
+2018,MISSING,230784,vehicle_5
+2018,MOTORSCOOTER,1,vehicle_5
+2018,PICK-UP TRUCK,30,vehicle_5
+2018,SEDAN,416,vehicle_5
+2018,STATION WAGON/SPORT UTILITY VEHICLE,293,vehicle_5
+2018,TAXI,23,vehicle_5
+2018,TOW TRUCK / WRECKER,1,vehicle_5
+2018,TRACTOR TRUCK GASOLINE,1,vehicle_5
+2018,TRK,1,vehicle_5
+2018,TRUCK,1,vehicle_5
+2018,VAN,4,vehicle_5
+2019,AMBULANCE,1,vehicle_5
+2019,BACK,1,vehicle_5
+2019,BIKE,1,vehicle_5
+2019,BOX TRUCK,5,vehicle_5
+2019,BUS,6,vehicle_5
+2019,CARRY ALL,1,vehicle_5
+2019,CONVERTIBLE,1,vehicle_5
+2019,DUMP,1,vehicle_5
+2019,FRONT,1,vehicle_5
+2019,MISSING,210710,vehicle_5
+2019,MOTORCYCLE,2,vehicle_5
+2019,PICK-UP TRUCK,22,vehicle_5
+2019,SEDAN,386,vehicle_5
+2019,STATION WAGON/SPORT UTILITY VEHICLE,325,vehicle_5
+2019,TAXI,19,vehicle_5
+2019,TRACTOR TRUCK DIESEL,1,vehicle_5
+2019,VAN,3,vehicle_5
+2019,WAGON,1,vehicle_5
+2020,BIKE,1,vehicle_5
+2020,BOX TRUCK,7,vehicle_5
+2020,BUS,2,vehicle_5
+2020,CONVERTIBLE,3,vehicle_5
+2020,DUMP,1,vehicle_5
+2020,E-SCOOTER,1,vehicle_5
+2020,MISSING,112099,vehicle_5
+2020,MOTORCYCLE,4,vehicle_5
+2020,MOTORSCOOTER,1,vehicle_5
+2020,PICK-UP TRUCK,20,vehicle_5
+2020,PK,4,vehicle_5
+2020,SEDAN,420,vehicle_5
+2020,STATION WAGON/SPORT UTILITY VEHICLE,340,vehicle_5
+2020,TAXI,11,vehicle_5
+2020,TRACTOR TRUCK DIESEL,2,vehicle_5
+2020,VAN,7,vehicle_5
+2020,VAN FORD,1,vehicle_5
+2021,BIKE,4,vehicle_5
+2021,BOX TRUCK,8,vehicle_5
+2021,BUS,5,vehicle_5
+2021,C3,1,vehicle_5
+2021,DUMP,2,vehicle_5
+2021,E-SCOOTER,1,vehicle_5
+2021,MISSING,109628,vehicle_5
+2021,MOPED,3,vehicle_5
+2021,MOTORCYCLE,3,vehicle_5
+2021,MOTORSCOOTER,1,vehicle_5
+2021,PICK-UP TRUCK,14,vehicle_5
+2021,PK,1,vehicle_5
+2021,SEDAN,455,vehicle_5
+2021,SNOWMOBILE,1,vehicle_5
+2021,STATION WAGON/SPORT UTILITY VEHICLE,410,vehicle_5
+2021,TAXI,11,vehicle_5
+2021,TRACTOR TRUCK DIESEL,5,vehicle_5
+2021,TRAILER,1,vehicle_5
+2021,VAN,4,vehicle_5
+2022,ARMORED TRUCK,1,vehicle_5
+2022,BIKE,1,vehicle_5
+2022,BOX TRUCK,7,vehicle_5
+2022,CONVERTIBLE,4,vehicle_5
+2022,E-BIKE,4,vehicle_5
+2022,E-SCOOTER,1,vehicle_5
+2022,LUNCH WAGON,1,vehicle_5
+2022,MISSING,103151,vehicle_5
+2022,MOPED,2,vehicle_5
+2022,MOTORCYCLE,4,vehicle_5
+2022,PICK-UP TRUCK,25,vehicle_5
+2022,SEDAN,346,vehicle_5
+2022,STATION WAGON/SPORT UTILITY VEHICLE,324,vehicle_5
+2022,TAXI,8,vehicle_5
+2022,TOW TRUCK / WRECKER,1,vehicle_5
+2022,TRACTOR TR,1,vehicle_5
+2022,TRACTOR TRUCK DIESEL,1,vehicle_5
+2022,TRACTOR TRUCK GASOLINE,1,vehicle_5
+2022,TRAILER,1,vehicle_5
+2022,TRAILOR,1,vehicle_5
+2022,TRUCK,1,vehicle_5
+2022,VAN,2,vehicle_5
+2023,BOX TRUCK,4,vehicle_5
+2023,BUS,3,vehicle_5
+2023,CONCRETE MIXER,1,vehicle_5
+2023,E-BIKE,1,vehicle_5
+2023,FLAT BED,1,vehicle_5
+2023,FORD SUPER,1,vehicle_5
+2023,MISSING,95931,vehicle_5
+2023,MOTORCYCLE,2,vehicle_5
+2023,PICK-UP TRUCK,10,vehicle_5
+2023,SEDAN,340,vehicle_5
+2023,STATION WAGON/SPORT UTILITY VEHICLE,296,vehicle_5
+2023,STREET SWE,1,vehicle_5
+2023,TAXI,8,vehicle_5
+2023,TRACTOR TRUCK DIESEL,1,vehicle_5
+2023,TRACTOR TRUCK GASOLINE,1,vehicle_5
+2023,UHAUL TRAI,1,vehicle_5
+2023,UNK,1,vehicle_5
+2023,VAN,5,vehicle_5
+2024,AMBULANCE,1,vehicle_5
+2024,BIKE,2,vehicle_5
+2024,BOX TRUCK,3,vehicle_5
+2024,BUS,1,vehicle_5
+2024,CONVERTIBLE,1,vehicle_5
+2024,E-SCOOTER,1,vehicle_5
+2024,FDNY TRUCK,1,vehicle_5
+2024,FLAT BED,1,vehicle_5
+2024,GARBAGE OR REFUSE,1,vehicle_5
+2024,JEEP,1,vehicle_5
+2024,MISSING,90658,vehicle_5
+2024,MOTORCYCLE,5,vehicle_5
+2024,PICK-UP TRUCK,18,vehicle_5
+2024,SEDAN,332,vehicle_5
+2024,SNOW PLOW,1,vehicle_5
+2024,SOCCER,1,vehicle_5
+2024,STATION WAGON/SPORT UTILITY VEHICLE,270,vehicle_5
+2024,TAXI,12,vehicle_5
+2024,TRACTOR TRUCK DIESEL,2,vehicle_5
+2024,USPS MAIL,1,vehicle_5
+2024,VAN,4,vehicle_5
+2025,BOX TRUCK,4,vehicle_5
+2025,BUS,2,vehicle_5
+2025,CARRY ALL,1,vehicle_5
+2025,GARBAGE OR REFUSE,1,vehicle_5
+2025,MISSING,85061,vehicle_5
+2025,MOTORCYCLE,4,vehicle_5
+2025,PALLET,1,vehicle_5
+2025,PEDICAB,1,vehicle_5
+2025,PICK-UP TRUCK,13,vehicle_5
+2025,RAM,1,vehicle_5
+2025,SEDAN,236,vehicle_5
+2025,STATION WAGON/SPORT UTILITY VEHICLE,226,vehicle_5
+2025,TAXI,5,vehicle_5
+2025,TRAILER,1,vehicle_5
+2025,VAN,3,vehicle_5

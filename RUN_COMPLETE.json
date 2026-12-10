@@ -22,7 +22,10 @@
     "factor_4",
     "factor_5",
     "vehicle_1",
-    "vehicle_2"
+    "vehicle_2",
+    "vehicle_3",
+    "vehicle_4",
+    "vehicle_5"
   ],
   "source_column_count": 29,
   "years": [
@@ -37,7 +40,10 @@
     2025
   ],
   "scikit_learn": "1.9.1",
-  "sampling": "none",
+  "sampling": "none for descriptive research and full-data logistic models; capped matched training for nonlinear comparisons",
+  "descriptive_sampling": "none",
+  "evaluation_sampling": "none",
+  "matched_training_sampling": "uniform capped subset per fit",
   "retained_rows": 1274913,
   "bounds": {
     "latitude_min": 40.49,
@@ -50,9 +56,34 @@
   "python": "3.14.6",
   "pandas": "2.3.3",
   "numpy": "2.4.6",
-  "validation_checks": 45,
+  "validation_checks": 95,
   "all_checks_passed": true,
   "files": [
+    {
+      "path": "outputs/evidence/adjusted_association_history.csv",
+      "bytes": 37806,
+      "sha256": "6fd332d1ede98600efab29e160a67387c14bad072be7a3b18b8cf7ef279a6d6f"
+    },
+    {
+      "path": "outputs/evidence/adjusted_association_stability.csv",
+      "bytes": 8187,
+      "sha256": "0f6f838e74a4b3b65535bf72998f4ffb3a1295051c5f71614d3d1cb17df25df2"
+    },
+    {
+      "path": "outputs/evidence/adjusted_indicator_associations.csv",
+      "bytes": 10377,
+      "sha256": "dc9198a692fb51da0e4c4795c170502fe38bef639daa89204b2fd69d8a011543"
+    },
+    {
+      "path": "outputs/evidence/annual_hourly_ranks.csv",
+      "bytes": 218244,
+      "sha256": "19e9dc362dbcfcbab9fda5071a6ef7a19260a4363b06831eb99c13323ff6ab2c"
+    },
+    {
+      "path": "outputs/evidence/annual_indexed.csv",
+      "bytes": 785,
+      "sha256": "a9b311201131cbe14e72920b27e76b7926f48594a11644d8dae1dd0451758189"
+    },
     {
       "path": "outputs/evidence/annual_period_changes.csv",
       "bytes": 1201,
@@ -62,6 +93,16 @@
       "path": "outputs/evidence/annual_summary.csv",
       "bytes": 2396,
       "sha256": "9d0bef0f7ca1b2d61fcd50b9cf853e7dc126a3a91a86939d615499709bad7991"
+    },
+    {
+      "path": "outputs/evidence/borough_outcomes_by_year.csv",
+      "bytes": 5173,
+      "sha256": "1abf76c152a2a475f5756f5c8198305e3929aba132d4bfc34e24f8a7b8d04398"
+    },
+    {
+      "path": "outputs/evidence/borough_precision.csv",
+      "bytes": 1120,
+      "sha256": "64e9efe24a258b74ad1f5a11090317a499542a1a7b3bea78d7c2fa53902e4587"
     },
     {
       "path": "outputs/evidence/borough_rankings.csv",
@@ -94,34 +135,109 @@
       "sha256": "18813f2b262a3ee13dfab10ec823c225361c6753e2e07c22a4ab646375324309"
     },
     {
+      "path": "outputs/evidence/chapter_evidence.csv",
+      "bytes": 1967,
+      "sha256": "435aa1f7a881ad91648f1281b45c42d7f70cfe8c1790b6cdd302c3b443654ffd"
+    },
+    {
+      "path": "outputs/evidence/composition_standardization.csv",
+      "bytes": 832,
+      "sha256": "25ec2d8a89a82578dd067f38b17e45db085a90bada4e57e439c6de9aa387dea1"
+    },
+    {
+      "path": "outputs/evidence/composition_strata.csv",
+      "bytes": 3342,
+      "sha256": "9cbc953ad645d2a0f6c0c269a5215669c2189373cf5a5b25afd0e967aebca563"
+    },
+    {
+      "path": "outputs/evidence/coordinate_outcomes_by_year.csv",
+      "bytes": 16119,
+      "sha256": "0b4d9292834be79a226e9b08eefdcc352e272e26038b5da0e0d0fc769809457e"
+    },
+    {
       "path": "outputs/evidence/data_quality.csv",
       "bytes": 923,
       "sha256": "b0b98545afa8c2b9f8bfc1a67fc9a54d2214beb78fc296fe48b616e842304f45"
     },
     {
+      "path": "outputs/evidence/development_thresholds.csv",
+      "bytes": 777,
+      "sha256": "84b806c0b7e32f190caa8578a0b23574c50c0c6bb4cc03c014a3741310b7e7f3"
+    },
+    {
+      "path": "outputs/evidence/extended_model_calibration.csv",
+      "bytes": 4031,
+      "sha256": "55fbe8d118dbbd4005501555a813d4ac66cb481e932f5c29e6c0541fb308a9f1"
+    },
+    {
+      "path": "outputs/evidence/extended_model_curves.csv",
+      "bytes": 277644,
+      "sha256": "3812b2f3c356c62bdfb6d6aa3b91bb6b4e7880d93fe919066c7b69ba5e778e28"
+    },
+    {
+      "path": "outputs/evidence/extended_model_metrics.csv",
+      "bytes": 22611,
+      "sha256": "dc7db6a8da47333c021b8c824d7e25cd137f44eb41b7f123354087a4328cad13"
+    },
+    {
       "path": "outputs/evidence/factor_city_summary.csv",
-      "bytes": 6090,
-      "sha256": "81076968b8147ca99fc41f23026a86def560a13fd10408c0612d96f50a3d30a8"
+      "bytes": 5971,
+      "sha256": "6841c06e06a5c4bfa17ea67169390431e3642c833d011e6d11ec8ee86e3efcee"
     },
     {
       "path": "outputs/evidence/factor_coverage.csv",
-      "bytes": 18972,
-      "sha256": "a7690784588d286c318fa0a2c48b0a173b8dd8d5781e41a4ee35a8a61e5a5306"
+      "bytes": 21255,
+      "sha256": "d57a279c2dad267a4c59acc2533c14a88d7664a1e549bbbf612e429a3bbd39b7"
+    },
+    {
+      "path": "outputs/evidence/factor_label_audit.csv",
+      "bytes": 8018,
+      "sha256": "709731fedd38aa54b598fa19ce1f6d9f26bec2b0a143042f7cd02e50bc2ca94a"
+    },
+    {
+      "path": "outputs/evidence/factor_precision.csv",
+      "bytes": 8002,
+      "sha256": "64e21dc8d694fddecfce83819af3677e6d4d2b46d8c3dbd0622551b25d531504"
+    },
+    {
+      "path": "outputs/evidence/factor_road_user_city.csv",
+      "bytes": 6937,
+      "sha256": "252d1c5cafb0328cc9a69fc08c061c9c532260582b9e308ab7ebf30871142faf"
+    },
+    {
+      "path": "outputs/evidence/field_dictionary.csv",
+      "bytes": 1592,
+      "sha256": "83d5b6a05ea3657f53570c4dcb34edc3f40136fd28ada07f0779b0f59e4dcb9c"
     },
     {
       "path": "outputs/evidence/figure_index.csv",
-      "bytes": 1310,
-      "sha256": "a8e71b4278c2abcb83f3030c5b7e14efa2f59e8a0f092a31a0a672d8a9c1fb9b"
+      "bytes": 3301,
+      "sha256": "bc54d12bf070c8001ec33f8d717c98fa9b26aa54f685e2ab0c20be5b60741dfc"
     },
     {
       "path": "outputs/evidence/final_findings.md",
-      "bytes": 3736,
-      "sha256": "fb0c40159f7f378523881d2273c8aa429509c6f4dbd0231624c32493dfa27857"
+      "bytes": 5587,
+      "sha256": "a5c33f596d243c2fe65e60aa05901a4e57de28f26d1e2c126fe312527c74cf95"
+    },
+    {
+      "path": "outputs/evidence/grid_sensitivity.csv",
+      "bytes": 2040,
+      "sha256": "fc0850cc374666f72baa97252874dbb08e0671a74b5d578a0f71438ce60f9346"
+    },
+    {
+      "path": "outputs/evidence/hourly_precision.csv",
+      "bytes": 30456,
+      "sha256": "d34313f0742e99ccd00f63f89ab587e0054acbf6faf2fd4aae3c2f9702949b6b"
     },
     {
       "path": "outputs/evidence/intermediate_report_comparison.csv",
       "bytes": 251,
       "sha256": "24e62c983868b6f439d78d9d61fc894f2e7d0a8f6b0623507ba0cc682b90f4e8"
+    },
+    {
+      "path": "outputs/evidence/legacy_grid_comparison.csv",
+      "bytes": 105,
+      "sha256": "ac1893ed46b9e792f2e79fdfbd525869433e1846369b01bbdc5daf91f0eb3823"
     },
     {
       "path": "outputs/evidence/map_city_grid.csv",
@@ -169,9 +285,59 @@
       "sha256": "986460b3fa731fbec252b7f2998a82f37c892e91a34e250160ee7bdeb0a46fe6"
     },
     {
+      "path": "outputs/evidence/model_fit_log.csv",
+      "bytes": 992,
+      "sha256": "7430d0ff02e8d2238a25937892c8a2b954f108318ad7c04052c88cc2f1e19bf7"
+    },
+    {
       "path": "outputs/evidence/model_metrics.csv",
       "bytes": 835,
       "sha256": "e617eb4e4ab91feeb35e02b549e6d428e12a0b35a15d3384c94ef188f119932c"
+    },
+    {
+      "path": "outputs/evidence/model_threshold_sensitivity.csv",
+      "bytes": 78586,
+      "sha256": "9f0ed4ad5805881387e1ab02abc2bb3a759c899cb3af1320144eeadb3be1118b"
+    },
+    {
+      "path": "outputs/evidence/monthly_city.csv",
+      "bytes": 29225,
+      "sha256": "0220e7774858b940f73d736b32c8ba947d0311a2376b47dcd6be02ce50ab72d5"
+    },
+    {
+      "path": "outputs/evidence/pooled_peak_annual_stability.csv",
+      "bytes": 1675,
+      "sha256": "24fe8db4a772786ff0e54e2cd67a7bcf49516b4f49e13dcf213478bbcfe81235"
+    },
+    {
+      "path": "outputs/evidence/previous_final_comparison.csv",
+      "bytes": 387,
+      "sha256": "b60088b092b33a9402a30a0e38a0b0e2ff8ce7ea0a2abfc58be1627087a208b4"
+    },
+    {
+      "path": "outputs/evidence/projected_city_grid.csv",
+      "bytes": 2377488,
+      "sha256": "ca23539af96b6c424f2bacd25b7ff7e23039a1036ddf245cef5229d489138c82"
+    },
+    {
+      "path": "outputs/evidence/rank_relationships.csv",
+      "bytes": 1495,
+      "sha256": "d88100140ffa9ca583b85d20f6684bf49c7f8ff53da1780f8f9ba865916f38cd"
+    },
+    {
+      "path": "outputs/evidence/reporting_periods.csv",
+      "bytes": 1319,
+      "sha256": "c6b7e4d01c7269ae31869e35af2accb3a0e26e12b9aabec3054e896f453ab598"
+    },
+    {
+      "path": "outputs/evidence/road_user_annual.csv",
+      "bytes": 2901,
+      "sha256": "a16cf7ffe6fe5641a7db937ad5074add5f01b32a607d613aa7d96be478a21009"
+    },
+    {
+      "path": "outputs/evidence/seasonal_city.csv",
+      "bytes": 10740,
+      "sha256": "13dd034de8834baa18570b2eb9fa7d5955f0adcf2be05f7123bb9cd65462c0c7"
     },
     {
       "path": "outputs/evidence/severity_annual.csv",
@@ -184,9 +350,29 @@
       "sha256": "3cf0e92d3d5522f9a58962965a2cf5680a1f4209fbe275e0d7d245e4b6e6e6de"
     },
     {
+      "path": "outputs/evidence/source_field_audit.csv",
+      "bytes": 719,
+      "sha256": "82d87a71094f87614f7aa31dcbab419c468f031593ab81cd3dfa3ab511f9258f"
+    },
+    {
+      "path": "outputs/evidence/source_schema.csv",
+      "bytes": 798,
+      "sha256": "1903f064c1b56388b7495959a48763de8ea79a9295f9fc934dcd05d807ae7bcc"
+    },
+    {
+      "path": "outputs/evidence/spatial_top_cell_overlap.csv",
+      "bytes": 1050,
+      "sha256": "dd6804007856ae6dcce9e34ef37c27e1b3f841bdedf6d19a08ad2733ed838f89"
+    },
+    {
       "path": "outputs/evidence/story_facts.json",
-      "bytes": 2019,
-      "sha256": "84f3a4e19a7702b23fbf1963a5a52a1071feea9a36a7dcde8be159313a5faecd"
+      "bytes": 2628,
+      "sha256": "32d0dc130fc917082ac92d0f768b1aeb9465fd8e5792dca23956e193b184f32d"
+    },
+    {
+      "path": "outputs/evidence/subgroup_discrepancy_sensitivity.csv",
+      "bytes": 2909,
+      "sha256": "bfdf1a78d47c2aa731e765032ef668cac299f5c26363006b33f96d6e6eb88b79"
     },
     {
       "path": "outputs/evidence/time_borough_missingness.csv",
@@ -205,8 +391,13 @@
     },
     {
       "path": "outputs/evidence/validation_checks.csv",
-      "bytes": 1901,
-      "sha256": "199cd3728f113211c8784a014e05d751180281472349745f2c106e576e2f279a"
+      "bytes": 3802,
+      "sha256": "4afdb7a626fd654294cc331f3b8500ae91db5d761c61e011035757ee1f3a085e"
+    },
+    {
+      "path": "outputs/evidence/vehicle_label_audit.csv",
+      "bytes": 176011,
+      "sha256": "a12df657fb7e64c4951871b27643dd1607242f26176863606fb889b15d34ab84"
     },
     {
       "path": "outputs/evidence/weekday_hour_summary.csv",
@@ -224,114 +415,394 @@
       "sha256": "f273cbe94f76a2974e31a2db00f5e4360b54aa81d25ac9c956332bb695581bba"
     },
     {
+      "path": "outputs/figures/01_annual_comparison.pdf",
+      "bytes": 29649,
+      "sha256": "33da5a7a4dffc50dac8180a349cf4a8191196aa7c4cdec560528614070d5eee5"
+    },
+    {
       "path": "outputs/figures/01_annual_comparison.png",
-      "bytes": 149272,
-      "sha256": "05a8471b9fdcc3f01b070015364f2b81e432ba357d23bc6dec1054bc6c6d88e9"
+      "bytes": 207846,
+      "sha256": "45d7b9822e137edfc8374e91ae42d564be877a6177b5d8e7f409dfaf0ada23e8"
     },
     {
       "path": "outputs/figures/01_annual_comparison.svg",
       "bytes": 72992,
-      "sha256": "6324114fea87083c63c616e70972bb8f111a2678678307bdad2ed8aedff0f026"
+      "sha256": "19c00b34144a8f81a883a8d9463e86b69947ec61c0b7df87201d4d76b8367d58"
+    },
+    {
+      "path": "outputs/figures/02_annual_composition.pdf",
+      "bytes": 25377,
+      "sha256": "33ccd3789559983dfc9a82af4ecc7a40155c94685135ce8e2a19c497dbf18c89"
     },
     {
       "path": "outputs/figures/02_annual_composition.png",
-      "bytes": 87082,
-      "sha256": "bba964afa2bf317abc702e1a0ce65728acb95192380e9745a69e464a67e23429"
+      "bytes": 120871,
+      "sha256": "fd1dad358bed36cc0a8cacd1855ed5c8a129d3d24f7f99b3ce84b3bddf86f54e"
     },
     {
       "path": "outputs/figures/02_annual_composition.svg",
       "bytes": 63357,
-      "sha256": "e8d5dc2cb8923a8c1ce92355a571b55232873fa55682fa6292ee1881f797b7e4"
+      "sha256": "d25a3ff94526c27b283d8bc060189df81f6a106e036accf24e96b6a99196f47b"
+    },
+    {
+      "path": "outputs/figures/03_borough_comparison.pdf",
+      "bytes": 29039,
+      "sha256": "83ad36703306ab18bdbc7b3d7e5ed5a27d77f52c4a94ee7cf7a7e8147d7299f5"
     },
     {
       "path": "outputs/figures/03_borough_comparison.png",
-      "bytes": 129772,
-      "sha256": "49c65397fd78b751d35d5c32146a3383a3abe425554110a67a69dba9ba2aedeb"
+      "bytes": 179241,
+      "sha256": "8bce84d617fd4d8216ad498ff6bfbf2170ec8868adae0be12ea61a4b5ae9e32e"
     },
     {
       "path": "outputs/figures/03_borough_comparison.svg",
       "bytes": 76087,
-      "sha256": "c25ca3543ecf46ef1faf1113202f7b7125fb82d1c87df6d362da7fb2d7bdf8f3"
+      "sha256": "4b0a79752ea8a2087e1887d4e25de20ed67c7c999a34516c611e345e9d33ce5d"
+    },
+    {
+      "path": "outputs/figures/04_time_comparison.pdf",
+      "bytes": 46760,
+      "sha256": "2a0e8a5351fda7b97c823a7095ee7c28c55f18190dae851bd795481c568d0015"
     },
     {
       "path": "outputs/figures/04_time_comparison.png",
-      "bytes": 148182,
-      "sha256": "d0d0ba963778dfa97eb0aa66832e924e04e4e3fc64797d873febdcf6e89bbf14"
+      "bytes": 207254,
+      "sha256": "a480f249d6c40d03124822f1dcc47ca29f31faacb8a183ca66e4ced32a9bfe5b"
     },
     {
       "path": "outputs/figures/04_time_comparison.svg",
-      "bytes": 90998,
-      "sha256": "6e91a29fdee5643047a6e12cde2c47e4954fd862bdf1abd3a7b301262a0d3ec2"
+      "bytes": 98895,
+      "sha256": "c7011a961507698c083ee5161ffd375cc749def2d48bb50ea19f4448aa7a29f1"
+    },
+    {
+      "path": "outputs/figures/05_borough_missingness.pdf",
+      "bytes": 33419,
+      "sha256": "c0dd79992e4ef40f206cd201c7da77e6b28392f37e85cf1d8fb1faaf63648527"
     },
     {
       "path": "outputs/figures/05_borough_missingness.png",
-      "bytes": 207103,
-      "sha256": "9f5b258bb38cbf15c28aba257c043f0dc74220d0aac78cb547ade817a690d8b9"
+      "bytes": 295395,
+      "sha256": "dfb698b0cc90c153d5153ab868d54e7997c24629cdbf1c8f508662e91dbef630"
     },
     {
       "path": "outputs/figures/05_borough_missingness.svg",
       "bytes": 88245,
-      "sha256": "e3e90440055b8a31a6498847dc05569fa76502c63fd8fc6fc3de866e443c6a4f"
+      "sha256": "189e7d1e690eee57e0252364cd3a67e4e7e2549b8222c5933ea197e60ca04d14"
+    },
+    {
+      "path": "outputs/figures/06_geographic_concentrations.pdf",
+      "bytes": 183280,
+      "sha256": "922a32ca0ce2aedc520f92453bfead944bfe1b34f640a66cccf939f7c4aca72a"
     },
     {
       "path": "outputs/figures/06_geographic_concentrations.png",
-      "bytes": 382821,
-      "sha256": "0c9dbe7d303f7c77d9494373ae14fba63e57c0f079cacc3c17e5c31c92805894"
+      "bytes": 536354,
+      "sha256": "56a1c00c9cf0bc05ad289e25621911385467bb45d7b6aabc0fd3bd797bb7736e"
     },
     {
       "path": "outputs/figures/06_geographic_concentrations.svg",
-      "bytes": 652148,
-      "sha256": "f0c5d375cd8bd2772f2efda5b145e2dc804ab313004b1241bc59daefdb3216f1"
+      "bytes": 652652,
+      "sha256": "13e6791104369348bb41b2b705678a816778b06345b3467472251ecbc0b47103"
+    },
+    {
+      "path": "outputs/figures/07_borough_trends.pdf",
+      "bytes": 31587,
+      "sha256": "2937bbc9ce274692c0912166708264b8e959798bb9a71308621fee8baa2e3746"
     },
     {
       "path": "outputs/figures/07_borough_trends.png",
-      "bytes": 171664,
-      "sha256": "38689a645ba252f5961b72f9e844a6ae7207ad827984bfc718b5060c1d64d818"
+      "bytes": 243577,
+      "sha256": "e77247f8eb745251b3fcea32a19c0ffe457c5f3b6678565cd798546819b628ac"
     },
     {
       "path": "outputs/figures/07_borough_trends.svg",
       "bytes": 73588,
-      "sha256": "b89f071e0de190e188655afe97bcd35a8c7fb480c65691758502687d9bcdd902"
+      "sha256": "78252b253a5d6ddd0e8fa5ac087ee31170c8185ea9c5ec333ef3010a0a5e3a32"
+    },
+    {
+      "path": "outputs/figures/08_contributing_factors.pdf",
+      "bytes": 32804,
+      "sha256": "5a7793917d42246f50d65763623bc4e9540f0882ed75ddee118fb5d7a4776091"
     },
     {
       "path": "outputs/figures/08_contributing_factors.png",
-      "bytes": 254740,
-      "sha256": "c777639f91ce93b6252bf71e0f4261e41690d3dc27d7ad1f269a555f5edb6512"
+      "bytes": 350386,
+      "sha256": "e41550ac5d01d29490b8b5bef2b5a5aa73a4f69622f79c08e2b7f49d7ffb4dec"
     },
     {
       "path": "outputs/figures/08_contributing_factors.svg",
-      "bytes": 118111,
-      "sha256": "3a9e29ae5c7cd19f840014faffdebfd665e4df9dabe793f79bc5f4d4cf51fe86"
+      "bytes": 118873,
+      "sha256": "7abbd8b4abda0203802d7d0cee12464b67fc7d2c647feb6288a79e2244acd1cd"
+    },
+    {
+      "path": "outputs/figures/09_severity.pdf",
+      "bytes": 29014,
+      "sha256": "572dffb6e166c7f2966eaa0b9e80b74a749b118171afd49a3b8e894274786c86"
     },
     {
       "path": "outputs/figures/09_severity.png",
-      "bytes": 182631,
-      "sha256": "6e66b11bcdf8a6d3cf442eb4c03cd997d63d6d689dabef8b944c021c5f34f4fc"
+      "bytes": 265885,
+      "sha256": "7bda7ce688cf6bb9d94c73a723e24c2f8fd3d6d563d677c36e63056fe3cb87e2"
     },
     {
       "path": "outputs/figures/09_severity.svg",
-      "bytes": 74748,
-      "sha256": "9ea4fe26216fe8263ff6adc4cd847d374f542c261243546ad0abddb165b2d6c6"
+      "bytes": 77152,
+      "sha256": "d79f92bf3f9b4f921eba1350e1083df2a75f06252b0cf1784cb7a9f61b35fedd"
+    },
+    {
+      "path": "outputs/figures/10_geographic_comparison.pdf",
+      "bytes": 51493,
+      "sha256": "1e4a132a5bad5c40f3156e57c4d8768cdeea93123ddb07c7659232dc61726f71"
     },
     {
       "path": "outputs/figures/10_geographic_comparison.png",
-      "bytes": 262108,
-      "sha256": "a708d07c822164296e9221623c65040eaa6a37d0a724e6c59325c93cd733cf7f"
+      "bytes": 337197,
+      "sha256": "77d38cbc816c98fabd4a5448c496b6d6259ba9f3f40df8889583de34fedc4c9f"
     },
     {
       "path": "outputs/figures/10_geographic_comparison.svg",
-      "bytes": 367366,
-      "sha256": "b4c608d655b22cf7e1ce619c269b62c9a4d855954d04e1eacc8ac8c676e394d7"
+      "bytes": 364118,
+      "sha256": "a8f26744bb0749373dc247822b4bd249de8df64b438a95adf73cbe3788f2dea0"
+    },
+    {
+      "path": "outputs/figures/11_model_calibration.pdf",
+      "bytes": 26755,
+      "sha256": "62b721e46db3cef1df8e8285f0322c7a8bf9ca6f8957be536290f7c415123fd4"
     },
     {
       "path": "outputs/figures/11_model_calibration.png",
-      "bytes": 136009,
-      "sha256": "0cb76425b7e0d84f0a9d35aeec0a9859e1d5e4a6bea4e06749081e4de1963331"
+      "bytes": 202960,
+      "sha256": "989f671980ea6381eabbfd6792d564bbc67dec912897321c72ca017fe5d377bc"
     },
     {
       "path": "outputs/figures/11_model_calibration.svg",
-      "bytes": 61762,
-      "sha256": "4f57b730b35e51e858011e771dad653b4e9c26bf73db210e6121134d8f0b18e0"
+      "bytes": 66065,
+      "sha256": "2362c25fd9d4f4959b3aca4a5d8efd949a2f48db734dc4de5ba26f365decccb1"
+    },
+    {
+      "path": "outputs/figures/12_indexed_annual.pdf",
+      "bytes": 27890,
+      "sha256": "398085f191cc806e36d9c9a0a18a8d2a179669ee0eda30c885a615669d3146e8"
+    },
+    {
+      "path": "outputs/figures/12_indexed_annual.png",
+      "bytes": 216764,
+      "sha256": "2bd5ce3beacae9823f9c3c82540da2244d793f465e3b10a0f6620238aee1a5d8"
+    },
+    {
+      "path": "outputs/figures/12_indexed_annual.svg",
+      "bytes": 66311,
+      "sha256": "b0fcc1750ed90bc5786b596e063b611b54270e029796affc8fbcfacaa4b2ec14"
+    },
+    {
+      "path": "outputs/figures/13_road_user_trends.pdf",
+      "bytes": 28214,
+      "sha256": "4ee7b7eea3bbdc463080ec27407eef11847e9ccf1b19a0cb0bf1cdb7697032c7"
+    },
+    {
+      "path": "outputs/figures/13_road_user_trends.png",
+      "bytes": 184129,
+      "sha256": "83a6b210d0a90f0823a52c6d8ea4457ba4404e9fe139fa450555801c9bfd0420"
+    },
+    {
+      "path": "outputs/figures/13_road_user_trends.svg",
+      "bytes": 65493,
+      "sha256": "8f4d8a23a17a031bfb4551c8eead4bd6d1cdc570aa4620d57a5d8fe06a8097e2"
+    },
+    {
+      "path": "outputs/figures/14_coverage_and_composition.pdf",
+      "bytes": 32559,
+      "sha256": "cc75e9869ef3576bcc294da50c2924bcac8229874409db35b88a77208aea082c"
+    },
+    {
+      "path": "outputs/figures/14_coverage_and_composition.png",
+      "bytes": 236288,
+      "sha256": "c3ba708018fbbf917883b531f43ab6867366607b5b0eefc4d44c4b1fbe1b1c9e"
+    },
+    {
+      "path": "outputs/figures/14_coverage_and_composition.svg",
+      "bytes": 80478,
+      "sha256": "29484c7a277fa9dd95a5515a7bc9e631d2f24f66d626029a4cfc90b1120bd51c"
+    },
+    {
+      "path": "outputs/figures/15_borough_precision.pdf",
+      "bytes": 27191,
+      "sha256": "d42365779041f1e8dce2ac489a7092cd06df447b9176fdf3da77128a03d92a1e"
+    },
+    {
+      "path": "outputs/figures/15_borough_precision.png",
+      "bytes": 123717,
+      "sha256": "8a67a01ec9704b3f6e9314aa734fbe79f8bcc2d46816b27b37e56e372eec01b1"
+    },
+    {
+      "path": "outputs/figures/15_borough_precision.svg",
+      "bytes": 60210,
+      "sha256": "5952cc6baa42da98fd7ee6a739bcd53e5ca1ca7bc8c32675ade219aa491c5e53"
+    },
+    {
+      "path": "outputs/figures/16_road_user_heatmaps.pdf",
+      "bytes": 48080,
+      "sha256": "5ed240c377f3323973135221d28a6cd537eb9c6c37392f97ce8b5342c6aaedc3"
+    },
+    {
+      "path": "outputs/figures/16_road_user_heatmaps.png",
+      "bytes": 225899,
+      "sha256": "ea2390a22d9d7ca2aa9109a3c4ef9120a872bdd22596b6c760accc3ba0228781"
+    },
+    {
+      "path": "outputs/figures/16_road_user_heatmaps.svg",
+      "bytes": 111263,
+      "sha256": "bf09957a53e05b2ce3e34e0e900b29657b78b5697ba6d99dfe2d86699f207ab8"
+    },
+    {
+      "path": "outputs/figures/17_monthly_patterns.pdf",
+      "bytes": 27539,
+      "sha256": "c8216ce64f52a9f44694b93b18fdf226123560b6b7a2131fce5d8c42985dfab2"
+    },
+    {
+      "path": "outputs/figures/17_monthly_patterns.png",
+      "bytes": 199902,
+      "sha256": "030ed4cb6283fadc76c874c5f7514c32164216701272f33174d1e027885b14cb"
+    },
+    {
+      "path": "outputs/figures/17_monthly_patterns.svg",
+      "bytes": 63569,
+      "sha256": "0548e4ba2a3279bb3b24140ed9f07ecb088400385b8b304ccde3cc9873b5a693"
+    },
+    {
+      "path": "outputs/figures/18_projected_grid_comparison.pdf",
+      "bytes": 68260,
+      "sha256": "4f4b75089937fd15ae56ced19cae1651fa48d26e94807158929dd70557619b7e"
+    },
+    {
+      "path": "outputs/figures/18_projected_grid_comparison.png",
+      "bytes": 211202,
+      "sha256": "8a77384c64e67b27d0046b070dcd617f1e9f5ae92e8c37313019afe69019954d"
+    },
+    {
+      "path": "outputs/figures/18_projected_grid_comparison.svg",
+      "bytes": 363188,
+      "sha256": "710eb062e1ecf5fc227f840a4c795d0c17989fa82b2e010f9596883f9c44e4df"
+    },
+    {
+      "path": "outputs/figures/19_road_user_geography.pdf",
+      "bytes": 81780,
+      "sha256": "13f836951dde6bb6b06e45d68755e279d13923b7121bc846a77a581acad2634b"
+    },
+    {
+      "path": "outputs/figures/19_road_user_geography.png",
+      "bytes": 262454,
+      "sha256": "c1bd91097ba44de18dd8bf23bf2511e90efbf667d98acfd719302ae192e8d761"
+    },
+    {
+      "path": "outputs/figures/19_road_user_geography.svg",
+      "bytes": 546818,
+      "sha256": "156ee239e191cf6c3bd3ab1c6982a5f69c5b6f558c6ddb666c5078964381748d"
+    },
+    {
+      "path": "outputs/figures/20_grid_sensitivity.pdf",
+      "bytes": 28789,
+      "sha256": "8d5623988b2393b1c5a13a29b1069be29a8931a45bcc82dd41a1817133363d60"
+    },
+    {
+      "path": "outputs/figures/20_grid_sensitivity.png",
+      "bytes": 160656,
+      "sha256": "bc8222fb5fb29e7eac55dc24bad2ed234e1ef7ceb21502cc08979c8ea898b0b8"
+    },
+    {
+      "path": "outputs/figures/20_grid_sensitivity.svg",
+      "bytes": 67802,
+      "sha256": "41ecb88ec30bc5d0203d62055f7f931f749ca0eabce36c7dc526799aa127bee1"
+    },
+    {
+      "path": "outputs/figures/21_count_share_relationship.pdf",
+      "bytes": 42613,
+      "sha256": "d90dbcc608bff3a903645a671dcd46809a52cd81176b6f95d14baa394ac90ad3"
+    },
+    {
+      "path": "outputs/figures/21_count_share_relationship.png",
+      "bytes": 498144,
+      "sha256": "a5529ec937180cd37a083efc4f6127d5eb0cf7622349b74209dc54b07b19abcf"
+    },
+    {
+      "path": "outputs/figures/21_count_share_relationship.svg",
+      "bytes": 203922,
+      "sha256": "c6af21a2cda8ea6d37289ba8c79e5c0abe97c044b0b1bbc69ec0ad4bb0865db7"
+    },
+    {
+      "path": "outputs/figures/22_adjusted_factors.pdf",
+      "bytes": 28158,
+      "sha256": "775d2fb4b96fb5cab35acefd2cf56874ef4db8fe4274ed7de4f6a357bf57def2"
+    },
+    {
+      "path": "outputs/figures/22_adjusted_factors.png",
+      "bytes": 221678,
+      "sha256": "f0a971b94409128e19a2bdf292ebd9ffd45b9ad13658bc42b3a08bb647e2f5a7"
+    },
+    {
+      "path": "outputs/figures/22_adjusted_factors.svg",
+      "bytes": 82327,
+      "sha256": "28cf8934d61bb98278d31f22f8cce40ffbee8eb48df0dfe05df5f027eae01900"
+    },
+    {
+      "path": "outputs/figures/23_extended_model_comparison.pdf",
+      "bytes": 26977,
+      "sha256": "0dd192da29aedbf9b334181d20587ec39477ae326fe9f2fd7b11dcb79fd265f8"
+    },
+    {
+      "path": "outputs/figures/23_extended_model_comparison.png",
+      "bytes": 175046,
+      "sha256": "6e7f092e3355834d2d18c1e8b632c1e7542480206694adecf0c1498959483708"
+    },
+    {
+      "path": "outputs/figures/23_extended_model_comparison.svg",
+      "bytes": 66954,
+      "sha256": "5be620c4150b63f305b2506b6e309bf2443efe0ebeac2dadea2851d9461c2fad"
+    },
+    {
+      "path": "outputs/figures/24_extended_model_curves.pdf",
+      "bytes": 36046,
+      "sha256": "d05dc7bb7943d1d9737ad6d9ceeeeea72233a5622cd7195aa3a3e7bb3c28eddd"
+    },
+    {
+      "path": "outputs/figures/24_extended_model_curves.png",
+      "bytes": 380547,
+      "sha256": "4f8e7022f700e9777d23509ae9141249cd58d755fd9979e9ba5c685c333b2000"
+    },
+    {
+      "path": "outputs/figures/24_extended_model_curves.svg",
+      "bytes": 112756,
+      "sha256": "57e3220ffa50253fc293f63b4c6b081475fb7812ddd4c047e9e35bec1ca98535"
+    },
+    {
+      "path": "outputs/figures/25_threshold_and_stability.pdf",
+      "bytes": 29152,
+      "sha256": "417b9fb0a9e7c5136696543cee3598334d30dcbd296f2745e3241239511cc03d"
+    },
+    {
+      "path": "outputs/figures/25_threshold_and_stability.png",
+      "bytes": 207290,
+      "sha256": "5cbf42d58eee9c152b0546caafa23ff8f75de26d193a9623ae8627171e551606"
+    },
+    {
+      "path": "outputs/figures/25_threshold_and_stability.svg",
+      "bytes": 68898,
+      "sha256": "b0cde6de6d3ec79c128f921b0414a33218daa45abf222f7fb6e8b0954625963e"
+    },
+    {
+      "path": "outputs/figures/26_data_coverage.pdf",
+      "bytes": 24326,
+      "sha256": "cb8f7a161034325c776337264b92b26b97eb06ce03309b89ce74c4b8175a9ae9"
+    },
+    {
+      "path": "outputs/figures/26_data_coverage.png",
+      "bytes": 124395,
+      "sha256": "95f55be37c63516f4f568ccfbe73b3f6d4923d665412ec90e459cbe37ad8f1dd"
+    },
+    {
+      "path": "outputs/figures/26_data_coverage.svg",
+      "bytes": 55084,
+      "sha256": "dbe01066eddcc92537d63e3243d62c69c0684a67097f96c25395f01c9cdd5e62"
     },
     {
       "path": "outputs/tables/app_annual_borough.csv",
@@ -339,9 +810,24 @@
       "sha256": "f0769d7b93045a2e4eee97c8b359fe9af068426a842a9827a61030f3636b7f23"
     },
     {
+      "path": "outputs/tables/app_annual_road_user.csv",
+      "bytes": 14494,
+      "sha256": "a7df5f8735f8b9d160517c0331abde332c3b4411919f86165d83222937533131"
+    },
+    {
       "path": "outputs/tables/app_calendar.csv",
       "bytes": 1244,
       "sha256": "da441ae8dbdbeee4aebf74afbcf61196ca6c81fb9f8052084e3a5d639ff7d377"
+    },
+    {
+      "path": "outputs/tables/app_calendar_month.csv",
+      "bytes": 1232,
+      "sha256": "5ca2f0cce8f26c1e8a7f4c8dc0ed958173597f340494c0b5b1e3940675d7b8e4"
+    },
+    {
+      "path": "outputs/tables/app_calendar_season.csv",
+      "bytes": 594,
+      "sha256": "dc4a9a36b525a0407ee285c63e57b22dc5c4ac2e1e4fe329a5ce4badd9fb5852"
     },
     {
       "path": "outputs/tables/app_coverage_by_year_borough.csv",
@@ -350,18 +836,43 @@
     },
     {
       "path": "outputs/tables/app_factor_coverage.csv",
-      "bytes": 18972,
-      "sha256": "a7690784588d286c318fa0a2c48b0a173b8dd8d5781e41a4ee35a8a61e5a5306"
+      "bytes": 21255,
+      "sha256": "d57a279c2dad267a4c59acc2533c14a88d7664a1e549bbbf612e429a3bbd39b7"
+    },
+    {
+      "path": "outputs/tables/app_factor_road_user.csv",
+      "bytes": 285966,
+      "sha256": "9b873c9966d5d890d0ab5c3a0fb69b7825d4265216c30a1eec10879ee7b3da07"
     },
     {
       "path": "outputs/tables/app_factors_by_year_borough.csv",
-      "bytes": 254761,
-      "sha256": "ba160221b373e874b18bfffc047285682719914450125af8e5f9b84768a8dcc8"
+      "bytes": 251660,
+      "sha256": "83e5b7a47cd1a4a6a99a025f572796fcd9a74065c669ccdb084b49fe8d9af29b"
+    },
+    {
+      "path": "outputs/tables/app_geographic_coverage.csv",
+      "bytes": 26202,
+      "sha256": "4f18a3ec2585494393301afd09c3015a407d42a8899c775796f7ef1f829250d9"
+    },
+    {
+      "path": "outputs/tables/app_geographic_grids.csv",
+      "bytes": 26780450,
+      "sha256": "752c35fcca61de01cc6287b3587d265517240673359fa76ab7900d8cc0f382c5"
+    },
+    {
+      "path": "outputs/tables/app_geographic_sensitivity.csv",
+      "bytes": 2040,
+      "sha256": "fc0850cc374666f72baa97252874dbb08e0671a74b5d578a0f71438ce60f9346"
     },
     {
       "path": "outputs/tables/app_hourly_borough.csv",
       "bytes": 739884,
       "sha256": "9b89c7eea72bb47ab67da56082ab24fd0aaca38e3fdd0ea8b9940a4b228c54d6"
+    },
+    {
+      "path": "outputs/tables/app_hourly_road_user.csv",
+      "bytes": 1715726,
+      "sha256": "9698068bae18e5de4345ea6d40a90bfba9b0c83773c12f8713c77b287e3f6cd5"
     },
     {
       "path": "outputs/tables/app_map_by_year_borough.csv",
@@ -374,9 +885,35 @@
       "sha256": "fd409ff08dc09c398ec832f766b8c02daaadeee7b883644899892a1e02d01eff"
     },
     {
+      "path": "outputs/tables/app_monthly_borough.csv",
+      "bytes": 150955,
+      "sha256": "85189ca019ce7d6263790b3bbc6054dfc60637b8e72e6a449e4be34413127e93"
+    },
+    {
+      "path": "outputs/tables/app_seasonal_borough.csv",
+      "bytes": 54261,
+      "sha256": "2c6acab71dd04db5b146801ad2deea081e40e04d85b6520483b8581207aee0f0"
+    },
+    {
       "path": "outputs/tables/app_severity_by_year_borough.csv",
       "bytes": 6189,
       "sha256": "bdf378681242e960011481cde4db0aa1ab79034958e02ad014c5de6c0046276a"
     }
-  ]
+  ],
+  "source_matches_previous": true,
+  "pyproj": "3.8.0",
+  "projected_grid_crs": "EPSG:32618",
+  "grid_sizes_m": [
+    500,
+    1000,
+    2000
+  ],
+  "nonlinear_requested": true,
+  "nonlinear_completed": [
+    "Matched logistic",
+    "Random forest",
+    "Gradient boosting"
+  ],
+  "nonlinear_training_cap": 150000,
+  "retrospective_evaluation": true
 }

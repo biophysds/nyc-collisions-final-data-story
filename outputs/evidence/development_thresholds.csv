@@ -1,0 +1,9 @@
+model,threshold,selection
+Expanded prevalence baseline,0.2459210054612941,pooled 2021–2023 development balanced accuracy
+Logistic: Context,0.22794030606746674,pooled 2021–2023 development balanced accuracy
+Logistic: Context + vehicles,0.29017892479896545,pooled 2021–2023 development balanced accuracy
+Logistic: Context + factors,0.2353840172290802,pooled 2021–2023 development balanced accuracy
+Logistic: All recorded characteristics,0.26074013113975525,pooled 2021–2023 development balanced accuracy
+Matched logistic,0.25845006108283997,pooled 2021–2023 development balanced accuracy
+Random forest,0.22536513517838203,pooled 2021–2023 development balanced accuracy
+Gradient boosting,0.23975587995264655,pooled 2021–2023 development balanced accuracy

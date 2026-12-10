@@ -1,0 +1,17 @@
+model,phase,year,status,detail
+Logistic: Context,development,2021,converged,15
+Logistic: Context + vehicles,development,2021,converged,60
+Logistic: Context + factors,development,2021,converged,34
+Logistic: All recorded characteristics,development,2021,converged,72
+Logistic: Context,development,2022,converged,14
+Logistic: Context + vehicles,development,2022,converged,81
+Logistic: Context + factors,development,2022,converged,36
+Logistic: All recorded characteristics,development,2022,converged,76
+Logistic: Context,development,2023,converged,12
+Logistic: Context + vehicles,development,2023,converged,71
+Logistic: Context + factors,development,2023,converged,43
+Logistic: All recorded characteristics,development,2023,converged,74
+Logistic: Context,retrospective,2024,converged,12
+Logistic: Context + vehicles,retrospective,2024,converged,64
+Logistic: Context + factors,retrospective,2024,converged,53
+Logistic: All recorded characteristics,retrospective,2024,converged,71

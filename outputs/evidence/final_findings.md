@@ -32,10 +32,10 @@ Largest combined grid cell: (40.72, -73.99), 1,218 crashes. This is a grid summa
 ## Interpretation and limitations
 These are reported collisions, not all incidents. The data contain no trips, miles traveled, or road-user exposure denominators. A change in injury share does not establish a change in individual travel risk or its cause. Missing borough, coordinate, time, or injury fields limit their respective comparisons. The 100-record ranking threshold is a descriptive support rule. The coordinate rectangle is a plausibility screen, not an official boundary.
 
-Validation: 45 checks passed. Review intermediate_report_comparison.csv for snapshot or cleaning differences.
+Validation: 95 checks passed. Review intermediate_report_comparison.csv for snapshot or cleaning differences.
 
 ## Recorded factors and casualty outcomes
-Identified factors were recorded for 986,700 crashes. Factor labels can overlap and do not establish cause.
+Identified factors were recorded for 970,687 crashes. Factor labels can overlap and do not establish cause.
 2,265 crashes had at least one recorded death; 36 have unknown severity under the stated definition.
 
 ## Supporting classification
@@ -47,3 +47,43 @@ Factors and vehicle labels are retrospective descriptors; results do not establi
 
 ## Geographic comparison
 See map_comparison_city.csv and the supported-cell ranking tables for differences between volume and outcome shares. All shares are conditional on reported collisions.
+
+## Extended research
+
+### Data
+2,307,963 source rows; 1,274,913 eligible reported collisions; 1,274,896 valid injury counts.
+Evidence: data_quality.csv. Reported collisions only; field coverage varies.
+
+### Annual trends
+2017 to 2025: 231,007 to 85,560 collisions; 19.26% to 43.54% injury share.
+Evidence: annual_summary.csv. No causal explanation from descriptive change.
+
+### Behind the numbers
+Change in non-injury collisions: -138,190; injury collisions: -7,246.
+Evidence: annual_period_changes.csv. Counts and proportions answer different questions.
+
+### Time
+Highest frequency: Friday, 16:00. Highest supported injury share: Tuesday, 21:00.
+Evidence: annual_hourly_ranks.csv. Pooled peaks need not recur in individual years.
+
+### Boroughs
+421,509 records lack a recognized borough; see count and share ranks.
+Evidence: borough_rankings.csv. Known-borough subset is incomplete.
+
+### Geography
+1,180,302 mapped collisions; 1 km primary grid, alternative sizes and origins.
+Evidence: grid_sensitivity.csv. Cell boundaries and denominator thresholds affect rankings.
+
+### Characteristics
+970,687 records have at least one identified factor; 2,265 fatal crashes.
+Evidence: factor_city_summary.csv; adjusted_indicator_associations.csv. Recorded labels overlap and do not prove causes.
+
+### Modeling
+Expanded logistic ROC-AUC 0.702; recall 26.51% at threshold 0.50.
+Evidence: extended_model_metrics.csv. Retrospective classification, not prospective crash prediction.
+
+### Conclusions
+Collision frequency, injury share and number of people injured are distinct measures. Compare them with coverage and support in view.
+Evidence: rank_relationships.csv. No trip, mileage or road-user exposure denominators.
+
+Optional matched model results completed: ['Matched logistic', 'Random forest', 'Gradient boosting'].

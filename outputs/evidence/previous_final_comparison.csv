@@ -1,0 +1,10 @@
+measure,previous,current,difference,same_source
+source_rows,2307963,2307963,0,True
+retained,1274913,1274913,0,True
+valid_injury,1274896,1274896,0,True
+injury_crashes,363827,363827,0,True
+people_injured,490246,490246,0,True
+unknown_borough,421509,421509,0,True
+unusable_coordinates,94611,94611,0,True
+fatal_crashes,2265,2265,0,True
+mapped_road_user_crashes,118040,118040,0,True

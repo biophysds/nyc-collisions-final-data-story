@@ -1,0 +1,22 @@
+source_field,field,definition,analysis_type
+COLLISION_ID,collision_id,Identifier of a reported collision,identifier
+CRASH DATE,crash_date,Recorded collision date,date/time
+CRASH TIME,crash_time,Recorded local time,date/time
+BOROUGH,borough,Reported borough label,categorical
+LATITUDE,latitude,Recorded latitude in degrees,coordinate
+LONGITUDE,longitude,Recorded longitude in degrees,coordinate
+NUMBER OF PERSONS INJURED,people_injured,Recorded total people injured,count
+NUMBER OF PEDESTRIANS INJURED,pedestrian_injured,Recorded pedestrians injured,count
+NUMBER OF CYCLIST INJURED,cyclist_injured,Recorded cyclists injured,count
+NUMBER OF MOTORIST INJURED,motorist_injured,Recorded motorists injured,count
+NUMBER OF PERSONS KILLED,people_killed,Recorded total people killed,count
+CONTRIBUTING FACTOR VEHICLE 1,factor_1,Recorded contributing factor slot 1,categorical
+CONTRIBUTING FACTOR VEHICLE 2,factor_2,Recorded contributing factor slot 2,categorical
+CONTRIBUTING FACTOR VEHICLE 3,factor_3,Recorded contributing factor slot 3,categorical
+CONTRIBUTING FACTOR VEHICLE 4,factor_4,Recorded contributing factor slot 4,categorical
+CONTRIBUTING FACTOR VEHICLE 5,factor_5,Recorded contributing factor slot 5,categorical
+VEHICLE TYPE CODE 1,vehicle_1,Recorded vehicle type slot 1,categorical
+VEHICLE TYPE CODE 2,vehicle_2,Recorded vehicle type slot 2,categorical
+VEHICLE TYPE CODE 3,vehicle_3,Recorded vehicle type slot 3,categorical
+VEHICLE TYPE CODE 4,vehicle_4,Recorded vehicle type slot 4,categorical
+VEHICLE TYPE CODE 5,vehicle_5,Recorded vehicle type slot 5,categorical

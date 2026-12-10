@@ -1,7 +1,6 @@
 __pycache__/
-.pytest_cache/
+*.pyc
 .venv/
 .ipynb_checkpoints/
-*.pyc
-Motor_Vehicle_Collisions_Crashes.csv
 .streamlit/secrets.toml
+Motor_Vehicle_Collisions_Crashes.csv

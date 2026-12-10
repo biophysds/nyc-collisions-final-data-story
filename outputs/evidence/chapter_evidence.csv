@@ -1,0 +1,10 @@
+chapter,question,result,evidence,limitation
+Data,What does one row represent?,"2,307,963 source rows; 1,274,913 eligible reported collisions; 1,274,896 valid injury counts.",data_quality.csv,Reported collisions only; field coverage varies.
+Annual trends,Do counts and injury shares move together?,"2017 to 2025: 231,007 to 85,560 collisions; 19.26% to 43.54% injury share.",annual_summary.csv,No causal explanation from descriptive change.
+Behind the numbers,How did composition change?,"Change in non-injury collisions: -138,190; injury collisions: -7,246.",annual_period_changes.csv,Counts and proportions answer different questions.
+Time,Are the peak time periods the same?,"Highest frequency: Friday, 16:00. Highest supported injury share: Tuesday, 21:00.",annual_hourly_ranks.csv,Pooled peaks need not recur in individual years.
+Boroughs,Do borough rankings agree?,"421,509 records lack a recognized borough; see count and share ranks.",borough_rankings.csv,Known-borough subset is incomplete.
+Geography,Are high-volume and high-share cells the same?,"1,180,302 mapped collisions; 1 km primary grid, alternative sizes and origins.",grid_sensitivity.csv,Cell boundaries and denominator thresholds affect rankings.
+Characteristics,Which characteristics are associated with injury?,"970,687 records have at least one identified factor; 2,265 fatal crashes.",factor_city_summary.csv; adjusted_indicator_associations.csv,Recorded labels overlap and do not prove causes.
+Modeling,Can recorded characteristics distinguish injury involvement?,Expanded logistic ROC-AUC 0.702; recall 26.51% at threshold 0.50.,extended_model_metrics.csv,"Retrospective classification, not prospective crash prediction."
+Conclusions,What does the evidence support?,"Collision frequency, injury share and number of people injured are distinct measures. Compare them with coverage and support in view.",rank_relationships.csv,"No trip, mileage or road-user exposure denominators."
